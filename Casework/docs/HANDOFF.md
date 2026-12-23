@@ -4,9 +4,9 @@ Last updated 23 Dec 2026 (evening). Owner: Neelesh Agrawal (junior designer; can
 
 ## Where things are
 - Code: `D:\Ship69\Day23\Casework` (git root is `D:\Ship69\Day23`, remote github.com/Neelesh-Agrawal/Casework, branch `main`). Vercel project `casework` (Root Directory `Casework`), team `neeleshagrawal2022-8744s-projects`, plan **Hobby (free)**.
-- Live site: https://casework.vercel.app (still the OLD version from commit 6de75c3 as of this note).
+- Live site: https://casework.vercel.app, **now running commit 02a5bc2 (pushed 23 Dec 2026)** with everything below.
 - Staging (private, Vercel login needed): https://casework-test.vercel.app, deployed from local files with `vercel deploy --yes` run in `D:\Ship69\Day23`, then `vercel alias set <deployment-url> casework-test.vercel.app`. `.vercelignore` in `D:\Ship69\Day23` keeps `.env`, film media, dist, .claude out of uploads.
-- **Nothing from the Dec 2026 work is committed or pushed yet.** About 90 files changed. Owner tests staging, then says "push".
+- All Dec 2026 work is committed and pushed (02a5bc2). Not committed on purpose: `Casework/.claude/`, `Casework/scripts/shoot.mjs`, and `D:\Ship69\Day23\.gitignore` (not ours). Keep testing changes on staging first and ask before pushing.
 - Local dev: preview server name `casework` (from `D:\Ship69\.claude\launch.json` or `Casework/.claude/launch.json`), port 5173. Dev uses in-memory Postgres (PGlite) + a fake "Continue as test user" sign-in; admin key locally is `dev`.
 
 ## What was built (Dec 2026)
@@ -61,8 +61,12 @@ To test: owner signs in on casework-test.vercel.app, turns email on with "Send a
 - Full retest after Gmail code: validators 0 errors, 10/10 server tests, lint clean, build ok, npm audit 0 vulnerabilities, browser flows all pass (migrate 12, calendar 10, review 11, share 5, email switch 10, keys 4, 10 phone widths fit).
 - `api/daily-email.js` `?dry=1` now returns only a count (no emails), `?test=1` sends the sample.
 
+## Launch check (23 Dec 2026, after push)
+Production build READY, `migrate: schema is up to date`, live `/api/auth`: sign-in configured, Google client set, email ready, rollout after-first / 10%. Security headers present. `/daily/80`, `/review`, `/privacy`, `/whatsnew/*.mp4` serve; `/api/people` refuses without key. A fresh visitor sees the What's new tour first and the video plays (desktop and phone). No runtime errors.
+What's new rule now: shown first thing to anyone who hasn't finished it (any page except /admin, /email, /privacy); after sign-in, people who already watched it get only the setup step (`casework.setupSeen`).
+
 ## Next steps (as of this note)
 1. Owner confirms the test email arrived; optionally a real daily send to the owner's own signed-in account on staging (email on, Send after = current hour).
 2. Owner tests staging (sign-in on laptop + phone, calendar, reviews, admin).
-3. Commit and push to main (production deploy), then sign in on the live site to confirm.
+3. Done: pushed and live. Owner to sign in once on casework.vercel.app (laptop + phone) to confirm real Google sign-in.
 4. Product Hunt launch and message to the mentor who suggested Google sign-in.
