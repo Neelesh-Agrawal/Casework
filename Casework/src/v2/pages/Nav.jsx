@@ -1,3 +1,4 @@
+import { useAccount } from '../engine/account';
 import { onLinkClick } from '../ui/router';
 
 const LINKS = [
@@ -6,7 +7,8 @@ const LINKS = [
   { to: '/me', label: 'Your desk', match: '/me' },
 ];
 
-export default function Nav({ path, streak = 0, right = null }) {
+export default function Nav({ path, streak = 0, right = null, onSignIn }) {
+  const { configured, user } = useAccount();
   return (
     <header className="nav">
       <a href="/" className="wordmark" onClick={e => onLinkClick(e, '/')} aria-label="Casework home">
@@ -40,6 +42,8 @@ export default function Nav({ path, streak = 0, right = null }) {
             <span aria-hidden="true">🔥</span> {streak}
           </a>
         )}
+        {configured && !user && <button type="button" className="nav__signin" onClick={() => onSignIn('nav')}>Sign in</button>}
+        {user && <a href="/me" className="nav__me" onClick={e => onLinkClick(e, '/me')} aria-label={`Your desk, signed in as ${user.name || user.email}`}>{(user.name || user.email)[0].toUpperCase()}</a>}
       </div>
     </header>
   );

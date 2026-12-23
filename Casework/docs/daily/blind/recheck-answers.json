@@ -1,0 +1,176 @@
+{
+ "daily-51": {
+  "pick": "P",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-54": {
+  "pick": "R",
+  "sure": 4,
+  "rival": null,
+  "note": ""
+ },
+ "daily-58": {
+  "pick": "P",
+  "sure": 3,
+  "rival": "Q",
+  "note": "Silence only means wrong because Sam praises right steps. Silence on every step removes that contrast, so a senior could defend Q; the thinking-aloud fact does not fully rule it out."
+ },
+ "daily-66": {
+  "pick": "Q",
+  "sure": 4,
+  "rival": null,
+  "note": ""
+ },
+ "daily-84": {
+  "pick": "Q",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-88": {
+  "pick": "R",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-93": {
+  "pick": "Q",
+  "sure": 4,
+  "rival": null,
+  "note": "Heading is a common safe fallback, but the 12 deletions in a row and next-row focus settle it."
+ },
+ "daily-102": {
+  "pick": "R",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-107": {
+  "pick": "R",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-115": {
+  "pick": "Q",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-120": {
+  "pick": "R",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-121": {
+  "pick": "R",
+  "sure": 4,
+  "rival": null,
+  "note": "P is tempting, but people already typed, deleted and tapped."
+ },
+ "daily-127": {
+  "pick": "R",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-130": {
+  "pick": "R",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-135": {
+  "pick": "R",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-143": {
+  "pick": "P",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-144": {
+  "pick": "P",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-148": {
+  "pick": "P",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-155": {
+  "pick": "Q",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-167": {
+  "pick": "P",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-195": {
+  "pick": "R",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-196": {
+  "pick": "Q",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-198": {
+  "pick": "R",
+  "sure": 4,
+  "rival": null,
+  "note": "Q fails only because background already means new activity."
+ },
+ "daily-222": {
+  "pick": "Q",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-225": {
+  "pick": "P",
+  "sure": 4,
+  "rival": null,
+  "note": "Q is honest about the cut but hides the setup pain."
+ },
+ "daily-233": {
+  "pick": "P",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-245": {
+  "pick": "R",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-249": {
+  "pick": "Q",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-250": {
+  "pick": "P",
+  "sure": 4,
+  "rival": null,
+  "note": "Q has a real speed gain; the mode-switch errors settle it."
+ }
+}

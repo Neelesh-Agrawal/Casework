@@ -1,54 +1,30 @@
-# Casework (Day 23)
+# Casework
 
-A design-learning game built with **React** and **Vite**: scenarios, consequences, progress, and optional **Groq** or **Anthropic** API for the end-of-game portfolio case study.
+A free web game for practising design judgment. Each case is a short work situation: read it, choose what you would do, then see what happened and the principle behind it.
 
-## Setup
+Live at https://casework.vercel.app
+
+## Run it
 
 ```bash
 npm install
-cp .env.example .env
-# Edit .env — add at least VITE_GROQ_API_KEY or VITE_ANTHROPIC_API_KEY for AI features
 npm run dev
 ```
 
-- **`npm run dev`** — local development  
-- **`npm run build`** — production bundle  
-- **`npm run lint`** — ESLint  
+Local development needs no accounts or keys. It uses a temporary in-memory database and a test sign-in, and sends no email.
 
-Secrets belong in **`.env`** (gitignored). Use **`.env.example`** as a template. Variables prefixed with `VITE_` are embedded in the client build; do not treat them as server-only secrets if you deploy publicly.
+- `npm test`: server tests (sign-in, saving progress, email, analytics)
+- `npm run lint`
+- `npm run build`: production build (also updates the database schema when one is connected)
+- `node scripts/validate-content.mjs` and `node scripts/validate-daily.mjs`: check every case against the writing rules
+- `node scripts/tells.mjs`: find wording that gives answers away
 
-## Sharing the site publicly (API limits)
+## Where things are
 
-AI features (mentor feedback, case study generator) call **Groq or Anthropic from each visitor's browser** using your API key. If many people play at once, you will hit rate limits quickly — and anyone can extract the key from the built JavaScript.
+- `src/v2`: the game. `src/v2/content` holds every case.
+- `api`: Vercel functions (accounts, progress, analytics, daily email).
+- `db/schema.sql`: the Postgres tables.
+- `docs/SETUP.md`: switching on sign-in, email and the People dashboard, plus the security checklist.
+- `docs/content-guide.md` and `docs/daily/BRIEF.md`: how cases are written.
 
-**Recommended for demos you send to others:**
-
-1. On your hosting platform (Vercel, Netlify, etc.), set environment variable:
-   ```
-   VITE_ENABLE_LLM=false
-   ```
-2. **Do not** set `VITE_GROQ_API_KEY` or `VITE_ANTHROPIC_API_KEY` in production — only in local `.env` for your own testing.
-3. Redeploy.
-
-The game is fully playable without AI. Players still get scenarios, consequences, lessons, and principles — only the optional end-of-game portfolio generator is skipped.
-
-For a production app with many users, you would need a **backend proxy** that holds the API key server-side and rate-limits per user (not included in this project).
-
----
-
-## React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Made by [Neelesh Agrawal](https://www.linkedin.com/in/neelesh-agrawal-92472b278/) as part of Ship69.

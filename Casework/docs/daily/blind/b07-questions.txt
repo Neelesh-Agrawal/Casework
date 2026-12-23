@@ -1,0 +1,198 @@
+## daily-171 Popular, Not Found
+Workspace search at Launchly shows a small grey “0 items” when nothing matches, then a big list titled “Popular projects”. Priya, the researcher, watched eight people search for a file under a slightly wrong name. Most opened a popular project and looked for the file inside it.
+- Took popular projects for results: 5 of 8
+- Searches that match nothing: 14%
+- Failed searches with a near match: 6 in 10
+ASK: What should the page do when a search finds nothing?
+P) Remove the popular list, so the page shows one clear message in large text: “No results found”.
+Q) Say “No results for” plus their words in large text, keep the search editable, and list near matches.
+R) Keep the popular list but make it more useful, with the projects this person opened most recently.
+
+## daily-172 Holiday Means Time Off
+Customers search the Launchly help centre for “holiday” and find nothing, because the article is called “Time off”. “Recuring task” finds nothing either. You pull the 40 most common failed searches and check each one by hand. Marcus, the product manager, has two days of budget for a fix this month.
+- Share of all failed searches: 62% come from these 40
+- Already have a good article: 34 of the 40
+- Time to write one new article: About half a day
+ASK: How do you spend the two days?
+P) Teach the search that these words and misspellings mean the 34 articles you already have.
+Q) Suggest article titles as people type, so they can see and pick the words that Launchly uses.
+R) Write new help articles for the most common failed searches, starting from the top of the list.
+
+## daily-173 Three Filters Deep
+On desktop, Launchly's task filters update the list after every click, and people like it. You are designing the phone version, where the filters open in a panel that covers the list. Site managers use it on mobile data, usually to answer one fixed question, like “late, urgent, my team”. Marcus, the product manager, asks for the same behaviour everywhere.
+- Filters set per visit on phones: 3 (median)
+- List update on mobile data: 2.8 seconds
+- List update on desktop: 0.3 seconds
+ASK: When should the phone version apply the filters?
+P) Once, when people press “Show tasks”, after they have picked everything they want.
+Q) After each tap, as on desktop, so people learn one behaviour and always see a current list.
+R) After each tap, but show grey placeholder rows so that the list seems to load faster.
+
+## daily-174 Hidden on Purpose
+Launchly has five main sections. On phones they all sit behind a three-line menu icon. Ana, the head of brand, loves how calm that looks and wants the same menu on desktop, where the five links now sit in a top bar. Meanwhile, Priya, the researcher, reports that phone users rarely visit Reports or Files at all.
+- Main sections: 5
+- Phone users who open Reports in a month: 7%
+- Desktop users who open Reports in a month: 31%
+ASK: What do you propose for the navigation?
+P) Use the menu icon on both, so that the layout is calm, matches everywhere and gives content more room.
+Q) Keep the bar on desktop, and on phones show the main sections in a tab bar with short labels.
+R) Use the menu icon on both, and add the word “Menu” next to it so nobody can miss what it opens.
+
+## daily-175 Where Am I
+Launchly files now sit in folders inside projects inside clients. Most people reach a file from a link in chat or email, then ask which client it belongs to. Sam, the junior designer, is adding a breadcrumb trail to the top of the desktop file page and asks you what it should show.
+- File visits that start from a direct link: 71%
+- Levels above a typical file: 3
+ASK: What should the breadcrumb trail contain?
+P) One link to the folder directly above the file, so that the top of the page stays short and simple.
+Q) The file's place in the structure: client, project, folder, then the file name as plain text.
+R) The pages this person visited on the way to the file, so that they can retrace their steps.
+
+## daily-176 Back to Zero
+Launchly's import flow has four steps that all share one web address. When someone presses the browser's Back button on step 3, they land on the dashboard and their choices are gone. Each step already has its own “Previous step” button. Jonas, the staff engineer, can spend two days on this.
+- Imports where someone pressed browser Back: 22%
+- Of those, imports never finished: 6 in 10
+ASK: What do you ask Jonas to build?
+P) Show a warning when people press browser Back, so nobody leaves the import by accident.
+Q) Make “Previous step” larger and move it to the top left, so people use it, not browser Back.
+R) Make browser Back return to the previous step of the import, with the earlier choices kept.
+
+## daily-177 The Lost Comment
+Launchly emails people when a client comments on their work, with a “View comment” button. If they are signed out, they meet the sign-in page, and after signing in they land on the dashboard. Finding the comment takes several more clicks. Kofi, the head of sales, says a client waited two days for a reply because of this.
+- Comment emails opened while signed out: 38%
+- Of those, comment never viewed: 45%
+- Session length agreed with large customers: 14 days
+ASK: Which change do you make?
+P) Remember the comment link during sign-in, then open that comment as soon as people are signed in.
+Q) Add a “New comments” panel at the top of the dashboard, so people can find it after signing in.
+R) Keep people signed in for 90 days, so that few of them ever see the sign-in page from an email.
+
+## daily-178 Sheet on a Sheet
+In the new Launchly phone app, tapping a task opens it in a panel that slides up from the bottom, called a bottom sheet. Inside are comments, files and subtasks, and each of those opens another sheet on top. Sam, the junior designer, likes that the task list stays visible behind. Testers kept closing the wrong layer.
+- Typical time spent in a task: 4 minutes
+- Testers who lost their place: 6 of 9
+- Most sheets open at once: 3
+ASK: How should a task open on phones?
+P) As a full page with a Back button, and keep sheets for quick choices like changing the status.
+Q) As a sheet, but start it lower, so more of the list shows and controls stay near the thumb.
+R) As a sheet that can grow to full height, with a clear close button at the top of every layer.
+
+## daily-179 Forty Approvals
+Managers approve timesheets on their phones, often forty in a row. “Approve” and “Reject” are two grey buttons of equal size, side by side. A rejection emails the contractor at once and can't be taken back. Several contractors have complained about rejections their managers never meant to send.
+- Timesheets approved: 97%
+- Gap between the two buttons: 4px
+- Rejections by mistake last month: 31
+ASK: What do you change on the timesheet screen?
+P) Make Approve green and Reject red, with a tick and a cross, so that they look different.
+Q) Make both buttons taller, so that each one is an easier target for a thumb in a hurry.
+R) Make Approve the wide main button, and move Reject to a quieter button well away from it.
+
+## daily-180 Under the Keyboard
+On Launchly's mobile website, clients write feedback in a box, and “Send” sits in a bar fixed to the bottom of the screen. When the keyboard opens, it covers the bar. Jonas, the staff engineer, found a browser setting that lifts the bar above the keyboard, and it worked on the Android phones he tried. Feedback often runs to several paragraphs.
+- Clients on iPhone: 63%
+- Jonas's setting on the iPhones he tested: No effect
+- Written feedback never sent: 19%
+ASK: How do you make sure people can send their feedback?
+P) Let the keyboard's Return key send the feedback, the way that many chat apps do on phones.
+Q) Use Jonas's setting for the bar now, since it is a one-line change that already works on Android.
+R) Move Send out of the bar, to just under the text box, and keep both in view while people type.
+
+## daily-181 Swipe to Snooze
+In the Launchly phone app, the only way to snooze a task is to swipe it to the left. Support keeps getting requests to “please add a snooze feature”. Marcus, the product manager, says the people who know the swipe use it every day, and he does not want to slow them down.
+- Active users who ever snoozed: 11%
+- Requests for snooze last month: 46
+- Snoozes a week by those who know it: 9 each
+ASK: How do you help more people snooze tasks?
+P) Change the gesture to a long press that opens a menu, as many popular phone apps already do.
+Q) Show a short animation of the swipe the first time that each person opens the task list.
+R) Add a small menu button to each task with Snooze inside it, and keep the swipe as it is.
+
+## daily-182 Ticked, Then Not
+Warehouse teams tick off tasks in the Launchly app on patchy wifi. Today each tick shows a spinner until the server answers, and people tap again because they think it failed. Jonas, the staff engineer, can show the tick at once and send it in the background. A tick can safely be undone, but the next shift relies on the list being true.
+- Wait for each tick: 1.6 seconds
+- Ticks that fail to save: 2%
+- Ticks per person per shift: About 50
+ASK: How should a tick behave?
+P) Show the tick at once and log any failures for Jonas, since 98% of them are saved without trouble.
+Q) Keep waiting for the server, but lock the box and write “Saving” beside it, so nobody taps again.
+R) Show the tick at once, and if saving fails, remove it again with a message and a Retry button.
+
+## daily-183 180 Clients
+An agency logs its hours in Launchly. For every entry, people pick a client from one long list, which today follows the order in which clients were added. Priya, the researcher, watched twenty people do it. Nearly all had the exact client name in mind before the list even opened, then scrolled up and down to find it.
+- Clients in the list: 180
+- Knew the exact name beforehand: 19 of 20
+- Typical time to find the client: 14 seconds
+ASK: Which default order do you choose for this list?
+P) Alphabetical by client name, so that people can jump straight to the name they have in mind.
+Q) Grouped by industry, then alphabetical inside each group, so the long list is easier to scan.
+R) Most used first, based on the whole agency's hours, so that busy clients are at the top.
+
+## daily-184 Nineteen Dollars
+Launchly now sells single project templates for $19 to anyone, even people who don't use the product. Buyers must create an account before they can pay. Kofi, the head of sales, wants to keep it that way, because each account is a possible customer. The file is sent by email, so no account is needed to deliver it.
+- Buyers who reach the account step: 1,000 a month
+- Of those, leave at that step: 41%
+- Buyers who sign in again within 90 days: 4%
+ASK: What do you suggest for the checkout?
+P) Let people pay with just an email address, and offer an account on the page after payment.
+Q) Keep the account step, and list the benefits beside it, such as free updates and saved receipts.
+R) Keep the account step, but let people create the account in one tap with Google or Microsoft.
+
+## daily-185 Next, Next, Next
+New Launchly users see a seven-step tour as soon as they sign in for the first time. Most skip it. Rhea, the CEO, points out that people who finish the tour are more likely to stay, and asks you to get more people through it. Priya, the researcher, tested ten people who did finish it, one hour later.
+- New users who skip the tour: 74%
+- Finishers who could set a due date an hour later: 3 of 10
+- Top support question in week one: How to set due dates
+ASK: What do you do with the tour?
+P) Drop the tour, and show each tip when someone first opens that feature, with a copy in Help.
+Q) Cut the tour to the three most important steps, and show people how many steps are left.
+R) Remove the Skip button for the first visit, so every new user learns the basics before starting.
+
+## daily-186 All Your Photos
+In the Launchly phone app, people attach photos to a task. The first time, the phone asks whether Launchly may access their whole photo library. Many refuse, and then they can't attach anything. Marcus, the product manager, wants a better way to get that permission. The app only ever uses the photos that people choose.
+- People who refuse access: 39%
+- Photos attached at a time: 1 to 3
+- Features that need the full library: 0
+ASK: How do you solve this?
+P) Switch to the phone's own photo picker, which shares only the photos that someone selects.
+Q) Ask for photo access during the first launch, with the other permissions, so it is done early.
+R) Show a screen first that explains why Launchly needs photos and that it uses only chosen ones.
+
+## daily-187 Who Owns This Page
+The admin area of Launchly has four sections, named after the teams that built them: Growth, Platform, Trust and RevOps. Customers can't find basic settings. Each team maintains its own section and likes it that way. Dana, the head of design, asks you to propose a new structure that will last.
+- Sections needed to remove one person: 3 of the 4
+- Company reorganisations in two years: 2
+- Admins who also handle billing: 6 in 10
+ASK: Which structure do you propose?
+P) Regroup the settings by the job: people and access, billing, security, connected apps.
+Q) Split it by reader: for owners, for IT admins, for finance, so people see only their part.
+R) Keep the four sections, but give each one a plain name that describes what is inside it.
+
+## daily-188 Five Steps, Forty Times
+A step-by-step flow of five screens creates a job in Launchly. Dispatchers at logistics customers, a fast-growing group, each create about 40 jobs a day, and they say it is painfully slow. Most other customers create a job or two a month, and they finish the five steps without trouble.
+- Occasional users who finish the flow: 94%
+- Dispatcher time per job today: 70 seconds
+- Answers that change from job to job: 6 of 9
+ASK: What do you do about job creation?
+P) Replace the steps with one screen for everyone, so there is a single way to create a job.
+Q) Keep the steps for occasional users, and add a one-screen form that works by keyboard.
+R) Keep the steps, but fill in each screen with the answers that person gave the last time.
+
+## daily-189 All of What
+A filtered list in Launchly holds 1,240 old tasks and shows 25 per page. People tick the box in the table header and press Archive. Some expect the page to be archived and others expect the whole list. Jonas, the staff engineer, says the system can handle either one, and asks which it should be.
+- Testers who expected “this page”: 7 of 12
+- Testers who expected “the whole list”: 5 of 12
+- Pages in this list: 50
+ASK: What should ticking the header box do?
+P) Select all 1,240, because the box says “all” and big clean-ups are why people use it.
+Q) Select the 25 on the page, say so, and offer a link right there to select all 1,240.
+R) Select only the 25 on the page, and show “25 selected” so that nobody is surprised.
+
+## daily-190 Let Them Choose
+Finished tasks stay in the list for one day, then move to a “Done” view. The team has argued for a week: half want seven days, half want one. Marcus, the product manager, offers peace: “Make it a setting.” Priya, the researcher, has checked how people really use finished tasks. Nothing is lost either way, since “Done” keeps everything.
+- Finished tasks reopened between day one and day seven: 1 in 5
+- Reopened after day seven: Under 1%
+- Customers asking for control over this: 0
+ASK: How do you end the argument?
+P) Ask each new customer during setup, so that every team starts with the option it prefers.
+Q) Choose seven days for everyone, add no setting, and see whether customers complain.
+R) Add the setting with seven days as its default, so the few who prefer one day can switch.
+

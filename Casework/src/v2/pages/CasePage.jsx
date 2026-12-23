@@ -51,7 +51,7 @@ export default function CasePage({ track, caseId, store, setStore, review }) {
       nextLabel={review ? 'Next review' : isLast ? 'Finish chapter' : 'Next case'}
       onResolved={(answer) => {
         setStore(saveAnswer(track.id, caseData.id, answer));
-        trackEvent('case_answer', { track: track.id, case: caseData.id, verdict: answer.verdict });
+        trackEvent('case_answer', { track: track.id, case: caseData.id, verdict: answer.verdict, choice: answer.voteKey });
       }}
       onNext={next}
     />

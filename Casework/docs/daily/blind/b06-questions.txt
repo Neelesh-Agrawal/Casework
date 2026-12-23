@@ -1,0 +1,185 @@
+## daily-151 Submit What Exactly
+Freelancers use Launchly to bill their clients. On the last billing screen they tick the invoices they want, then press a button called “Submit”. Pressing it emails every ticked invoice to the clients at once. Support keeps getting the same two messages: “Has my client got this yet?” and “I didn't mean to send it.”
+- Tickets last month asking if invoices were sent: 64
+- Invoices sent too early last month: 27
+ASK: What should the button say?
+P) “Send 12 invoices”, with the number changing as people tick and untick the list above.
+Q) Keep “Submit”, and add a sentence at the top: “Clients will get these invoices by email.”
+R) “Confirm”, the same word our other final steps use, so people learn one pattern everywhere.
+
+## daily-152 Don't Hide Budgets
+Agencies invite their clients into Launchly as guests. One sharing setting is a checkbox: “Don't hide budgets from guests”. It is unticked by default, so budgets start hidden. Priya, the researcher, asked six agency owners to make sure clients could not see their budgets. Four of them ticked the box.
+- Owners who exposed budgets by mistake: 4 of 6
+- Default today: Unticked, budgets hidden
+ASK: How do you fix this setting?
+P) Change the label to “Show budgets to guests” and leave the box unticked by default.
+Q) Keep the label and add help text below that explains what happens if it is ticked or not.
+R) Make “Don't” bold and turn the box into a switch, so on and off are much easier to see.
+
+## daily-153 Switched But Not Saved
+The notification settings page has six on/off switches and a Save button at the bottom. People flip a switch, see it move and leave. Then they complain that they still get the emails. Jonas, the staff engineer, says every setting is independent and can be saved on its own in well under a second.
+- Visits that flipped a switch but never saved: 9 of 20 recordings
+- Settings on the page: 6, all on/off
+ASK: What do you change?
+P) Keep the page as it is and add a line at the top: “Remember to save your changes below.”
+Q) Pin the Save button to the screen and show a warning when people leave with unsaved changes.
+R) Apply each switch the moment it is flipped, show “Saved” beside it, remove the button.
+
+## daily-154 All on One Screen
+Kofi, the head of sales, thinks the partner sign-up form looks long. He wants the 14 fields in two columns so everything fits on a laptop without scrolling. Sam, the junior designer, has built a draft of it. In a quick test, people filled in the left column and pressed Send without noticing the fields on the right.
+- Testers who missed fields in the right column: 3 of 7
+- Fields, all needed: 14
+ASK: What layout do you recommend?
+P) Keep the two columns and mark the missed fields in red when people press Send.
+Q) Use one column; only close pairs such as city and postcode share a row.
+R) Keep two columns, but give each one a heading and a border so both are easy to notice.
+
+## daily-155 Which Ones Can I Skip
+Suppliers register in Launchly with a 16-field form. Eleven fields are required and five are optional, but only the optional ones say so, in small grey text. A third of suppliers get an error for a required field they left empty. In calls, several said they guessed that phone and VAT number “couldn't be necessary”.
+- First tries with an empty required field: 34%
+- Required / optional fields: 11 / 5
+- Fields the legal team lets you remove: 0
+ASK: How do you stop people guessing?
+P) Keep the Send button disabled until all eleven required fields have been filled in.
+Q) Mark every field beside its label, as either required or optional, all the way down.
+R) Add a note at the top: “All fields are required unless they are marked optional.”
+
+## daily-156 Scrolling Back to 1978
+Contractors on Launchly must give their date of birth for insurance. The form uses the same pop-up calendar as project deadlines, and it opens on this month. To reach 1978, people press the back arrow again and again. Marcus, the product manager, wants a quick fix that people from any country can fill in correctly.
+- Typical time to enter date of birth: 52 seconds
+- Typical time for a deadline, same calendar: 4 seconds
+ASK: What should replace it for date of birth?
+P) Keep our shared calendar, but open it in 1985 so most people are closer to their year.
+Q) Use three short text boxes with visible labels above them: Day, Month and Year.
+R) Use one text box, with “DD/MM/YYYY” inside it as a light grey hint that people can follow.
+
+## daily-157 State Is Required
+Launchly's billing form was built for the United States. It requires a state from a list of 50 and a five-digit ZIP code. More new customers now come from abroad, and invoices show strange addresses. A customer in Dubai says their address has no postcode, so they typed 00000 and chose Alabama to get past the form.
+- New paying accounts outside the US: 38%
+- Non-US invoices with a false state or ZIP: 1 in 4
+- Address rules by country: Available in a library
+ASK: How do you change the form?
+P) Ask for country first, then show that country's labels and require only what its addresses use.
+Q) Add “Outside the US” to the top of the state list, and accept 00000 as a valid ZIP code.
+R) Rename the fields to “State or region” and “ZIP or postal code”, and keep both required.
+
+## daily-158 One Symbol, One Number
+Launchly accounts use a password and no second step at login. Today a password needs 8 characters with a capital, a number and a symbol, and people learn this only after an error. A big customer's security team wants stronger passwords, based on the current NIST guidelines. Jonas, the staff engineer, asks what the screen should say.
+- Sign-ups with at least one password error: 41%
+- New passwords ending in “1!”: 22%
+ASK: What do you propose?
+P) Keep today's rules, but show them above the field as a checklist that turns green as people type.
+Q) Raise it to 12 characters, keep all the character rules, and ask for a new password every 90 days.
+R) Say “Use at least 15 characters” above the field, allow any mix, and block commonly used passwords.
+
+## daily-159 Type It Twice
+People who book a Launchly training session type their email address twice, then get their joining link by email. Some links still never arrive because the address is wrong. Priya, the researcher, watched recordings and saw most people copy the first box and paste it into the second. Marcus, the product manager, wants fewer lost links.
+- Bookings with a wrong address: 3%
+- People who pasted the second address: 14 of 20
+- Typical wrong address: maya@gmial.com
+ASK: What do you change?
+P) Use one box, then show the address back in large text with “Change it” and “Resend” links.
+Q) Keep the two boxes and block pasting in the second, so people really have to type it again.
+R) Use one box and check the format as people type, so a missing @ or dot is caught at once.
+
+## daily-160 Hamsters at Five
+Launchly's voice is playful, and customers like it. When a timesheet fails to send, the message says: “Whoops! Our hamsters fell off the wheel.” Timesheets are due at 17:00 on the last day of the month, and late ones miss that month's pay. Ana, the head of brand, is happy to edit the line but wants it to sound like Launchly.
+- Failed sends in the final hour before the deadline: 70%
+- Hours already saved when this fails: Yes
+ASK: What should the message say?
+P) “Your timesheet wasn't sent. Your hours are saved. Send it again before 17:00 today.”
+Q) “Whoops! Our hamsters need a rest. Your hours are saved, so send again before 17:00.”
+R) “Well, that didn't go to plan! Give it another try, we're cheering for you all the way.”
+
+## daily-161 Did I Just Pay
+Sometimes the connection to the bank drops while a customer pays for a yearly plan. For up to an hour, Launchly itself can't know if the money was taken. The screen says “Oops, something went wrong.” Many people pay again, and some are charged twice. Jonas, the staff engineer, says an automatic email can go out as soon as the bank replies.
+- Dropped payments that had in fact gone through: 6 in 10
+- Double charges last quarter: 31
+- Yearly plan: $1,180
+ASK: What should the screen say?
+P) “We don't know yet if you paid. Please don't pay again. We'll email you within an hour.”
+Q) “Something went wrong with your payment. Please contact support and quote code 5021.”
+R) “Your payment didn't go through. Please check your card details and try again.”
+
+## daily-162 Nobody Searches Resourcer
+For a year the team has called its new screen “Resourcer”. It shows who has too much work and who has time. It launches next week, and the name is not yet in the menu, contracts or ads. Marcus, the product manager, likes the name because it sounds different from other tools. You look at what customers type into help search.
+- Help searches for “workload”, last 90 days: 412
+- Help searches for “who is free”: 160
+- Beta users who guessed what “Resourcer” does: 2 of 10
+ASK: What should the menu item be called?
+P) “Resourcer”, supported by a launch email and a short tour that teaches people the name.
+Q) “Workload”, the word customers already use, and keep “Resourcer” as our internal name.
+R) “Resourcer”, with a tooltip that says “See your team's workload” when people point at it.
+
+## daily-163 The First Thirty Characters
+Managers approve contracts from their phones. The lock screen shows the Launchly icon and roughly the first 30 characters of each notification. Today every one starts with “Launchly notification: there is an update...”, so all of them look the same. Managers told Priya, the researcher, that they stopped opening them.
+- Text visible on the managers' lock screens: About 30 characters
+- Approvals opened within an hour: 18%
+ASK: Which notification text do you choose?
+P) “Launchly: action required. Tap here to see what is waiting”
+Q) “Approval due 17:00: Rivera contract, $42,000, sent by Kofi”
+R) “You have a new approval request from Kofi: Rivera contract”
+
+## daily-164 Whitelist Your Domain
+Admins control who can join a workspace on a screen with two lists: “Whitelist” and “Blacklist”. A customer has asked for more respectful wording. Jonas, the staff engineer, says both are standard technical terms. Priya, the researcher, has just tested the screen with nine new admins, most of whom use English as a second language.
+- Admins who could explain “whitelist”: 4 of 9
+- Who sets this up: Mostly office managers
+ASK: What do you do with the two labels?
+P) Write “Domains that can join” and “Blocked domains”, and keep the old terms in help search only.
+Q) Keep the standard terms, since IT teams search for them, and add a tooltip to explain each one.
+R) Replace the words across the product with “Allowlist” and “Denylist”, the common modern terms.
+
+## daily-165 The Number That Moved
+Accountants enter an 8-digit purchase order number for each project. The field is a browser number input with small up and down arrows. Several say the number was “off by one or two” after they scrolled the page, and their invoices were rejected. Some accountants also enter these numbers on their phones between meetings.
+- Invoices rejected for a wrong order number: 46 last quarter
+- Orders entered on a phone: 3 in 10
+ASK: What do you ask the engineers to build?
+P) Keep the number input and set a lowest and highest value, so strange values are refused.
+Q) Keep the number input, but hide the small arrows so nobody can click them by accident.
+R) Use a text field that opens the number keypad on phones and checks for 8 digits.
+
+## daily-166 Valid But Wrong
+A housing charity uses Launchly Forms for its rent support application: 28 questions on six pages. An application can't be edited after it is sent. Every week people phone to correct a wrong bank digit, an old address or the wrong month. Staff then change the answers by hand, which delays the payment.
+- Correction calls each week: About 50
+- Wrong answers that were in a valid format: 8 in 10
+ASK: What do you add before Send?
+P) A page that lists every answer with a Change link, which brings people back to the list.
+Q) A dialog that asks “Are you sure? You can't change your answers after this step.”
+R) Stricter checks on each field, so wrong answers are caught before the next page opens.
+
+## daily-167 Forty Minutes, Six Documents
+Suppliers complete a security review in Launchly before they can start work. It takes about 40 minutes and needs documents that usually sit with a colleague in finance or legal. If they close the tab, everything is lost. Marcus, the product manager, has room for one change this month. Suppliers already have accounts.
+- Suppliers who finish on the first visit: 31%
+- Leavers who stop at a document question: 7 in 10
+ASK: Which change do you choose?
+P) Save every answer as people go, and let them return to a list of finished and open sections.
+Q) Add a start page that says how long it takes and lists the six documents people should have ready.
+R) Split the review into one question per page with a progress bar, so it feels shorter and lighter.
+
+## daily-168 Is It March or April
+Launchly makes a one-page project summary that agencies send to clients as a PDF. The delivery date is printed as 03/04/27. An agency in London meant 3 April. Its client in Chicago read it as March 4 and booked a venue a month early. The PDF is the same file for everyone, and it is often forwarded.
+- Clients in a different country from their agency: 44%
+- Who reads the summary: Business clients, few technical
+ASK: How should the date be written?
+P) Use the format of whoever creates the PDF, and print “DD/MM/YY” in small text below.
+Q) Write the month as a word and the year in full, like 3 April 2027, in every PDF.
+R) Use the international standard, 2027-04-03, because it always puts the year first.
+
+## daily-169 Why My Number
+Launchly's new outage alerts are sent by text message, so the set-up screen needs a phone number. The feature can't work without one. Many people stop there, and some type false numbers. In calls they say they expect sales calls. Kofi, the head of sales, has agreed in writing that his team will not get these numbers.
+- People who leave at the phone field: 29%
+- Numbers that turned out to be false: 1 in 8
+ASK: What do you add to the screen?
+P) A padlock icon beside the field, with the words “100% secure and encrypted”.
+Q) A line under it: “Only for outage alerts. Our sales team never sees it.”
+R) A link under the field: “Read how we use your data in our privacy policy”.
+
+## daily-170 Clever Subject Line
+On 1 March, all old Launchly report links will stop working, and customers must copy the new ones before then. You are writing the email that tells them. Ana, the head of brand, wants a subject line with some personality, because last month's playful one had the best open rate of the year.
+- Customers who still use old links: 2,300
+- What happens if they miss this: Shared reports break
+ASK: Which subject line do you send?
+P) “Launchly February news: important changes to report links”
+Q) “Old report links stop working on 1 March: copy new ones”
+R) “Something big is coming to your Launchly reports in March”
+

@@ -25,7 +25,7 @@ export default {
         { who: 'ana', mood: 'annoyed', says: "Still miss Lumi. But people trusted the face more than the facts, and that's not a brand I want." },
       ],
       title: 'The Assistant',
-      tagline: 'Everyone wants a sparkle button.',
+      tagline: 'Shipping the first AI feature',
       intro: `Rhea came back from an investor dinner with a new priority: Launchly AI. Version one is an assistant that summarises projects and drafts status updates. Lena knows exactly how the model fails. Kofi has already demoed it to a customer. You have six weeks.`,
       cases: [
         // ─── 1 ─────────────────────────────────────────────────────────────────
@@ -111,7 +111,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: `Ask Lena to cap summaries at three short lines so the whole thing finishes in about three seconds.`,
+              text: `Ask Lena to cap summaries at three short lines so each one finishes in about three seconds.`,
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 1 },
               reaction: { who: 'lena', mood: 'worried', says: `I can do that. They'll be very short summaries.` },
@@ -266,7 +266,7 @@ export default {
             },
             {
               id: 'B',
-              text: `Kofi's welcome screen at login, so every user sees the launch and knows their new AI teammate is there.`,
+              text: `Kofi's welcome screen at login, so each user sees the launch and knows their new AI teammate is there.`,
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 1, speed: 1 },
               reaction: { who: 'priya', mood: 'worried', says: `It'll get attention. No doubt about that.` },
@@ -364,7 +364,7 @@ export default {
         { who: 'jonas', mood: 'neutral', says: "My favourite: when the AI is down, the page still works. The plain list of changes saved us on outage day." },
       ],
       title: 'Trust',
-      tagline: 'People believe it. That\'s the problem.',
+      tagline: 'When people trust it too much',
       intro: `The assistant is live for 3,000 beta teams, and usage is climbing. Priya's recordings show what the dashboards don't: people trust the AI too much when it's wrong, and too little when it's right. Your job now is to make trust match reality.`,
       cases: [
         // ─── 7 ─────────────────────────────────────────────────────────────────
@@ -409,7 +409,7 @@ export default {
             },
             {
               id: 'C',
-              text: `Nothing in the product. High send rates show the drafts are good, so put the 72% in the investor update.`,
+              text: `No product change. High send rates show the drafts are good, so put the 72% in the investor update.`,
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 1, speed: 2 },
               reaction: { who: 'priya', mood: 'worried', says: `I'll keep logging the wrong ones, then.` },
@@ -458,7 +458,7 @@ export default {
             },
             {
               id: 'B',
-              text: `Show nothing. The scores are unreliable, so any confidence signal would mislead people more than help.`,
+              text: `Show no confidence signal. The scores are unreliable, so it would mislead people more than help.`,
               verdict: 'okay',
               meters: { users: 0, business: -1, team: -1, speed: 1 },
               reaction: { who: 'rhea', mood: 'annoyed', says: `So investors get nothing? Hm.` },
@@ -564,7 +564,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: `Add a panel listing all 40 signals with their weights, so anyone can see exactly how the score works.`,
+              text: `Add a panel listing the 40 signals with their weights, so anyone can see exactly how the score works.`,
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: -1 },
               reaction: { who: 'lena', mood: 'happy', says: `Finally, someone will look at my feature weights.` },
@@ -637,7 +637,7 @@ export default {
             },
             {
               id: 'C',
-              text: `Remove the thumbs completely. If the feedback changes nothing, the button shouldn't pretend that it does.`,
+              text: `Remove the thumbs from answers. If the feedback has no effect, the button shouldn't pretend that it does.`,
               verdict: 'okay',
               meters: { users: 0, business: -1, team: -1, speed: 1 },
               reaction: { who: 'marcus', mood: 'worried', says: `Product won't love losing their favourite button.` },
@@ -678,7 +678,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: `Show the last summary we saved for the project, so the page always looks complete and nobody notices a thing.`,
+              text: `Show the last summary we saved for the project, so the page looks complete and nobody notices a thing.`,
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 0, speed: 2 },
               reaction: { who: 'jonas', mood: 'thinking', says: `Cheap to build. I've got old summaries cached anyway.` },
@@ -727,7 +727,7 @@ export default {
         { who: 'kofi', mood: 'thinking', says: "I learned \"automatic\" and \"honest\" can go together: label the AI, and ask before training on anyone's data." },
       ],
       title: 'Automation',
-      tagline: 'From suggesting to deciding.',
+      tagline: 'Letting the AI choose',
       intro: `Next up is auto-triage: the AI reads every incoming task and picks who should own it. Kofi has promised a big customer it "does everything automatically". Lena says it's right 84% of the time. Someone has to decide what happens to the other 16%.`,
       cases: [
         // ─── 13 ────────────────────────────────────────────────────────────────
@@ -764,7 +764,7 @@ export default {
             },
             {
               id: 'B',
-              text: `Assign everything automatically, and email each team lead a daily list of the AI's picks to review.`,
+              text: `Let the AI assign each new task, and email each team lead a daily list of its picks to review.`,
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 1 },
               reaction: { who: 'kofi', mood: 'happy', says: `Automatic with a safety net. I can sell that.` },
@@ -772,7 +772,7 @@ export default {
             },
             {
               id: 'C',
-              text: `Assign everything automatically, as Kofi promised. 84% beats what many busy human triagers manage.`,
+              text: `Let the AI assign each new task, as Kofi promised. 84% beats what many busy human triagers manage.`,
               verdict: 'costly',
               meters: { users: -2, business: -2, team: 1, speed: 2 },
               reaction: { who: 'kofi', mood: 'excited', says: `That's my line for Friday!` },
@@ -920,7 +920,7 @@ export default {
             },
             {
               id: 'C',
-              text: `Send from the PM's email, signed by the PM, but only after the PM reviews and approves each update.`,
+              text: `Send from the PM's email, signed by the PM, once the PM has reviewed and approved each update.`,
               verdict: 'okay',
               meters: { users: 1, business: -1, team: 0, speed: -2 },
               reaction: { who: 'kofi', mood: 'worried', says: `Northwind said no review step. That's half the deal.` },
@@ -961,7 +961,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: `Switch every summary to the cheapest, smallest model. Same feature for everyone, at a tenth of the cost.`,
+              text: `Move summaries to the cheapest, smallest model. Free and paid keep the same feature at a tenth of the cost.`,
               verdict: 'okay',
               meters: { users: -1, business: 1, team: 0, speed: 2 },
               reaction: { who: 'jonas', mood: 'neutral', says: `One config change. Lena won't love it.` },
@@ -977,7 +977,7 @@ export default {
             },
             {
               id: 'C',
-              text: `Keep auto-summaries for everyone, but cap each free workspace at 20 AI uses a month to limit costs.`,
+              text: `Keep auto-summaries on, but cap each free workspace at 20 AI uses a month to limit costs.`,
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 0, speed: 1 },
               reaction: { who: 'rhea', mood: 'neutral', says: `Limits for free teams. Sales can upsell that.` },
@@ -1026,7 +1026,7 @@ export default {
             },
             {
               id: 'B',
-              text: `Turn it on for everyone. The terms already allow it, and better accuracy helps every customer.`,
+              text: `Turn it on across workspaces. The terms already allow it, and better accuracy helps each customer.`,
               verdict: 'costly',
               meters: { users: -2, business: -2, team: -1, speed: 2 },
               reaction: { who: 'lena', mood: 'worried', says: `Okay. I'll start the training run tonight.` },
@@ -1034,7 +1034,7 @@ export default {
             },
             {
               id: 'C',
-              text: `Turn it on for everyone, but first strip names and emails from the tasks so the data is fully anonymous.`,
+              text: `Turn it on across workspaces, but first strip names and emails from tasks so the data is fully anonymous.`,
               verdict: 'okay',
               meters: { users: -1, business: -1, team: 0, speed: 1 },
               reaction: { who: 'lena', mood: 'thinking', says: `Names in fields I can strip. Names inside task text are harder.` },
@@ -1067,8 +1067,8 @@ export default {
         { who: 'marcus', mood: 'happy', says: "Plus memory people can see and delete. Funny how \"show your work\" kept coming up." },
       ],
       title: 'Agents',
-      tagline: 'Now it can press the buttons.',
-      intro: `Launchly Agent can act across a workspace: move tasks, message people, change settings. In demos it looks like magic. In Jonas's test workspace it has already archived a whole board and messaged a client at 3am. Every design choice now decides what the AI is allowed to do.`,
+      tagline: 'An AI that takes actions',
+      intro: `Launchly Agent can act across a workspace: move tasks, message people, change settings. The demos went well. In Jonas's test workspace it has already archived a whole board and messaged a client at 3am. Your designs now decide what it is allowed to do.`,
       cases: [
         // ─── 19 ────────────────────────────────────────────────────────────────
         {
@@ -1260,7 +1260,7 @@ export default {
             },
             {
               id: 'C',
-              text: `Run it alone every night, as Northwind asked. The savings are the whole point, and 94% is a really strong hit rate.`,
+              text: `Run it alone each night, as Northwind asked. The savings are the main point, and 94% is a really strong hit rate.`,
               verdict: 'costly',
               meters: { users: -2, business: -2, team: -1, speed: 2 },
               reaction: { who: 'lena', mood: 'worried', says: `Then please take my name off the model.` },
@@ -1372,7 +1372,7 @@ export default {
             },
             {
               id: 'C',
-              text: `Show "Remembered: …" with Undo when it saves something, and a page to see, edit and delete every memory.`,
+              text: `Show "Remembered: …" with Undo when it saves something, and a page to see, edit and delete each memory.`,
               verdict: 'strong',
               meters: { users: 2, business: 2, team: 1, speed: -1 },
               reaction: { who: 'marcus', mood: 'neutral', says: `More UI, but fair. It's their information.` },
@@ -1405,7 +1405,7 @@ export default {
         { who: 'rhea', mood: 'thinking', says: "I fought the off switch. Turns out control is why people kept AI on. Same with telling them it's an AI." },
       ],
       title: 'At Scale',
-      tagline: 'Millions of answers, one reputation.',
+      tagline: 'AI in thousands of workspaces',
       intro: `Launchly AI now runs in 9,000 workspaces and writes two million summaries a month. Investors are happy. The hard questions have changed: does it actually help, who is it failing, and what happens when you change the model underneath everyone?`,
       cases: [
         // ─── 25 ────────────────────────────────────────────────────────────────
@@ -1545,7 +1545,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: `Make the answer area an assertive live region, so every new word is read out the moment it appears.`,
+              text: `Make the answer area an assertive live region, so each new word is read out the moment it appears.`,
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 0, speed: 2 },
               reaction: { who: 'jonas', mood: 'neutral', says: `Easy. One attribute.` },
@@ -1561,7 +1561,7 @@ export default {
             },
             {
               id: 'C',
-              text: `Add a setting to turn off streaming, so screen reader users can choose to get each whole answer at once.`,
+              text: `Add a setting to turn off streaming, so screen reader users can choose to get each answer in one go.`,
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 1 },
               reaction: { who: 'jonas', mood: 'neutral', says: `A setting is easy. Finding it is the hard part.` },
@@ -1601,7 +1601,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: `Ask Lena to turn the model's randomness down to zero, so the same question always gets the same answer.`,
+              text: `Ask Lena to turn the model's randomness down to zero, so the same question gets the same answer each time.`,
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 1 },
               reaction: { who: 'lena', mood: 'thinking', says: `I can. It'll be consistent. Not necessarily right.` },
@@ -1617,7 +1617,7 @@ export default {
             },
             {
               id: 'C',
-              text: `Add "Numbers are AI estimates" under every answer that has a number in it, so people know to check.`,
+              text: `Add "Numbers are AI estimates" under answers that contain a number, so people know to check.`,
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 0, speed: 2 },
               reaction: { who: 'marcus', mood: 'worried', says: `So Rhea shows the board an estimate of a count?` },
@@ -1658,7 +1658,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: `Switch tonight for everyone. The benchmarks are clear, and every day on the old model costs us money.`,
+              text: `Switch the full user base tonight. The benchmarks are clear, and each day on the old model costs us money.`,
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 0, speed: 2 },
               reaction: { who: 'lena', mood: 'worried', says: `Okay. I'll be on call tonight.` },
@@ -1724,7 +1724,7 @@ export default {
             },
             {
               id: 'B',
-              text: `One switch for the whole workspace: AI on or off. Simple to build and simple to explain to everyone.`,
+              text: `One workspace-wide switch: AI on or off. Simple to build, and simple for admins and customers to understand.`,
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 1 },
               reaction: { who: 'kofi', mood: 'neutral', says: `Meridian will flip it off for everyone. But they'll sign.` },

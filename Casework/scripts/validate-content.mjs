@@ -43,10 +43,10 @@ function checkCase(c, where, track) {
   if (c.place && !PLACES.includes(c.place)) err(`unknown place "${c.place}"`);
   if (c.time && !/^(Mon|Tue|Wed|Thu|Fri|Sat|Sun) \d{2}:\d{2}$/.test(c.time)) err(`time "${c.time}" should look like "Mon 09:40"`);
 
-  if (!Array.isArray(c.cast) || c.cast.length < 1 || c.cast.length > 3) err('cast must list 1–3 people');
+  if (!Array.isArray(c.cast) || c.cast.length < 1 || c.cast.length > 3) err('cast must list 1 to 3 people');
   (c.cast || []).forEach(p => { if (!CAST.includes(p)) err(`unknown cast member "${p}"`); });
 
-  if (!Array.isArray(c.scene) || c.scene.length < 2 || c.scene.length > 4) err('scene must have 2–4 beats');
+  if (!Array.isArray(c.scene) || c.scene.length < 2 || c.scene.length > 4) err('scene must have 2 to 4 beats');
   (c.scene || []).forEach((b, i) => {
     if (!c.cast?.includes(b.who)) err(`scene[${i}].who "${b.who}" is not in cast`);
     if (!MOODS.includes(b.mood)) err(`scene[${i}].mood "${b.mood}" invalid`);
@@ -56,7 +56,7 @@ function checkCase(c, where, track) {
 
   if (!c.situation) err('missing situation');
   else if (len(c.situation) < 120 || len(c.situation) > 460) err(`situation is ${len(c.situation)} chars (aim 150-420, max 460)`);
-  if (/[–—]/.test(JSON.stringify(c))) err('contains an em/en dash; use a plain hyphen or rewrite');
+  if (/[\u2013\u2014]/.test(JSON.stringify(c))) err('contains an em/en dash; use a plain hyphen or rewrite');
   if (!c.takeaway) err('missing takeaway');
   else if (len(c.takeaway) > 140) err(`takeaway is ${len(c.takeaway)} chars (max 140)`);
   if (!c.sayIt) err('missing sayIt');
@@ -69,7 +69,7 @@ function checkCase(c, where, track) {
   }
 
   if (c.kind === 'decision') {
-    if (!Array.isArray(c.evidence) || c.evidence.length < 1 || c.evidence.length > 3) err('decision needs 1–3 evidence items');
+    if (!Array.isArray(c.evidence) || c.evidence.length < 1 || c.evidence.length > 3) err('decision needs 1 to 3 evidence items');
     (c.evidence || []).forEach((e, i) => { if (!e.label || !e.value) err(`evidence[${i}] needs label and value`); });
     const ch = c.choices || [];
     if (ch.length !== 3) err('decision needs exactly 3 choices');
@@ -78,7 +78,7 @@ function checkCase(c, where, track) {
     const lens = ch.map(x => len(x.text));
     const mean = lens.reduce((a, b) => a + b, 0) / (lens.length || 1);
     ch.forEach((x, i) => {
-      if (len(x.text) < 50 || len(x.text) > 130) err(`choice ${x.id} is ${len(x.text)} chars (aim 60–120)`);
+      if (len(x.text) < 50 || len(x.text) > 130) err(`choice ${x.id} is ${len(x.text)} chars (aim 60 to 120)`);
       if (Math.abs(len(x.text) - mean) > mean * 0.15) err(`choice ${x.id} length ${len(x.text)} is more than ±15% from mean ${Math.round(mean)}`);
       if (!x.outcome) err(`choice ${x.id} has no outcome`);
       else if (len(x.outcome) > 260) err(`choice ${x.id} outcome is ${len(x.outcome)} chars (max 260)`);
@@ -96,7 +96,7 @@ function checkCase(c, where, track) {
     });
   } else if (c.kind === 'spot') {
     if (!c.mock || !c.mockSpec) err('spot needs mock and mockSpec');
-    if (!Array.isArray(c.hotspots) || c.hotspots.length < 3 || c.hotspots.length > 5) err('spot needs 3–5 hotspots');
+    if (!Array.isArray(c.hotspots) || c.hotspots.length < 3 || c.hotspots.length > 5) err('spot needs 3 to 5 hotspots');
     if (c.taps !== (c.hotspots?.length || 0) + 2) err('taps must equal hotspots + 2');
     (c.hotspots || []).forEach(h => {
       if (!h.id || !h.label || !h.explain) err('each hotspot needs id, label, explain');
@@ -139,7 +139,7 @@ for (const file of files) {
     if (!isDaily) {
       for (const kind of ['briefing', 'retro']) {
         const beats = ch[kind];
-        if (!Array.isArray(beats) || beats.length < 3 || beats.length > 5) { report('error', ch.id, `${kind} needs 3–5 beats`); continue; }
+        if (!Array.isArray(beats) || beats.length < 3 || beats.length > 5) { report('error', ch.id, `${kind} needs 3 to 5 beats`); continue; }
         if (new Set(beats.map(b => b.who)).size < 2) report('error', ch.id, `${kind} needs at least 2 different speakers`);
         beats.forEach((b, i) => {
           if (!CAST.includes(b.who)) report('error', ch.id, `${kind}[${i}].who "${b.who}" is not a cast member`);
@@ -162,7 +162,7 @@ for (const file of files) {
   if (ratio > 0.35) report('error', rel, `strong choice is the longest in ${Math.round(ratio * 100)}% of decisions (max 35%)`);
 
   const handsOn = all.filter(c => c.kind !== 'decision').length;
-  if (!isDaily && (handsOn < 3 || handsOn > 4)) report('warn', rel, `${handsOn} hands-on cases (aim 3–4)`);
+  if (!isDaily && (handsOn < 3 || handsOn > 4)) report('warn', rel, `${handsOn} hands-on cases (aim 3 to 4)`);
 
   for (let i = 2; i < all.length; i += 1) {
     if (all[i].place && all[i].place === all[i - 1].place && all[i].place === all[i - 2].place) {

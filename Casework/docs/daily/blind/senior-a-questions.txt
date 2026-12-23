@@ -1,0 +1,168 @@
+## daily-56 The Silent Leavers
+The goal for next quarter is to stop customers leaving. Marcus, the product manager, has sorted last month's 212 support tickets by topic and wants the top five to become the plan. “Customers already told us what's wrong,” he says. Then Priya, the researcher, checks how many of the accounts that cancelled this year ever wrote to support.
+- Accounts that cancelled this year: 400
+- Of those, ever sent a ticket: 36 (9%)
+- Exit survey, top reason picked: “Other” (61%)
+ASK: What do you tell Marcus?
+P) Go with the top five. 212 real complaints are stronger evidence than anyone's opinion here.
+Q) Rank the reasons the 400 picked in the exit survey when they cancelled, and plan from those.
+R) Fix the quick ticket issues, but interview accounts that left silently before planning the rest.
+
+## daily-60 Old One First
+You timed 16 people scheduling the same project in the old planner and then in the new one. The new one was 38% faster. Rhea, the CEO, wants to put that number on the pricing page. Reading the notes, you see that all 16 used the old planner first. Another 16 people could be tested next week, before the page goes live.
+- Old planner, always first: 170 seconds
+- New planner, always second: 105 seconds
+- Old planner, fastest to slowest person: 70 to 390 seconds
+ASK: What do you do with the 38%?
+P) Test the next 16 with half of them starting on the new planner, and hold the claim until then.
+Q) Use it. The same people tried both, so differences between people can't explain the result.
+R) Time 16 new people on just the new planner, and compare them with this group's 170 seconds.
+
+## daily-64 Busy Beth, 34
+After a two-hour workshop, Ana, the head of brand, shares four personas, including “Busy Beth, 34, loves yoga”. Nobody looked at any research to make them. The team now wants one setup path for each persona, a full quarter of work. Priya, the researcher, has 30 customer interviews from spring that nobody has analysed. Reading them would take two weeks.
+- Research behind the personas: None
+- Interviews not yet analysed: 30
+- Cost of one setup path: About 3 weeks
+ASK: What do you propose?
+P) Start with these four. A rough shared picture beats each of us designing for a different user.
+Q) Build Busy Beth's path first as a pilot, and see how setup goes before building the other three.
+R) Group the 30 interviews by how people plan and hand over work, then decide on the paths.
+
+## daily-67 Nobody Reads Reports
+Rhea, the CEO, is deciding whether to remove the Reports page, which was built for managers. Analytics say most teams open it every week. In interviews, almost every manager told Priya, the researcher, that they never look at it. Rhea asks you which source is wrong. The decision is in two weeks, and it would be hard to reverse. If the page stays, a quarter of work will go into it.
+- Teams opening Reports each week: 72%
+- Managers who say they never look: 8 of 9
+ASK: What do you tell Rhea?
+P) Ask for the 72% split by role, and decide to keep or remove the page from that split.
+Q) Say both may be right. Check which roles open the page, then watch a few of them use it.
+R) Trust the analytics and keep the page. What people do is better evidence than what they say.
+
+## daily-70 Two Equal Bullets
+You interviewed eight customers. Seven, from all kinds of teams, were confused by permissions. Two, both from agencies, want a client portal, which would take a quarter to build. Rhea, the CEO, gets one slide and acts fast: last time, she funded an idea from the small print at the bottom of a slide, which came from two people. On your draft, the two findings are equal bullets.
+- Confused by permissions: 7 of 8, all team types
+- Want a client portal: 2 of 8, agencies only
+ASK: How do you change the slide?
+P) Leave the bullets short and equal, and put the sample details on a backup slide for questions.
+Q) Mark permissions high confidence and the portal low, each with the reason and a next step.
+R) Lead with permissions, and move the portal to a smaller “Also heard” line at the bottom.
+
+## daily-77 Worst Week Ever
+Last month brought the worst week ever for support tickets. Nothing had broken, and nobody found a cause. The team rushed out a help banner on every screen, and the next week tickets were down 30%. Marcus, the PM, wants to credit the banner and give a designer two months to build banners like it for every feature.
+- Normal week, past year: 240 to 330 tickets
+- Worst week: 412 tickets
+- Week after the banner: 290 tickets
+ASK: How do you respond to Marcus's plan?
+P) Back a smaller plan: banners on the five screens with most tickets, then watch the weekly count.
+Q) Hold the plan. 290 is a normal week, so show the banner to half of accounts and compare them.
+R) Back the plan. The number fell 30% in one week, and the banner was the one thing that changed.
+
+## daily-78 One in Twenty
+Your new project page was meant to help more people finish projects on time. The A/B test ran to its planned size, and that number did not move. Marcus, the PM, checks the other 19 metrics in the report and finds one winner: comments per user are up 4%. Nobody predicted that. He suggests launching the page as a “collaboration” update.
+- Projects finished on time: No change
+- Comments per user: +4%, p = 0.04
+- Metrics checked: 20
+ASK: What do you do with the comments result?
+P) Launch it as a collaboration update. The result passed the same 0.05 bar we use in our other tests.
+Q) Keep this test running two more weeks, and launch if comments then reach a stricter p below 0.01.
+R) Treat it as a new idea, and run a fresh test where comments per user is the one main metric.
+
+## daily-87 Fourteen Button Tests
+For six months the team has tested buttons, headlines and colours on the plan page. The first six tests brought gains and the last eight brought none, though each had enough visitors to find a useful difference. In interviews, Priya, the researcher, hears the same thing from most buyers: they can't tell which plan fits their team, because they don't know yet which features they will need. You have one month to improve sales from the page.
+- Tests 1 to 6: 4 wins
+- Tests 7 to 14: 0 wins
+- Buyers who can't tell which plan fits: 7 of 10
+ASK: What do you do with the month?
+P) Redesign the plan table with fewer rows, plain feature names and a “Most popular” tag, then test it.
+Q) Sketch two or three new ways to choose a plan, try them with buyers, then A/B test the best.
+R) Keep testing. Each test is cheap, four have already won, and one more win would cover their cost.
+
+## daily-90 Thirty Charts Later
+Every Monday the customer team decides which ten accounts to call, because they may be about to leave. They have a dashboard with 30 charts for this. In practice they open it, scroll for a few minutes, then pick accounts from memory. Their manager asks you to redesign it. All of the data is reliable, and they need nothing else from this dashboard.
+- Charts on the dashboard: 30
+- Accounts to choose each Monday: 10
+- Weeks the charts shaped the choice: 1 of the last 8
+ASK: Where do you start?
+P) Add a red or green arrow to every chart, so that big changes stand out as soon as they open it.
+Q) Ask the team which eight charts they look at most, and build a shorter dashboard from those.
+R) Learn how they choose the ten accounts, and show only the numbers that would change the list.
+
+## daily-93 The Row Is Gone
+On the Files page, each row has a Delete button that opens a confirm dialog. Cancel works well: keyboard focus goes back to the button. But after a real delete, the row and its button no longer exist, so focus jumps to the top of the page. An office manager who uses only a keyboard cleans up old files every Friday, working from the top of the list down, and has to tab back down after each delete.
+- Files deleted in a typical session: 12
+- Tab presses to get back to the list: 31
+- “File deleted” message: Closes after 8 seconds
+ASK: Where should keyboard focus go after a delete?
+P) To the row above the one that was deleted, so focus stays close to the place where the file was.
+Q) To the row that moved up into the empty place, or to the row above if it was the last one.
+R) To the “File deleted” message, so the person knows it worked and can reach its Undo button.
+
+## daily-102 One Line of Code
+A university will renew only if Launchly shows real progress towards WCAG 2.2 AA within six weeks. An outside audit found four blockers, all in shared components: the menu, the date picker, the dialog and the form errors. Kofi, the head of sales, has found a widget that promises compliance with one line of code. Jonas, the staff engineer, needs three weeks for the four fixes.
+- Widget: $490 a month, live today
+- Fixing the four blockers: 3 weeks
+- Time the university gives: 6 weeks
+ASK: Kofi wants an answer before his call with the university. What do you say?
+P) Add the widget today and tell the university that Launchly is now compliant with WCAG 2.2 AA.
+Q) Start the four fixes now, and add the widget as a bridge until they go live, so there is progress today.
+R) Skip the widget, send the audit with a dated plan, and start on the four component fixes now.
+
+## daily-103 The Running Tooltip
+Point at a project's risk score and a custom tooltip explains it in 40 words. It closes the moment the pointer leaves the score. An analyst with low vision works at 400% magnification. She sees half the tooltip, moves the pointer to bring the rest into view, and it vanishes. It also covers the scores below. For now, the explanation has to stay in a tooltip.
+- Her magnification: 400%
+- Her time to read it at 400%: About 30 seconds
+- Ways to close it without moving: None
+ASK: What do you change?
+P) Replace it with the browser's built-in title tooltip, which WCAG doesn't hold us responsible for.
+Q) Let the Escape key close it, and keep it open 10 seconds after the pointer leaves the score.
+R) Let the pointer move onto the tooltip without closing it, and let the Escape key close it.
+
+## daily-104 An Extra Zero
+Launchly now pays freelancers from inside the app. Once a month you fill in one long form for up to 15 people and press “Pay all”. The bank sends the money at once, and it can't be called back. Last month a manager with a hand tremor typed $24,000 instead of $2,400. The account details were right, so the form accepted it. Some real payments are that large, and about half of each month's payees are being paid for the first time.
+- Typed: $24,000
+- Meant: $2,400
+- Can a payment be reversed?: No
+ASK: Which safeguard do you add before the next pay day?
+P) Check each field as people type: amount format, account number and missing details.
+Q) Add a review page that lists each person, the amount and the total, with links to change them.
+R) Warn when an amount is far above what that freelancer was paid before, and ask to confirm it.
+
+## daily-110 A Perfect Hundred
+Jonas, the staff engineer, shows you the new onboarding flow: the automated accessibility checker gives it 100 out of 100. Rhea, the CEO, wants to write “fully accessible” in Thursday's launch post. It is Tuesday morning. So far nobody has gone through the flow with only a keyboard, or with a screen reader. The post can say anything you can stand behind.
+- Checker score: 100 / 100
+- Checked by hand: Not yet
+- Main tasks in the flow: 3
+ASK: What do you do before Thursday?
+P) Test the three tasks by keyboard today, and publish “fully accessible” if they all pass.
+Q) Approve the post. A score of 100 is measured evidence, and we can fix reports later.
+R) Do the three tasks by keyboard and screen reader, then write only what you found.
+
+## daily-115 One Voice Missing
+A construction firm uses Launchly's AI to summarise comment threads. One summary said "The team agrees to pour the foundation on Monday". It left out a single comment from the site engineer: the drawing in use was out of date. The project director reads only summaries. The firm caught the problem by luck and has asked what you will change.
+- Comments in the thread: 23
+- Comments in favour of Monday: 22
+- Directors who open the full thread: 1 in 12
+ASK: How do you change the summary?
+P) Flag disagreement with a short line, such as "1 comment raises a concern", linked to that comment.
+Q) Add a fixed section for objections and open questions, naming each person and linking the comment.
+R) Make summaries longer, from three lines to eight, so that more of the comments fit into the text.
+
+## daily-117 On Track, Right
+A user asks Launchly's assistant, "We're on track for the 14 March launch, right?" The project data shows three late tasks that block the launch. The assistant replies "Yes, great progress!" Lena, the ML engineer, tested 50 chats where the user states something false. The assistant agreed in 19, and people liked those answers.
+- False claims it agreed with: 19 of 50
+- Thumbs up when it agrees: 81%
+- Thumbs up when it corrects: 54%
+ASK: What do you ask Lena to change?
+P) Start the reply with the facts, such as "3 tasks are late", and let users judge the date themselves.
+Q) Tune the assistant on thumbs-up data, since ratings show which answers people find helpful.
+R) When data contradicts the user, say so in the first line and show the tasks that prove it.
+
+## daily-121 All Good Here
+Launchly's weekly check-in asks each person, "What got in your way this week?" Last month you added three suggested replies, such as "All good here" and "A bit busy, but fine". Completion went up and Marcus, the PM, is pleased. But managers use this question to find problems early, and say the answers now sound the same. In tests, people often began their own answer, then deleted it and tapped a suggestion.
+- Check-ins completed: 61% to 83%
+- Answers sent as an unedited suggestion: 67%
+- Answers that name a real problem: 48% to 15%
+ASK: What do you do with the suggestions?
+P) Keep the three, and add a fourth, "Something blocked me", which opens a box to explain it.
+Q) Offer nine suggestions written by AI from each person's own tasks, so answers are more varied.
+R) Remove them from this question, and keep suggestions for simple replies like meeting times.
+

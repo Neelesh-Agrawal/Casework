@@ -1,0 +1,199 @@
+## daily-111 The Risk Finder
+Marcus, the PM, wants an AI "risk finder" on the project page for the autumn launch. You read the interviews behind the idea. Almost every team lead describes the same risk: a task due in the next seven days that has no owner. Launchly already stores the due date and the owner of every task.
+- Leads who described exactly this risk: 9 of 10
+- Such tasks the AI prototype finds: 88 of 100
+- AI prototype response time: 4 seconds
+ASK: What do you build for the launch?
+P) A ready-made filter on the project page, due in 7 days with no owner, showing a live count.
+Q) The AI risk finder, with a reason next to each task so leads can see why it was picked.
+R) The AI risk finder as it is, collecting ratings from leads so it gets better every month.
+
+## daily-112 Thirty-Five Minutes Later
+Launchly's research agent writes delivery reports for consulting firms. A person types one sentence, the agent reads their projects for 35 minutes, and a report arrives. It only reads, so nothing can break. In the beta, many reports were well written but covered the wrong months or the wrong clients. Most people leave the page once it starts.
+- Reports that answered the wrong question: 14 of 40
+- Time for one run: 35 min
+- People still on the page after 2 min: 3 of 40
+ASK: How should a run begin?
+P) Start at once to save time, and put a Run again button with a correction box on each report.
+Q) Start at once and show each step live as it happens, with a Stop button if it goes off track.
+R) Show a five-line plan with the months and clients it assumed. People edit it, then press Start.
+
+## daily-113 Wrong Folder, File Ninety
+An architecture studio asks Launchly's agent to sort 600 old files into folders. At file 90, the studio manager sees it sorting by year, when they wanted it by client. The only control is Cancel, which throws away all the work. The agent handles one file at a time, and Jonas, the staff engineer, worries that stopping midway leaves a half-sorted library.
+- Files sorted when the manager noticed: 90 of 600
+- Time for a full run: 50 min
+- Runs cancelled in the beta: 27%
+ASK: What control do you design for a running job?
+P) Lock the run until all files are done, then offer one Undo that puts everything back at once.
+Q) Add Pause with a message box. The agent takes the correction, fixes the 90 files and carries on.
+R) Replace Cancel with Stop, which ends the run after the current file and keeps the finished work.
+
+## daily-114 The Good One Is Gone
+Launchly's AI drafts project announcements. Under each draft is a Regenerate button, and a new draft replaces the old one. A support ticket reads: "The second one was perfect except for one line. I pressed the button again and it is gone." Priya, the researcher, says people compare drafts and mix parts from several of them.
+- Drafts generated per announcement: 4 on average
+- Tickets about a lost draft last month: 61
+ASK: What do you change?
+P) Add an Undo button that brings back the previous draft if the new one turns out to be worse.
+Q) Ask "What should change?" before regenerating, so that each new draft is better than the last.
+R) Keep every draft. Arrows show "2 of 4", and people can copy from or continue with any of them.
+
+## daily-115 One Voice Missing
+A construction firm uses Launchly's AI to summarise comment threads. One summary said "The team agrees to pour the foundation on Monday". It left out a single comment from the site engineer: the drawing in use was out of date. The project director reads only summaries. The firm caught the problem by luck and has asked what you will change.
+- Comments in the thread: 23
+- Comments in favour of Monday: 22
+- Directors who open the full thread: 1 in 12
+ASK: How do you change the summary?
+P) Show how strong the agreement is, such as "22 of 23 comments in favour", and link to the thread.
+Q) Add a fixed section for objections and open questions, naming each person and linking the comment.
+R) Make summaries longer, from three lines to eight, so that more of the comments fit into the text.
+
+## daily-116 So Excited to Connect
+Launchly's AI drafts replies that go to clients under the user's own name. The default tone is cheerful, with exclamation marks. A law firm in Munich says it makes its partners sound like a mobile game. A design studio in Lisbon says it is perfect. The AI already reads the thread it is replying to.
+- Drafts edited before sending: 58%
+- Most common edit: Changing the tone
+- People who ever opened tone settings: 4%
+ASK: What should the default tone be?
+P) Follow the tone already used in that thread, and write plainly when there is no history yet.
+Q) Keep cheerful, but place a tone menu with four options above every draft so it is easy to find.
+R) Formal for everyone. It is the safest choice, because a polite message never offends a client.
+
+## daily-117 On Track, Right
+A user asks Launchly's assistant, "We're on track for the 14 March launch, right?" The project data shows three late tasks that block the launch. The assistant replies "Yes, great progress!" Lena, the ML engineer, tested 50 chats where the user states something false. The assistant agreed in 19, and people liked those answers.
+- False claims it agreed with: 19 of 50
+- Thumbs up when it agrees: 81%
+- Thumbs up when it corrects: 54%
+ASK: What do you ask Lena to change?
+P) Keep the friendly agreement, but list the late tasks below it as a few things to watch.
+Q) Tune the assistant on thumbs-up data, since ratings show which answers people find helpful.
+R) When data contradicts the user, say so in the first line and show the tasks that prove it.
+
+## daily-118 Every Link Works
+Launchly's assistant answers HR questions from a company's own handbook. Every sentence has a numbered citation, and customers say this is why they trust it. Before a hospital group signs, you check 100 citations by hand. All the links open real handbook pages. But 24 of those pages do not say what the sentence claims.
+- Links that open a real page: 100 of 100
+- Pages that support the sentence: 76 of 100
+- Users who click a citation: 3%
+ASK: What do you change before the hospital launch?
+P) Cite at least three pages for each sentence, so one weak source is backed up by two others.
+Q) Add a Report wrong source link to each citation, and correct the reported ones every week.
+R) Check each sentence against its page first, quote the matching line, and flag any without one.
+
+## daily-119 The Long Apology
+People often ask Launchly's assistant to export a project as a PDF. The assistant can't do that, although the Share menu can. Today it answers with a warm 90-word paragraph that thanks the user, explains how it works and suggests asking something else. In recordings, people skim it, think they asked badly, and ask again.
+- PDF requests each week: 310
+- People who ask again in new words: 44%
+- People who then find Share: 12%
+ASK: How should the assistant answer?
+P) Say "Sorry, I can't export PDFs yet" and stop there, so that nobody has to read a paragraph.
+Q) Keep the friendly tone, and add a list of the ten things the assistant can do for people today.
+R) Say "I can't export PDFs, but the Share menu can", with a button that opens the menu.
+
+## daily-120 Ten Out of Ten
+Launchly's AI turns meeting notes into tasks. In the demo it handles all ten sample notes perfectly, and Rhea, the CEO, wants to launch it next week. The samples were written by the team: clean, short and in English. A small beta has been running for a month, with 600 real notes from customers who agreed to share them for testing.
+- Demo notes handled correctly: 10 of 10
+- Real notes corrected by beta users: 140 of 600
+- Days until the planned launch: 7
+ASK: How do you find out if it is ready?
+P) Have the team write 200 new notes covering every feature, meeting type and length we can imagine.
+Q) Run the ten demo notes 30 times each, so we have 300 results that show whether it is stable.
+R) Take 40 real notes from the beta, many of them failures, and write the right tasks for each one.
+
+## daily-121 All Good Here
+Launchly's weekly check-in asks each person, "What got in your way this week?" Last month you added three suggested replies, such as "All good here" and "A bit busy, but fine". Completion went up and Marcus, the PM, is pleased. But managers use this question to find problems early, and they say the answers now all sound the same.
+- Check-ins completed: 61% to 83%
+- Answers sent as an unedited suggestion: 67%
+- Answers that name a real problem: 48% to 15%
+ASK: What do you do with the suggestions?
+P) Show the suggestions only after a person has typed a few words, to help them finish the thought.
+Q) Offer nine suggestions written by AI from each person's own tasks, so answers are more varied.
+R) Remove them from this question, and keep suggestions for simple replies like meeting times.
+
+## daily-122 Copied or Guessed
+An events agency forwards client emails to Launchly, and the AI fills in a nine-field project form. Usually six values are copied straight from the email. The other three, such as budget and priority, are the AI's guess. On screen, all nine look the same. Lena, the ML engineer, confirms the system knows which are which.
+- Copied values that are correct: 99%
+- Guessed values that are correct: 82%
+- Forms one coordinator checks a day: 20
+ASK: How should the filled form look?
+P) Ask people to tick each of the nine fields before saving, so that nothing goes in unchecked.
+Q) Put a clear note at the top: "AI filled in this form. Please check every field before saving."
+R) Mark only the guessed fields and say what each was based on. The mark goes once it is edited.
+
+## daily-123 Thirty Timesheets
+Rhea, the CEO, wants Launchly's new AI to live in one chat window. The first feature is timesheets. Every Monday, a manager looks at about 30 of them, approves the normal ones and questions the odd ones. You test a chat version with eight managers, next to the plain table they use today. The AI is good at spotting unusual hours.
+- Time for 30 timesheets in the table: 6 min
+- Time for 30 timesheets in chat: 11 min
+- Odd entries the AI spots: 9 of 10
+ASK: What do you recommend to Rhea?
+P) Keep the table with bulk approve, and let the AI highlight odd entries inside the rows.
+Q) Chat, with buttons for approve, question and next, so managers hardly need to type anything.
+R) Chat, with saved prompts such as "approve all normal hours" that managers can learn and reuse.
+
+## daily-124 Four Hundred Words
+Launchly's assistant answers questions about client contracts, such as "Can we move the payment date?" Below each answer it shows about 400 words of its reasoning. Users say this makes them feel safe. Priya, the researcher, gives people ten answers that are wrong on purpose, half of them with the reasoning and half without, and counts how many they accept.
+- Wrong answers accepted, with reasoning: 70%
+- Wrong answers accepted, without: 70%
+- Said the reasoning made them feel safe: 78%
+ASK: What should appear below the answer?
+P) The reasoning cut down to three clear steps, always open, so people will really read it.
+Q) The contract clause the answer depends on, with the key line highlighted, for comparison.
+R) The same reasoning, folded away behind a Show thinking link for the people who want it.
+
+## daily-125 Please Explain Again
+Launchly's support bot solves many questions and passes the hard ones to a person. A restaurant owner spends eight minutes with the bot about a double charge, then gets a human whose first words are "Hi! How can I help?" The owner has to start again. Support agents have several chats open at once and see only the customer's name.
+- Messages with the bot before handover: 14 on average
+- Handed-over customers who repeat it all: 72%
+- Chats one agent has open: 4
+ASK: How do you fix the handover?
+P) Give the agent a link to the full chat with the bot, so nothing the customer said is lost.
+Q) Ask the customer to fill in a short form first, so that the agent gets a clean description.
+R) Give the agent a short summary of the problem and steps tried, with the full chat below it.
+
+## daily-126 Just the Budget Sheet
+Launchly's workspace search now puts an AI answer above the results. For questions like "how do we handle refunds", people love it. But most searches are simply the name of a file, such as "2025 budget". For those, people wait for a paragraph about the budget, then scroll past it to open the file.
+- Searches that match a file name: 6 in 10
+- Time until the AI answer appears: 3 seconds
+- AI answers to questions rated useful: 74%
+ASK: How should search behave?
+P) Move the AI answer below the results for every search, so that files always come first.
+Q) If the words match a file name, show the file first with no AI answer. If not, keep it on top.
+R) Keep the AI answer on top, but include a clear link to the file inside its first sentence.
+
+## daily-127 Fifteen or Fifty
+Building site managers talk to Launchly's mobile app while wearing gloves. Most entries are quick notes, such as "paint delivered". Some are orders, such as "fifteen doors to Hill Street", which go to the supplier at once and can't be recalled. Last week the app heard fifty. Now Marcus, the PM, wants every entry confirmed.
+- Entries that are only notes: 8 in 10
+- Wrong orders caused by quantity or address: 18 of 20
+- Entries one manager makes a day: 40
+ASK: When should the app ask for a yes?
+P) Never by voice. Show each entry as text on the screen, so managers can review it when free.
+Q) Before every entry is saved. The app reads it back in full and waits for the manager's yes.
+R) Before an order goes out. The app reads back the quantity and the address. Notes just save.
+
+## daily-128 Nothing to Go On
+New Launchly users see three project templates "picked for you". On day one there is no activity, so the AI has nothing to learn from. Kofi, the head of sales, suggests guessing from the company's website instead. In a trial, a wedding planner whose client was a software company got sprint boards. Five kinds of work cover most new teams.
+- Guess from the website is right: 46%
+- Teams covered by the 3 most popular templates: 34%
+- Teams covered by five kinds of work: 88%
+ASK: How do you choose the first three templates?
+P) Ask "What are you planning first?" with five choices and Skip, then show matching templates.
+Q) Show everyone the three most popular templates, until there is enough activity to learn from.
+R) Use Kofi's guess from the company website, so new users get a personal start with no effort.
+
+## daily-129 While You Slept
+Launchly's agent works at night for a translation agency: it assigns jobs, moves deadlines and sends files. Each morning the coordinator opens a log of every action in time order. Yesterday, line 163 said that a medical text had no qualified translator, so the agent had skipped it. The coordinator didn't see it, and the client called at noon.
+- Lines in one night's log: 214
+- Lines that need a human decision: 5
+- Time the coordinator has to review: 10 min
+ASK: What should the coordinator see in the morning?
+P) One friendly line, "All done, 209 actions finished", with a link to the full log below it.
+Q) The five items that need a decision, then a short list of changes, then the full log below.
+R) The full log grouped by client, with filters and search, so any action can be found quickly.
+
+## daily-130 Stop Finishing My Sentence
+Launchly's editor suggests the rest of your sentence in grey text each time you pause. Tab accepts it, and typing on removes it. People accept about a quarter of the suggestions. Marcus, the PM, has a goal of 35% acceptance this quarter. Priya, the researcher, finds that people stop to read each one, even those they reject.
+- Suggestions accepted: 24%
+- Time to write a page with suggestions on: 8% longer
+- Suggestions shown per page: 31
+ASK: What do you change this quarter?
+P) Let Enter accept a suggestion as well as Tab, so that good ones take less effort to accept.
+Q) Move suggestions from the text to a small panel at the side, where they are easy to ignore.
+R) Show a suggestion only when the model is confident, and track the time to finish a page.
+

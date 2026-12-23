@@ -1,0 +1,179 @@
+## daily-124 Four Hundred Words
+Launchly's assistant answers questions about client contracts, such as "Can we move the payment date?" Below each answer it shows about 400 words of its reasoning. Users say this makes them feel safe. Priya, the researcher, gives people ten answers that are wrong on purpose, half of them with the reasoning and half without, and counts how many they accept.
+- Wrong answers accepted, with reasoning: 70%
+- Wrong answers accepted, without: 70%
+- Past wrong answers the model rated high confidence: 8 of 10
+ASK: What should appear below the answer?
+P) The reasoning cut down to three clear steps, open by default, so people will really read it.
+Q) The contract clause the answer depends on, with the key line highlighted, for comparison.
+R) Replace the reasoning with the model's confidence level, such as High or Low, next to the answer.
+
+## daily-130 Stop Finishing My Sentence
+Launchly's editor suggests the rest of your sentence in grey text each time you pause. Tab accepts it, and typing on removes it. People accept about a quarter of the suggestions. Marcus, the PM, has a goal of 35% acceptance this quarter. Priya, the researcher, finds that people stop to read each one, even those they reject. They like the good ones because they don't have to look away from the line.
+- All suggestions, 31 a page: 24% accepted
+- Those the model is confident about, 9 a page: 61% accepted
+- Time to write a page with suggestions on: 8% longer
+ASK: What do you change this quarter?
+P) Let Enter accept a suggestion as well as Tab, so that good ones take less effort to accept.
+Q) Wait two seconds after a pause before showing a suggestion, so people see fewer of them.
+R) Show a suggestion just when the model is confident, and track the time to finish a page.
+
+## daily-136 Live by Monday
+In two days you built a working client portal with an AI coding tool, and it tested well. Kofi, the head of sales, has promised to show it to a law firm on Monday and wants the firm to upload real case files that day. Jonas, the staff engineer, checked the code: any logged-in client can open another client's files. He has read only part of it, and it has no tests.
+- Test users who finished the task: 5 of 6
+- Estimate to rebuild it properly: 8 days
+- Estimate to repair this code: 6 to 15 days
+ASK: What do you tell Kofi?
+P) Show it on Monday with sample files, and have Jonas repair your code before any real files go in.
+Q) Go live on Monday for this one firm as a private beta, and fix the code before others join.
+R) Show it on Monday with sample files, and have Jonas rebuild it before any real files go in.
+
+## daily-142 Rhea's Favourite
+Rhea, the CEO, loves her idea for a daily video greeting on the home page. In your test, seven of eight customers skipped it. Rhea read the report and says it proves nothing, because the video in the prototype had no real project data. She has the final say, and wants the six-week build to start on Monday.
+- Customers who skipped the video: 7 of 8
+- Full build: 6 weeks
+- Live trial with real data, 5% of users: 1 week
+ASK: You meet Rhea tomorrow. What do you propose?
+P) Rebuild the prototype with real project data, and test it with eight more customers this week.
+Q) Offer the one-week trial with real data, and agree now what result would stop the build.
+R) Build a smaller version in the plan, so that Rhea feels heard and it can be removed later.
+
+## daily-143 After the Decision
+In yesterday's meeting you argued that billing needs its own page. Dana, the head of design, heard you out and chose to keep it inside settings. It is easy to change later, and Dana will review the support numbers in six weeks. Nothing new has come up since. Sam, the junior designer, was there, and now asks what you really think.
+- Decision: Billing in settings
+- New facts since the meeting: None
+- Review of support numbers: In 6 weeks
+ASK: Sam starts on the design today. What do you say?
+P) Say you argued for a separate page, Dana decided, and you'll both make settings work well.
+Q) Say that Dana's decision is the one that counts, and move straight on to how to design it.
+R) Say that you still think it's a mistake, and ask Sam to note each problem for the review.
+
+## daily-144 Your Boss Is Presenting
+Dana, the head of design and your manager, shows a new reports page in design review and asks everyone for problems. Engineers will start building it right after the meeting. The date filter now sits at the bottom of the page. Last month you tested a page with a filter in the same place. Nobody has mentioned it, and five minutes are left.
+- Testers who missed that filter: 5 of 6
+- Time left in the review: 5 min
+- Build starts: After the review
+ASK: What do you do?
+P) Say that five of six people missed a filter in that place, and ask Dana how users will find it.
+Q) Say the filter may be hard to find down there, and ask Dana to test it before the build starts.
+R) Stay quiet in front of the group, and send Dana a friendly private message about it this evening.
+
+## daily-146 Twelve Threads
+Your checkout design has twelve open comment threads from seven people. In five of the threads, people want opposite things, and each day adds new replies. Everyone thinks someone else has the final say. Two of the seven are more senior than you. Dana, the head of design, can settle that question. The design must be final in three days.
+- People commenting: 7
+- Threads that contradict each other: 5 of 12
+- Person with the final say: Nobody named
+ASK: How do you get to a final design?
+P) Ask Dana to name one person who decides, then take that person the five threads that clash.
+Q) Change the design so that each of the seven people gets at least one thing they asked for.
+R) Settle the five clashes yourself, post a reason for each, and give people one day to object.
+
+## daily-155 Which Ones Can I Skip
+Suppliers register in Launchly with a 16-field form. Eleven fields are required and five are optional, but only the optional ones say so, in small grey text. A third of suppliers get an error for a required field they left empty. In calls, several said they guessed that phone and VAT number “couldn't be necessary”. Recordings show that few people read the text above the first field.
+- First tries with an empty required field: 34%
+- Where the 5 optional fields sit: Inside the company, address and bank groups
+- Fields the legal team lets you remove: 0
+ASK: How do you stop people guessing?
+P) Keep the Send button disabled until all eleven required fields have been filled in.
+Q) Mark every field beside its label, as either required or optional, all the way down.
+R) Move the five optional fields into a last section headed “Optional”, after the required ones.
+
+## daily-158 One Symbol, One Number
+Launchly accounts use a password alone, with no second step at login. Today a password needs 8 characters with a capital, a number and a symbol, and people learn this only after an error. A big customer's security team wants stronger passwords, based on the current NIST guidelines. Jonas, the staff engineer, asks what the screen should say.
+- Sign-ups with at least one password error: 41%
+- New passwords ending in “1!”: 22%
+ASK: What do you propose?
+P) Say “Use at least 8 characters” above the field, allow any mix, and block commonly used passwords.
+Q) Raise it to 12 characters, keep all the character rules, and ask for a new password every 90 days.
+R) Say “Use at least 15 characters” above the field, allow any mix, and block commonly used passwords.
+
+## daily-161 Did I Just Pay
+Sometimes the connection to the bank drops while a customer pays for a yearly plan. For up to an hour, Launchly itself can't know if the money was taken. The screen says “Oops, something went wrong.” Many people pay again, and some are charged twice. Jonas, the staff engineer, says an automatic email can go out as soon as the bank replies.
+- Dropped payments that had in fact gone through: 6 in 10
+- Double charges last quarter: 31
+- Yearly plan: $1,180
+ASK: What should the screen say?
+P) “We don't know yet if you paid. Please don't pay again. We'll email you within an hour.”
+Q) “We're still checking with your bank. Please don't pay again. Stay on this page for the result.”
+R) “Your payment didn't go through. Please check your card details and try again.”
+
+## daily-180 Under the Keyboard
+On Launchly's mobile website, clients write feedback in a box, and “Send” sits in a bar fixed to the bottom of the screen. When the keyboard opens, it covers the bar. Jonas, the staff engineer, found a browser setting that lifts the bar above the keyboard, and it worked on the Android phones he tried, but not on iPhones. Feedback often runs to several paragraphs.
+- Clients on iPhone: 63%
+- Clients who close the keyboard before looking for Send: 3 in 10
+- Written feedback never sent: 19%
+ASK: How do you make sure people can send their feedback?
+P) Let the keyboard's Return key send the feedback, the way that many chat apps do on phones.
+Q) Hide the fixed bar while the keyboard is open, and show it with Send again when the keyboard closes.
+R) Move Send out of the bar, to just under the text box, and keep both in view while people type.
+
+## daily-187 Who Owns This Page
+The admin area of Launchly has four sections, named after the teams that built them: Growth, Platform, Trust and RevOps. Customers can't find basic settings. Each team maintains its own section and likes it that way. Dana, the head of design, asks you to propose a new structure that will last.
+- Sections needed to remove one person: 3 of the 4
+- Company reorganisations in two years: 2
+- Admins who also handle billing: 6 in 10
+ASK: Which structure do you propose?
+P) Regroup the settings by the job: people and access, billing, security, connected apps.
+Q) Split it by reader: for owners, for IT admins, for finance, so people see just their own part.
+R) Keep the four team sections, and add a search box at the top that finds a setting by its name.
+
+## daily-188 Five Steps, Forty Times
+A step-by-step flow of five screens, with nine questions, creates a job in Launchly. Dispatchers at logistics customers, a fast-growing group, each create about 40 jobs a day, and they say it is painfully slow. Most other customers create a job or two a month, and they finish the five steps without trouble.
+- Occasional users who finish the flow: 94%
+- Dispatcher time per job today: 70 seconds
+- Of those 70 seconds, waiting for the next screen: 30 seconds
+ASK: What do you do about job creation?
+P) Replace the steps with one screen that both groups use, so there is a single way to create a job.
+Q) Keep the steps for occasional users, and add a one-screen form that works by keyboard.
+R) Keep the steps, but let people move through them by keyboard, with Enter for Next on each screen.
+
+## daily-195 Two Lines, One Story
+Kofi, the head of sales, has a slide for the board: demo calls on the left axis, new signups on the right. Both lines climb at the same angle and almost touch. The slide will be shown for a minute, to people who haven't seen the data. The two scales were picked by the spreadsheet, and nobody has tested whether calls lead to signups.
+- Demo calls, January to June: 400 to 440 (+10%)
+- Signups, January to June: 1,000 to 1,500 (+50%)
+- Range of the left and right axis: 390-450 and 850-1,600
+ASK: Kofi wants your help to polish the slide. What do you do?
+P) Add a headline saying that signups rise with demo calls, so that the board gets the point at once.
+Q) Keep one chart, but start both axes at zero, so the two slopes show +10% and +50% more fairly.
+R) Split it into two charts, one above the other, each with its own zero-based axis and its growth in %.
+
+## daily-206 The Yellow Links
+Launchly has bought a small invoicing tool with a well-loved bright yellow brand. Its app uses that yellow for the logo, the header band, and for links and icon buttons on white. Customers say they can't see the links. Ana, the head of brand, accepts changes to where the yellow is used, but no second yellow. WCAG asks for 4.5:1 for small text and 3:1 for icons.
+- Yellow #F9C80E on white: 1.6:1
+- Near-black #1F1F1F on white: 16.5:1
+- Near-black on the yellow: 10.4:1
+ASK: What do you propose?
+P) Use near-black for links, underlined, and for icons. Keep yellow for large areas such as the header.
+Q) Keep yellow links but make them bold and underlined, so people notice them without a colour change.
+R) Use near-black for links, underlined, and keep yellow for icon buttons, which are larger than text.
+
+## daily-219 Private to Whom
+Launchly chat has "Private messages". A new tool for banks lets a workspace owner export all of them for legal checks. Kofi, the head of sales, needs it for a signed contract, so it will ship. Most users don't know that an owner could read their messages. You own the chat screen.
+- Users who think only the two people can read them: 71%
+- Users who opened the privacy page last year: Under 1%
+- Workspaces expected to turn the export on: About 1 in 30
+ASK: What do you change when the export ships?
+P) When it ships, show each user a one-time notice about the export, linked to the privacy page.
+Q) In workspaces with export on, say by the message box that owners can export these messages.
+R) Rename them "Direct messages" everywhere, so that the product no longer promises they are private.
+
+## daily-224 We Miss You
+Nine thousand people stopped using Launchly this year. Marcus, the PM, wants a series of five emails to bring them back. All of them once agreed to receive email. The last "We miss you" message did badly, and Jonas, the staff engineer, warns that password reset emails are sent from the same address.
+- Opened the last message: 2%
+- Marked it as spam in Gmail: 0.4% (Gmail asks for under 0.3%)
+- Lapsed people with a task or reply waiting: 1,100
+ASK: Who gets an email, and what does it say?
+P) Email the 1,100 once, showing the task or reply that is waiting for them, and then stop.
+Q) Spread the five emails over ten weeks, with warm subject lines and an easy way to unsubscribe.
+R) Email the 1,100 about what is waiting, and send the other 7,900 one short note on what's new.
+
+## daily-242 Twenty Minutes Down
+It is 14:05. Projects have not opened for any customer since 13:45. Jonas, the staff engineer, knows that no data is lost, but not the cause yet. The status page still says “All systems working”. Rhea, the CEO, wants no public guesses, and support has 70 new messages. You own the words on the status page.
+- Most common question to support: Is my work gone?
+- Data lost: None, checked at 14:00
+- Cause: Not known
+ASK: What do you publish, and when?
+P) Wait until Jonas finds the cause, then publish one accurate message with a time for the fix
+Q) Publish now: projects won't open, cause not known yet, and the next update comes at 14:30
+R) Publish now: projects won't open, your data is safe, cause not known, next update at 14:30
+

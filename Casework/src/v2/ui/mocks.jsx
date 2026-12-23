@@ -80,7 +80,7 @@ export const SPOT_MOCKS = {
 };
 
 // Small animated previews shown inside decision choices. All three loading states run the
-// same 8-second cycle — wait, then the same loaded dashboard — so only the waiting differs.
+// same 8-second cycle, wait, then the same loaded dashboard, so only the waiting differs.
 const METRICS = ['1,284', '96%', '342', '18m'];
 const LINES = ['0,12 15,9 30,10 45,4 60,6', '0,8 15,8 30,6 45,7 60,3', '0,14 15,10 30,11 45,6 60,8', '0,6 15,9 30,7 45,10 60,5'];
 

@@ -1,0 +1,122 @@
+{
+ "daily-191": {
+  "pick": "R",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-192": {
+  "pick": "P",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-193": {
+  "pick": "Q",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-194": {
+  "pick": "P",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-195": {
+  "pick": "R",
+  "sure": 4,
+  "rival": null,
+  "note": "Removes the false visual match; Q only makes the misleading chart easier to read."
+ },
+ "daily-196": {
+  "pick": "Q",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-197": {
+  "pick": "Q",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-198": {
+  "pick": "R",
+  "sure": 3,
+  "rival": "Q",
+  "note": "A coloured row background is a stronger current-page cue than outline versus solid icons, and it is cheap. Facts do not say why it would fail."
+ },
+ "daily-199": {
+  "pick": "P",
+  "sure": 4,
+  "rival": null,
+  "note": "Main worry is extra effort on an optional upload; only P handles both people and things."
+ },
+ "daily-200": {
+  "pick": "P",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-201": {
+  "pick": "R",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-202": {
+  "pick": "P",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-203": {
+  "pick": "Q",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-204": {
+  "pick": "P",
+  "sure": 4,
+  "rival": null,
+  "note": "Spacing does the grouping; R leaves the equal gaps."
+ },
+ "daily-205": {
+  "pick": "P",
+  "sure": 4,
+  "rival": null,
+  "note": "Q could be argued as a density option, but dispatchers are this board's users and would get the worse default."
+ },
+ "daily-206": {
+  "pick": "P",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-207": {
+  "pick": "R",
+  "sure": 4,
+  "rival": null,
+  "note": "P also shows text at once, but still downloads 380 KB on weak signal and swaps four times."
+ },
+ "daily-208": {
+  "pick": "Q",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-209": {
+  "pick": "Q",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ },
+ "daily-210": {
+  "pick": "R",
+  "sure": 5,
+  "rival": null,
+  "note": ""
+ }
+}

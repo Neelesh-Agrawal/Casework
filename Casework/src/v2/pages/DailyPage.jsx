@@ -7,9 +7,13 @@ import { VERDICT } from '../engine/scoring';
 import { fetchVotes, MIN_VOTES_TO_SHOW, totalVotes } from '../engine/stats';
 import { copyText, siteUrl, xIntent } from '../ui/share';
 import { navigate, onLinkClick } from '../ui/router';
+import { useAccount } from '../engine/account';
 import { WeekStrip } from './DailyHistory';
+import { dueReviews } from '../engine/store';
 
-export default function DailyPage({ daily, store, setStore, streak }) {
+const LEVEL = { foundation: 'Foundation', working: 'Intermediate', senior: 'Advanced' };
+
+export default function DailyPage({ daily, store, setStore, streak, onSignIn }) {
   const today = dateKey();
   const entry = store.daily.history[today];
   const [mode, setMode] = useState(entry ? 'result' : 'play');
@@ -18,11 +22,13 @@ export default function DailyPage({ daily, store, setStore, streak }) {
     if (daily) trackEvent('daily_view', { case: daily.caseData.id }, { once: `daily-${today}` });
   }, [daily, today]);
 
+  if (daily === null) return <main className="page page--narrow" aria-busy="true"><p className="muted" role="status">Opening today's case…</p></main>;
   if (!daily) {
     return (
       <main className="page page--narrow">
-        <h1 className="display page-title">The first Daily Case is on its way.</h1>
-        <p className="muted">Check back soon. There is a new case every day.</p>
+        <h1 className="display page-title">Today's case didn't load.</h1>
+        <p className="muted">Check your connection, then try again.</p>
+        <button type="button" className="btn btn-primary btn-sm" onClick={() => window.location.reload()}>Try again</button>
       </main>
     );
   }
@@ -32,19 +38,19 @@ export default function DailyPage({ daily, store, setStore, streak }) {
       <Lesson
         key={`daily-${daily.number}`}
         caseData={daily.caseData}
-        kicker={`Daily case #${daily.number}`}
+        kicker={`Daily case #${daily.number}${daily.caseData.level ? ` · ${LEVEL[daily.caseData.level]}` : ''}`}
         priorAnswer={entry}
         nextLabel="Your result"
         onResolved={(answer) => {
           setStore(saveDaily(today, previousDateKey(), { caseId: daily.caseData.id, number: daily.number, title: daily.caseData.title, ...answer }));
-          trackEvent('daily_answer', { case: daily.caseData.id, verdict: answer.verdict });
+          trackEvent('daily_answer', { case: daily.caseData.id, verdict: answer.verdict, choice: answer.voteKey });
         }}
         onNext={() => { setMode('result'); window.scrollTo({ top: 0 }); }}
       />
     );
   }
 
-  return <DailyResult daily={daily} entry={entry} streak={streak} store={store} onReview={() => setMode('play')} />;
+  return <DailyResult daily={daily} entry={entry} streak={streak} store={store} onSignIn={onSignIn} onReview={() => setMode('play')} />;
 }
 
 function nextMidnight() {
@@ -65,7 +71,8 @@ function useCountdown() {
   return `${h}h ${String(m).padStart(2, '0')}m ${String(s).padStart(2, '0')}s`;
 }
 
-function DailyResult({ daily, entry, streak, store, onReview }) {
+function DailyResult({ daily, entry, streak, store, onReview, onSignIn }) {
+  const { configured, emailReady, user } = useAccount();
   const [votes, setVotes] = useState(null);
   const [toast, setToast] = useState(null);
   const countdown = useCountdown();
@@ -89,7 +96,7 @@ function DailyResult({ daily, entry, streak, store, onReview }) {
     `${VERDICT[entry.verdict].label}${streak > 1 ? ` · 🔥 ${streak}-day streak` : ''}`,
     agreed !== null ? `${agreed}% of designers chose what I chose.` : null,
     'What would you do?',
-    `${siteUrl()}/daily`,
+    `${siteUrl()}/daily/${daily.number}?src=share`,
   ].filter(Boolean).join('\n');
 
   return (
@@ -101,13 +108,23 @@ function DailyResult({ daily, entry, streak, store, onReview }) {
           <span className={`tag tag--${entry.verdict}`}>{VERDICT[entry.verdict].label}</span>
           {streak > 0 && <span className="streak-big">🔥 {streak}-day streak</span>}
         </div>
-        <div className="stat-row">
+        {total >= MIN_VOTES_TO_SHOW && <div className="stat-row">
           <div className="stat"><b>{agreed !== null ? `${agreed}%` : '-'}</b><span className="label">chose what you chose</span></div>
           <div className="stat"><b>{nailed !== null ? `${nailed}%` : '-'}</b><span className="label">made the strong call</span></div>
-          <div className="stat"><b>{total || '-'}</b><span className="label">designers today</span></div>
-        </div>
-        {total < MIN_VOTES_TO_SHOW && <p className="votes-note">Results fill in as more designers play today.</p>}
+          <div className="stat"><b>{total || '-'}</b><span className="label">designers so far</span></div>
+        </div>}
+        {total < MIN_VOTES_TO_SHOW && <p className="votes-note">How other designers chose appears once {MIN_VOTES_TO_SHOW} people have played.</p>}
       </div>
+
+      {configured && !user && (
+        <div className="card save-card rise rise-2">
+          <div>
+            <h2 className="display">{emailReady ? "Get tomorrow's case by email" : 'Keep your streak on every device'}</h2>
+            <p className="muted">{emailReady ? 'Sign in to keep your streak on every device, and choose how often we email you.' : 'Sign in to save your answers and streak to an account.'}</p>
+          </div>
+          <button type="button" className="btn btn-primary btn-sm" onClick={() => onSignIn('daily')}>{emailReady ? 'Email me tomorrow\'s case' : 'Sign in with Google'}</button>
+        </div>
+      )}
 
       <div className="card rise rise-2">
         <span className="label">Share your result</span>
@@ -115,6 +132,7 @@ function DailyResult({ daily, entry, streak, store, onReview }) {
         <div className="share-row">
           <button type="button" className="btn btn-primary btn-sm" onClick={async () => { trackEvent('share', { where: 'copy' }); setToast((await copyText(text)) ? 'Copied. Paste it anywhere' : 'Copy failed'); }}>Copy result</button>
           <a className="btn btn-ghost btn-sm" href={xIntent(text)} target="_blank" rel="noreferrer" onClick={() => trackEvent('share', { where: 'x' })}>Post on X</a>
+          <a className="btn btn-ghost btn-sm" href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noreferrer" onClick={() => trackEvent('share', { where: 'whatsapp' })}>WhatsApp</a>
           <button type="button" className="btn btn-ghost btn-sm" onClick={onReview}>Review the case</button>
         </div>
       </div>
@@ -124,12 +142,14 @@ function DailyResult({ daily, entry, streak, store, onReview }) {
           <span className="label">Your week</span>
           <a href="/me" className="link" onClick={e => onLinkClick(e, '/me')}>All your stats →</a>
         </div>
-        <WeekStrip history={store.daily.history} />
+        <WeekStrip history={store.daily.history} practice={store.tracks.daily?.answers} />
         <p className="muted next-case">Next case in <b className="mono">{countdown}</b></p>
       </div>
 
       <div className="panel-actions">
-        <button type="button" className="btn btn-orange" onClick={() => navigate('/')}>Play a track while you wait →</button>
+        {dueReviews(store).length > 0
+          ? <button type="button" className="btn btn-orange" onClick={() => navigate('/review')}>Review {dueReviews(store).length} missed {dueReviews(store).length === 1 ? 'idea' : 'ideas'} →</button>
+          : <button type="button" className="btn btn-orange" onClick={() => navigate('/')}>Play a track while you wait →</button>}
       </div>
       {toast && <div className="toast" role="status">{toast}</div>}
     </main>

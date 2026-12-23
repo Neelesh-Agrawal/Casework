@@ -8,7 +8,7 @@
  * with hours=1, the last 48 hours bucketed by hour. The dashboard does the maths and joins in case titles.
  * Days and hours are UTC; the dashboard shows hours in the viewer's local time.
  */
-import { configured, ID_RE, pairs, pipeline, today } from './_lib/redis.js';
+import { clientIp, configured, ID_RE, overLimit, pairs, pipeline, safeEqual, today } from './_lib/redis.js';
 
 const DAY_MS = 86400000;
 const MAX_DAYS = 400;
@@ -28,7 +28,8 @@ export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   const expected = process.env.ADMIN_KEY || (process.env.CASEWORK_DEV === '1' ? 'dev' : null);
   if (!expected) return res.status(503).json({ error: 'ADMIN_KEY is not set on the server' });
-  if (req.headers['x-admin-key'] !== expected) return res.status(401).json({ error: 'Wrong key' });
+  if (await overLimit(`admin:${clientIp(req)}`, 30, 600)) return res.status(429).json({ error: 'Too many attempts. Wait ten minutes.' });
+  if (!safeEqual(req.headers['x-admin-key'], expected)) return res.status(401).json({ error: 'Wrong key' });
   if (!configured) return res.status(200).json({ configured: false });
 
   const q = req.query || {};
@@ -72,6 +73,8 @@ export default async function handler(req, res) {
       ['LRANGE', 'cw:feedback', 0, 999],
       ['HGETALL', 'cw:ratings'],
       ['HGETALL', 'cw:shares'],
+      ['LRANGE', 'cw:disagree', 0, 499],
+      ['HGETALL', 'cw:disagree:n'],
       // Older days were written with a ~4 month expiry; keep anything we look at for ~2 years.
       ...cur.flatMap(d => [['EXPIRE', `cw:pv:${d}`, KEEP], ['EXPIRE', `cw:uv:${d}`, KEEP], ['EXPIRE', `cw:daily:${d}`, KEEP]]),
     ];
@@ -89,7 +92,7 @@ export default async function handler(req, res) {
     const trackHashes = take(tracks.length);
     const players = take(tracks.length);
     const caseHashes = take(tracks.length);
-    const [feedback, ratings, shares] = take(3);
+    const [feedback, ratings, shares, disagree, disagreeCounts] = take(5);
 
     return res.status(200).json({
       configured: true,
@@ -106,6 +109,8 @@ export default async function handler(req, res) {
       feedback: (feedback || []).map(f => { try { return JSON.parse(f); } catch { return null; } }).filter(Boolean),
       ratings: pairs(ratings),
       shares: pairs(shares),
+      disagree: (disagree || []).map(f => { try { return JSON.parse(f); } catch { return null; } }).filter(Boolean),
+      disagreeCounts: pairs(disagreeCounts),
     });
   } catch (err) {
     return res.status(502).json({ error: 'Store unavailable', detail: err.message });

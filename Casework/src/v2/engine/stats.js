@@ -1,9 +1,9 @@
-// Client for /api/votes — the "what other designers chose" numbers.
+// Client for /api/votes, the "what other designers chose" numbers.
 // If the backend isn't configured, everything resolves to null and the UI simply hides the stats.
 
 import { hasVoted, markVoted } from './store';
 
-// Below this, percentages are noise — show nothing rather than "100% of 1 designer".
+// Below this, percentages are noise, show nothing rather than "100% of 1 designer".
 export const MIN_VOTES_TO_SHOW = 10;
 
 export async function fetchVotes(caseId) {
@@ -29,7 +29,7 @@ export async function castVote(caseId, voteKey) {
         body: JSON.stringify({ caseId, choiceId: voteKey }),
       });
     } catch {
-      // Offline or backend down — the game carries on without stats.
+      // Offline or backend down, the game carries on without stats.
     }
   }
   return fetchVotes(caseId);

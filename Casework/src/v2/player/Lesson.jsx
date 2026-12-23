@@ -8,6 +8,7 @@ import { castVote, MIN_VOTES_TO_SHOW, totalVotes } from '../engine/stats';
 import { CHOICE_VISUALS } from '../ui/mocks';
 import { ComposeBody, SpotBody, TriageBody } from './HandsOn';
 import { shuffled } from './shuffle';
+import { track as trackEvent } from '../engine/analytics';
 
 function useKeys(handler, active) {
   useEffect(() => {
@@ -68,7 +69,9 @@ function situationText(caseData) {
   return (caseData.scene || []).map(b => `${getPerson(b.who).name.split(' ')[0]}: "${b.says}"`).join(' ');
 }
 
-export default function Lesson({ caseData, kicker, priorAnswer, review = false, onResolved, onNext, nextLabel = 'Next case', onView, header }) {
+export default function Lesson({ caseData, kicker, priorAnswer, review = false, recallFirst = false, shuffleSeed, onResolved, onNext, nextLabel = 'Next case', onView, header }) {
+  const [recalled, setRecalled] = useState(!recallFirst);
+  const [disagreeOpen, setDisagreeOpen] = useState(false);
   const [initialAnswer] = useState(review ? null : priorAnswer || null);
   const [result, setResult] = useState(initialAnswer);
   const [votes, setVotes] = useState(undefined);
@@ -93,6 +96,8 @@ export default function Lesson({ caseData, kicker, priorAnswer, review = false, 
   }, [caseData.id, onResolved]);
 
   useKeys(useCallback((e) => {
+    // Enter on a focused link or button belongs to that link or button.
+    if (e.key === 'Enter' && e.target instanceof HTMLElement && e.target !== nextRef.current && e.target.closest('a, button, summary')) return;
     if (e.key === 'Enter' || e.key === 'ArrowRight') { e.preventDefault(); onNext(); }
   }, [onNext]), Boolean(result));
 
@@ -122,7 +127,12 @@ export default function Lesson({ caseData, kicker, priorAnswer, review = false, 
         {caseData.kind === 'decision' && (
           <>
             <h2 className="ask">{caseData.ask}</h2>
-            <Choices caseData={caseData} result={result} votes={votes} onChoose={resolve} />
+            {recalled ? <Choices caseData={caseData} result={result} votes={votes} onChoose={resolve} seed={shuffleSeed} /> : (
+              <div className="recall">
+                <p>Before you see the options: what would you do, and why? Decide, then check.</p>
+                <button type="button" className="btn btn-primary btn-sm" onClick={() => setRecalled(true)}>Show the options</button>
+              </div>
+            )}
           </>
         )}
         {caseData.kind === 'spot' && <SpotBody caseData={caseData} result={result} onResolve={resolve} />}
@@ -132,18 +142,22 @@ export default function Lesson({ caseData, kicker, priorAnswer, review = false, 
 
       {result && (
         <section className="lesson__learn" aria-label="What happened and why">
-          <Outcome caseData={caseData} result={result} votes={votes} />
-          <StrongCall caseData={caseData} result={result} />
-          <div className="principle rise rise-2">
-            <span className="label">{result.verdict === 'strong' ? 'The principle' : 'Why the strong call works'}</span>
+          {caseData.kind !== 'decision' && <Outcome caseData={caseData} result={result} votes={votes} />}
+          <div className="lesson-card rise rise-2">
+            <span className="lesson-card__label">The principle</span>
             <h2 className="display">{caseData.debrief.principle}</h2>
             <p>{caseData.debrief.insight}</p>
+            <div className="lesson-card__trap">
+              <span className="lesson-card__label">Why the other answers tempt people</span>
+              <p>{caseData.debrief.trap}</p>
+            </div>
+            {caseData.source && (
+              <a className="lesson-card__source" href={caseData.source.url} target="_blank" rel="noreferrer">Source: {caseData.source.label}</a>
+            )}
           </div>
-          <div className="trap rise rise-3">
-            <span className="label">Why the tempting answer fails</span>
-            <p>{caseData.debrief.trap}</p>
-          </div>
-          <div className="panel-actions">
+          <Disagree caseData={caseData} result={result} open={disagreeOpen} onClose={() => setDisagreeOpen(false)} />
+          <div className="lesson__foot">
+            {!disagreeOpen && <DisagreeLink caseId={caseData.id} onOpen={() => setDisagreeOpen(true)} />}
             <button type="button" ref={nextRef} className="btn btn-orange" onClick={onNext}>
               {nextLabel} <span className="kbd">Enter</span>
             </button>
@@ -154,8 +168,8 @@ export default function Lesson({ caseData, kicker, priorAnswer, review = false, 
   );
 }
 
-function Choices({ caseData, result, votes, onChoose }) {
-  const choices = useMemo(() => shuffled(caseData.choices, caseData.id), [caseData]);
+function Choices({ caseData, result, votes, onChoose, seed }) {
+  const choices = useMemo(() => shuffled(caseData.choices, seed || caseData.id), [caseData, seed]);
   const total = totalVotes(votes);
   const showPct = Boolean(votes) && total >= MIN_VOTES_TO_SHOW;
   const revealed = Boolean(result);
@@ -172,50 +186,124 @@ function Choices({ caseData, result, votes, onChoose }) {
     if (target) choose(target.id);
   }, [choices, choose]), !result);
 
+  if (revealed) {
+    // Your pick first, then the strong call, then the rest: the order you want to read them in.
+    const order = [...choices].sort((x, y) => rank(x, result) - rank(y, result));
+    return (
+      <>
+        <Verdict verdict={result.verdict} total={total} votes={votes} />
+        <div className="answers" role="list" aria-label="All three options and what they led to">
+          {order.map((c) => {
+            const picked = result.choiceId === c.id;
+            const pct = showPct ? Math.round(((votes[c.id] || 0) / total) * 100) : null;
+            const Visual = c.visual && CHOICE_VISUALS[c.visual];
+            return (
+              <div role="listitem" key={c.id} className={`answer is-${c.verdict} ${picked ? 'is-picked' : ''}`}>
+                <div className="answer__head">
+                  <span className={`tag tag--${c.verdict}`}>{VERDICT[c.verdict].label}</span>
+                  {picked && <span className="answer__you">Your pick</span>}
+                  {showPct && <span className="answer__pct">{pct}% chose this</span>}
+                </div>
+                {Visual && <span className="choice__visual" aria-hidden="true"><Visual /></span>}
+                <p className="answer__text">{c.text}</p>
+                {picked || c.verdict === 'strong' ? (
+                  <p className="answer__outcome"><span>What happened</span>{c.outcome}</p>
+                ) : (
+                  <details className="answer__more">
+                    <summary>What would have happened</summary>
+                    <p className="answer__outcome">{c.outcome}</p>
+                  </details>
+                )}
+              </div>
+            );
+          })}
+        </div>
+      </>
+    );
+  }
+
   return (
     <>
-      <div className="choices" role="group" aria-label="Your options" {...(revealed ? {} : tapHandlers)}>
+      <div className="choices" role="group" aria-label="Your options" {...tapHandlers}>
         {choices.map((c, i) => {
-          const picked = result?.choiceId === c.id;
-          const pct = showPct ? Math.round(((votes[c.id] || 0) / total) * 100) : null;
           const Visual = c.visual && CHOICE_VISUALS[c.visual];
-          const cls = ['choice', revealed && 'is-revealed', picked && 'is-picked', revealed && !picked && c.verdict !== 'strong' && 'is-faded', revealed && `is-${c.verdict}`].filter(Boolean).join(' ');
           return (
-            <button type="button" key={c.id} className={cls} disabled={revealed} onClick={(e) => { if (isRealTap(e)) choose(c.id); }}>
-              {revealed && <span className="choice__fill" style={{ width: showPct ? `${pct}%` : '0%' }} />}
+            <button type="button" key={c.id} className="choice" onClick={(e) => { if (isRealTap(e)) choose(c.id); }}>
               {Visual && <span className="choice__visual" aria-hidden="true"><Visual /></span>}
               <span className="choice__key">{i + 1}</span>
-              <span className="choice__text">
-                {revealed && picked && <span className="choice__you">Your pick</span>}
-                {c.text}
-              </span>
-              {revealed && (
-                <span className="choice__meta">
-                  <span className={`tag tag--${c.verdict}`}>{VERDICT[c.verdict].label}</span>
-                  {showPct && <span className="choice__pct">{pct}% chose this</span>}
-                </span>
-              )}
+              <span className="choice__text">{c.text}</span>
             </button>
           );
         })}
       </div>
-      {!revealed && <p className="hint">Press 1 to {choices.length}, or tap an option</p>}
+      <p className="hint"><span className="hint--keys">Press 1 to {choices.length}, or </span>choose an option</p>
     </>
   );
 }
 
-/** After a weaker pick, show the strong call and what it would have led to, so the lesson is complete. */
-function StrongCall({ caseData, result }) {
-  if (caseData.kind !== 'decision' || result.verdict === 'strong') return null;
-  const strong = caseData.choices.find(c => c.verdict === 'strong');
-  if (!strong) return null;
+const rank = (c, result) => (c.id === result.choiceId ? 0 : c.verdict === 'strong' ? 1 : 2);
+
+const VERDICT_LINE = {
+  strong: 'This is the call an experienced designer would make.',
+  okay: 'It helps, but there is a stronger option.',
+  costly: 'This one backfires. The stronger option is below.',
+};
+
+function Verdict({ verdict, total, votes }) {
+  const crowd = votes === undefined ? null
+    : total <= 1 ? 'You are the first to answer this one.'
+      : total < MIN_VOTES_TO_SHOW ? `One of the first ${total} designers to answer.`
+        : `${total.toLocaleString()} designers answered.`;
   return (
-    <div className="strong-call rise rise-2">
-      <span className="tag tag--strong">The strong call</span>
-      <p className="strong-call__text">{strong.text}</p>
-      <span className="label">What would have happened</span>
-      <p className="strong-call__story">{strong.outcome}</p>
+    <div className={`verdict verdict--${verdict} rise`} role="status">
+      <b>{VERDICT[verdict].label}.</b> <span>{VERDICT_LINE[verdict]}</span>
+      {crowd && <small>{crowd}</small>}
     </div>
+  );
+}
+
+const DISAGREED = 'casework.disagreed';
+
+const disagreed = (id) => { try { return JSON.parse(localStorage.getItem(DISAGREED) || '{}')[id] === true; } catch { return false; } };
+
+function DisagreeLink({ caseId, onOpen }) {
+  if (disagreed(caseId)) return <span className="lesson__foot-note">Thanks, your view was sent.</span>;
+  return <button type="button" className="lesson__foot-link" onClick={onOpen}>I disagree with this</button>;
+}
+
+/** "I disagree": which option do you think is best, and why. We read these to fix unfair cases. */
+function Disagree({ caseData, result, open, onClose }) {
+  const [pick, setPick] = useState(caseData.kind === 'decision' ? result.choiceId || '' : '');
+  const [why, setWhy] = useState('');
+  if (!open) return null;
+  const submit = (e) => {
+    e.preventDefault();
+    trackEvent('disagree', { case: caseData.id, track: caseData.id.split('-')[0], choice: pick || undefined, comment: why.trim().slice(0, 600) });
+    try { localStorage.setItem(DISAGREED, JSON.stringify({ ...JSON.parse(localStorage.getItem(DISAGREED) || '{}'), [caseData.id]: true })); } catch { /* fine */ }
+    onClose();
+  };
+  return (
+    <form className="disagree" onSubmit={submit}>
+      <b>Which option would you choose?</b>
+      {caseData.kind === 'decision' && (
+        <div className="disagree__options">
+          {caseData.choices.map(c => (
+            <label key={c.id} className={pick === c.id ? 'is-on' : ''}>
+              <input type="radio" name={`dis-${caseData.id}`} value={c.id} checked={pick === c.id} onChange={() => setPick(c.id)} />
+              {c.text}
+            </label>
+          ))}
+        </div>
+      )}
+      <label className="disagree__why">
+        <span>What did we miss? A fact, or a reason the rating is wrong.</span>
+        <textarea className="input" rows={3} maxLength={600} value={why} onChange={e => setWhy(e.target.value)} required minLength={10} />
+      </label>
+      <div className="row">
+        <button type="submit" className="btn btn-primary btn-sm">Send</button>
+        <button type="button" className="btn-text" onClick={onClose}>Cancel</button>
+      </div>
+    </form>
   );
 }
 

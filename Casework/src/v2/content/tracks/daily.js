@@ -94,7 +94,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: "Add a thin divider line between each field, so every label and field pair is clearly boxed off.",
+              text: "Add a thin divider line between each field, so each label and field pair is clearly boxed off.",
               verdict: 'okay',
               meters: { users: 1, business: 0, team: 1, speed: 1 },
               reaction: { who: 'sam', mood: 'neutral', says: "Lines it is. Eleven of them." },
@@ -110,7 +110,7 @@ export default {
             },
             {
               id: 'C',
-              text: "Make every label bold and a much darker grey, so it's always obvious which piece of text is a label.",
+              text: "Make each label bold and a much darker grey, so it's clear at a glance which piece of text is a label.",
               verdict: 'costly',
               meters: { users: -1, business: 0, team: 1, speed: 1 },
               reaction: { who: 'sam', mood: 'happy', says: "Bold labels, done in two minutes." },
@@ -150,7 +150,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: "Add a clear note under every summary that says: “AI can make mistakes. Please check important details.”",
+              text: "Add a clear note under each summary that says: “AI can make mistakes. Please check important details.”",
               verdict: 'costly',
               meters: { users: -1, business: -1, team: 1, speed: 2 },
               reaction: { who: 'marcus', mood: 'happy', says: "Shipping it today. Legal will like it too." },
@@ -215,7 +215,7 @@ export default {
             },
             {
               id: 'B',
-              text: "Swap red and green for a colour-blind-safe pair like blue and orange, so everyone can tell.",
+              text: "Swap red and green for a colour-blind-safe pair like blue and orange, so colour-blind users can tell.",
               verdict: 'costly',
               meters: { users: 0, business: 0, team: 1, speed: 1 },
               reaction: { who: 'sam', mood: 'excited', says: "Blue and orange. I'll update the tokens now." },
@@ -337,7 +337,7 @@ export default {
             },
             {
               id: 'C',
-              text: "Test five more people this week to be completely sure, then move the button only if they struggle too.",
+              text: "Test five more people this week to be fully sure, then move the button if they struggle too.",
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: -1 },
               reaction: { who: 'priya', mood: 'neutral', says: "I can book them by Thursday." },
@@ -434,7 +434,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: "Keep the pie, but put a percentage label on every slice, so Rhea can compare the exact values.",
+              text: "Keep the pie, but put a percentage label on each slice, so Rhea can compare the exact values.",
               verdict: 'okay',
               meters: { users: 0, business: 1, team: 1, speed: 1 },
               reaction: { who: 'sam', mood: 'neutral', says: "Nine labels. It's getting crowded, but okay." },
@@ -555,7 +555,7 @@ export default {
             },
             {
               id: 'B',
-              text: "Add a short video tutorial to the panel that shows everything the assistant can do for a team.",
+              text: "Add a short video tutorial to the panel that walks through what the assistant can do for a team.",
               verdict: 'costly',
               meters: { users: -1, business: -1, team: 1, speed: 0 },
               reaction: { who: 'priya', mood: 'neutral', says: "I'll track how many people press play." },
@@ -660,7 +660,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: "Keep it mathematically centred. Measurable rules are the only way to keep a system consistent.",
+              text: "Keep it mathematically centred. A measurable rule is what keeps a system consistent.",
               verdict: 'costly',
               meters: { users: -1, business: 0, team: -1, speed: 1 },
               reaction: { who: 'ana', mood: 'annoyed', says: "It still looks wrong. But fine." },
@@ -886,7 +886,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: "Make weekly teams completing tasks the main goal, and judge streaks and every tactic against it.",
+              text: "Make weekly teams completing tasks the main goal, and judge streaks and other tactics against it.",
               verdict: 'strong',
               meters: { users: 2, business: 2, team: 0, speed: 0 },
               reaction: { who: 'rhea', mood: 'thinking', says: "Harder to move. Also harder to fake. Fine." },
@@ -943,7 +943,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: "Left-align everything, numbers included, so every column starts on the same clean edge as the text does.",
+              text: "Left-align the table, numbers included, so each column starts on the same clean edge as the text does.",
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 1 },
               reaction: { who: 'sam', mood: 'neutral', says: "Clean edges. Done." },
@@ -1008,7 +1008,7 @@ export default {
             },
             {
               id: 'B',
-              text: "Build it, but show every employee the exact report their manager receives about them.",
+              text: "Build it, but show each employee the exact report their manager receives about them.",
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 0 },
               reaction: { who: 'kofi', mood: 'thinking', says: "They might not love that part. I'll pitch it." },
@@ -1178,7 +1178,7 @@ export default {
             },
             {
               id: 'B',
-              text: "Add an Undo message after every delete, so people can reverse a misclick right away.",
+              text: "Add an Undo message after each delete, so people can reverse a misclick right away.",
               verdict: 'okay',
               meters: { users: 1, business: 0, team: 1, speed: 0 },
               reaction: { who: 'priya', mood: 'neutral', says: "That helps after the fact. I'll keep counting misclicks." },
@@ -1226,7 +1226,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: "Leave a comment on all 12 issues in the file, so Sam has the complete list to work through.",
+              text: "Leave a comment on the 12 issues in the file, so Sam has the complete list to work through.",
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 0, speed: 1 },
               reaction: { who: 'sam', mood: 'worried', says: "Twelve. Okay. Okay. I'll start at the top." },
@@ -1405,7 +1405,7 @@ export default {
             },
             {
               id: 'B',
-              text: "Show “3 days” as Marcus suggests. Clean numbers get used, and everyone already knows estimates vary.",
+              text: "Show “3 days” as Marcus suggests. Clean numbers get used, and people already know estimates vary.",
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 1, speed: 2 },
               reaction: { who: 'marcus', mood: 'excited', says: "Shipping Monday." },
@@ -1850,7 +1850,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: "Fit all three in: logos under the headline, a big orange product shot, and AI in the subtitle.",
+              text: "Fit the three in: logos under the headline, a big orange product shot, and AI in the subtitle.",
               verdict: 'costly',
               meters: { users: -1, business: -2, team: 1, speed: 1 },
               reaction: { who: 'kofi', mood: 'happy', says: "Everybody wins! That's what I call design." },
@@ -2311,7 +2311,7 @@ export default {
             },
             {
               id: 'B',
-              text: "Cut names and roles at one line with an ellipsis, so every card stays perfectly aligned.",
+              text: "Cut names and roles at one line with an ellipsis, so the cards stay perfectly aligned.",
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 1, speed: 2 },
               reaction: { who: 'sam', mood: 'happy', says: "Perfect alignment, saved." },
@@ -2376,7 +2376,7 @@ export default {
             },
             {
               id: 'C',
-              text: "After every draft, show a short popup asking what was wrong, so the team gets detailed, useful feedback.",
+              text: "After each draft, show a short popup asking what was wrong, so the team gets detailed, useful feedback.",
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 1, speed: 1 },
               reaction: { who: 'priya', mood: 'worried', says: "I'll write the questions. Short ones, at least." },
@@ -2588,7 +2588,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: "Add a subtle dark gradient behind the text area, so the headline passes contrast on any crop.",
+              text: "Add a subtle dark gradient behind the text area, so the headline passes contrast however the photo is cropped.",
               verdict: 'strong',
               meters: { users: 2, business: 1, team: 1, speed: 1 },
               reaction: { who: 'ana', mood: 'thinking', says: "As long as the mountain stays untouched." },
@@ -2660,7 +2660,7 @@ export default {
             },
             {
               id: 'C',
-              text: "Turn it on by default, but email every admin before it starts, with a clear link to opt out.",
+              text: "Turn it on by default, but email each admin before it starts, with a clear link to opt out.",
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 1 },
               reaction: { who: 'lena', mood: 'neutral', says: "At least they're told. I'll wait two weeks before training." },
@@ -2823,7 +2823,7 @@ export default {
             },
             {
               id: 'B',
-              text: "Keep it strict, but add a clear hint under the field: “Digits only, including country code”.",
+              text: "Keep it strict, but add a clear hint under the field: “Digits, no spaces, starting with the country code”.",
               verdict: 'costly',
               meters: { users: -1, business: -1, team: 1, speed: 2 },
               reaction: { who: 'jonas', mood: 'happy', says: "Clear rules. My favourite." },
@@ -2831,7 +2831,7 @@ export default {
             },
             {
               id: 'C',
-              text: "Add an input mask that inserts spaces as people type and blocks every other character.",
+              text: "Add an input mask that inserts spaces as people type and blocks other characters.",
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 0 },
               reaction: { who: 'priya', mood: 'neutral', says: "I'll test it with a few international numbers." },

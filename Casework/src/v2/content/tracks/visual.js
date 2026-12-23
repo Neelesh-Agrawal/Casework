@@ -15,9 +15,9 @@ export default {
     {
       id: 'visual-ch1',
       title: 'The Orange',
-      tagline: 'Everyone loves the colour. Nobody has measured it.',
+      tagline: 'Turning a brand colour into rules',
       intro:
-        'Week two at Launchly. Ana has a brand deck full of orange, Rhea wants everything to pop, and the product has no colour rules at all, just 214 hex values and good intentions. Your job: turn a palette into a system people can actually read.',
+        'Week two at Launchly. Ana has a brand deck full of orange, Rhea wants everything to pop, and the product has no colour rules at all, just 214 different hex values. Your job: turn a palette into a system people can actually read.',
       briefing: [
         { who: 'ana', mood: 'excited', says: 'The brand deck is final. Forty pages, and most of them are orange. I want the product to feel exactly like this.' },
         { who: 'jonas', mood: 'annoyed', says: 'I counted 214 hex values in the code. Some of them are almost orange.' },
@@ -40,7 +40,7 @@ export default {
             'Before putting text on a brand colour, measure it: 4.5:1 for normal text, 3:1 for large. Give bright colours shapes, not text.',
           sayIt:
             'The orange can own the screen, just not the text. White on it is 2.86:1, which fails even the large-text rule. Let\'s give it a big panel and keep the form on white.',
-          title: 'The Brand Orange',
+          title: 'White on Orange',
           principle: 'Text contrast (WCAG 1.4.3)',
           place: 'ceo-office',
           time: 'Mon 09:30',
@@ -61,7 +61,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'Keep white on orange, but set all the text at 24px bold so the large-text minimum applies.',
+              text: 'Keep white on orange, but set the text at 24px bold so the large-text minimum applies.',
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 1, speed: 2 },
               reaction: { who: 'ana', mood: 'happy', says: 'Big and bold. Even better. I\'ll tell Rhea.' },
@@ -211,7 +211,7 @@ export default {
             },
             {
               id: 'C',
-              text: 'Use the green success style and a check icon, like every other success banner.',
+              text: 'Use the green success style and a check icon, like the other success banners.',
               verdict: 'strong',
               meters: { users: 2, business: 1, team: 0, speed: 1 },
               reaction: { who: 'priya', mood: 'happy', says: 'I\'ll re-run the test tomorrow with the new version.' },
@@ -268,7 +268,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Swap the red for a colour-blind-safe blue so everyone can see the field change state.',
+              text: 'Swap the red for a colour-blind-safe blue so colour-blind users can see the field change state.',
               verdict: 'costly',
               meters: { users: -1, business: -1, team: 1, speed: 2 },
               reaction: { who: 'jonas', mood: 'happy', says: 'Blue it is. Easy change.' },
@@ -517,7 +517,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'Keep all eleven colours, but check each one passes 3:1 contrast against the background.',
+              text: 'Keep the eleven colours, but check each one passes 3:1 contrast against the background.',
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 1 },
               reaction: { who: 'kofi', mood: 'neutral', says: 'Brighter colours, same chart. Fine by me.' },
@@ -560,7 +560,7 @@ export default {
     {
       id: 'visual-ch2',
       title: 'Words on Screens',
-      tagline: 'Type is most of the interface.',
+      tagline: 'Fonts, sizes and reading',
       intro:
         'With colour on track, you turn to type. Launchly\'s fonts were chosen for the marketing site and copied everywhere else. Sam has ideas, Jonas has a font budget, and Priya has recordings of people leaning towards their screens.',
       briefing: [
@@ -614,7 +614,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'A clear sans-serif for all product UI; Playfair stays for marketing and big brand moments.',
+              text: 'A clear sans-serif for the product UI; Playfair stays for marketing and big brand moments.',
               verdict: 'strong',
               meters: { users: 2, business: 1, team: 0, speed: 0 },
               reaction: { who: 'ana', mood: 'thinking', says: 'So the brand shows up in headlines, not in table cells.' },
@@ -745,7 +745,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Ask the content team to cut every article in half: shorter text will feel less heavy.',
+              text: 'Ask the content team to cut each article in half: shorter text will feel less heavy.',
               verdict: 'costly',
               meters: { users: -1, business: -1, team: -2, speed: -2 },
               reaction: { who: 'marcus', mood: 'happy', says: 'Shorter is always better. I\'ll talk to them.' },
@@ -820,7 +820,7 @@ export default {
             },
             {
               id: 'C',
-              text: 'Keep all seven and write a guide giving each weight a clear job: more range for designers.',
+              text: 'Keep the seven weights and write a guide giving each one a clear job: more range for designers.',
               verdict: 'costly',
               meters: { users: -1, business: -1, team: 1, speed: -1 },
               reaction: { who: 'jonas', mood: 'annoyed', says: 'A seven-row table of rules. Great.' },
@@ -1013,7 +1013,7 @@ export default {
             },
             {
               id: 'C',
-              text: 'Let headings scale smoothly with screen width, and keep body text at 16px on every screen.',
+              text: 'Let headings scale smoothly with screen width, and keep body text at 16px at each width.',
               verdict: 'strong',
               meters: { users: 2, business: 2, team: 1, speed: 0 },
               reaction: { who: 'marcus', mood: 'happy', says: 'Big on desktop, sensible on phones. Nice.' },
@@ -1070,7 +1070,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'All caps, but with wider letter spacing so the capitals breathe and read more smoothly.',
+              text: 'Uppercase throughout, with wider letter spacing so the capitals breathe and read more smoothly.',
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 1, speed: 2 },
               reaction: { who: 'marcus', mood: 'happy', says: 'Spaced-out caps look premium. Ship it.' },
@@ -1104,7 +1104,7 @@ export default {
     {
       id: 'visual-ch3',
       title: 'The Space Between',
-      tagline: 'Spacing is a language too.',
+      tagline: 'Setting spacing rules',
       intro:
         'Three designers, six months, no spacing rules. Jonas is building the component library and needs numbers he can trust. Every gap on every screen is about to become a decision, and it\'s yours.',
       briefing: [
@@ -1225,7 +1225,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Increase the gap between every field to 16px, so the whole form has room to breathe.',
+              text: 'Increase the gap between fields to 16px, so the form has more room to breathe.',
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 2 },
               reaction: { who: 'sam', mood: 'thinking', says: 'Even spacing. Easy to spec.' },
@@ -1282,7 +1282,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'Make one card component with one padding from the spacing scale, used by all three cards.',
+              text: 'Make one card component with one padding from the spacing scale, used by the three cards.',
               verdict: 'strong',
               meters: { users: 1, business: 1, team: 2, speed: 0 },
               reaction: { who: 'jonas', mood: 'happy', says: 'One component. I\'ll delete two.' },
@@ -1483,7 +1483,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Apply the new scale to new work only, and leave the existing screens as they are for now.',
+              text: 'Apply the new scale to new work, and leave the existing screens as they are for now.',
               verdict: 'costly',
               meters: { users: -1, business: -1, team: 1, speed: 2 },
               reaction: { who: 'marcus', mood: 'happy', says: 'Nothing breaks. I like it.' },
@@ -1492,7 +1492,7 @@ export default {
             },
             {
               id: 'C',
-              text: 'Round every value to the nearest multiple of 4px in one big find-and-replace pull request.',
+              text: 'Round each value to the nearest multiple of 4px in one big find-and-replace pull request.',
               verdict: 'okay',
               meters: { users: -1, business: 0, team: -1, speed: 1 },
               reaction: { who: 'jonas', mood: 'thinking', says: 'One giant pull request. Brave.' },
@@ -1540,7 +1540,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'Cut the padding to 8px as Marcus says: on a small screen every pixel should go to content.',
+              text: 'Cut the padding to 8px as Marcus says: on a small screen each pixel should go to content.',
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 1, speed: 2 },
               reaction: { who: 'marcus', mood: 'happy', says: 'Room to breathe. For the chart, anyway.' },
@@ -1649,7 +1649,7 @@ export default {
     {
       id: 'visual-ch4',
       title: 'Where the Eye Goes',
-      tagline: 'Hierarchy is a promise about what matters.',
+      tagline: 'Deciding what people see first',
       intro:
         'The visual language is almost ready. Now the pages themselves: the dashboard, pricing, the homepage. Everyone wants their thing to be the biggest thing, and launch is in three weeks.',
       briefing: [
@@ -1713,7 +1713,7 @@ export default {
             },
             {
               id: 'C',
-              text: 'Keep them all equal, but let each user drag the widgets into their own preferred order.',
+              text: 'Keep the twelve equal in size, but let each user drag the widgets into their own preferred order.',
               verdict: 'costly',
               meters: { users: -1, business: -1, team: 2, speed: -1 },
               reaction: { who: 'priya', mood: 'worried', says: 'I can run a test, but most people never rearrange anything.' },
@@ -1761,7 +1761,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'Switch to alternating left-right blocks. The zigzag guides the eye across the whole page.',
+              text: 'Switch to alternating left-right blocks. The zigzag guides the eye from one side to the other.',
               verdict: 'costly',
               meters: { users: -1, business: -1, team: 1, speed: -1 },
               reaction: { who: 'sam', mood: 'happy', says: 'Zigzag! I\'ll mock it today.' },
@@ -1968,7 +1968,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Make the bottom button bigger and animated, so it stands out for everyone who reaches it.',
+              text: 'Make the bottom button bigger and animated, so it stands out for the people who reach it.',
               verdict: 'costly',
               meters: { users: -1, business: -1, team: 2, speed: 2 },
               reaction: { who: 'kofi', mood: 'happy', says: 'Big and bouncing. They\'ll see it.' },
@@ -2099,7 +2099,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Leave it below. People do scroll, and the hero needs all its space for the sign-up button.',
+              text: 'Leave it below. People do scroll, and the hero needs that space for the sign-up button.',
               verdict: 'costly',
               meters: { users: 0, business: -2, team: 1, speed: 2 },
               reaction: { who: 'sam', mood: 'happy', says: 'The hero stays intact. Thank you.' },

@@ -1,4 +1,4 @@
-// The recurring cast of Launchly. Every case is delivered by one of these people —
+// The recurring cast of Launchly. Every case is delivered by one of these people
 // giving players someone to persuade, disappoint, or win over.
 
 export const CAST = {
@@ -7,7 +7,7 @@ export const CAST = {
     role: 'CEO & co-founder',
     initials: 'RK',
     hue: 14,
-    trait: 'Fast, numbers-first, allergic to "it depends".',
+    trait: 'Fast and numbers-first. Wants a clear answer, today.',
   },
   priya: {
     name: 'Priya Nair',
@@ -21,7 +21,7 @@ export const CAST = {
     role: 'Product Manager',
     initials: 'MW',
     hue: 220,
-    trait: 'Lives by the sprint board. Fair, but the deadline always wins.',
+    trait: 'Plans everything in sprints. Fair, but the deadline usually wins.',
   },
   jonas: {
     name: 'Jonas Berg',
@@ -35,7 +35,7 @@ export const CAST = {
     role: 'Head of Brand',
     initials: 'AS',
     hue: 330,
-    trait: 'Guards the brand like a hawk. Has strong opinions about orange.',
+    trait: 'Protects the brand. Has strong opinions about orange.',
   },
   kofi: {
     name: 'Kofi Mensah',
@@ -63,7 +63,7 @@ export const CAST = {
     role: 'Head of Design',
     initials: 'DP',
     hue: 290,
-    trait: 'Your manager. Gives you rope and expects you to use it well.',
+    trait: 'Your manager. Trusts you with big calls and expects good reasons.',
   },
   client: {
     name: 'Tom Hale',

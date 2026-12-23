@@ -7,7 +7,7 @@ import { ROOMS, World } from './rooms';
 import { Campus } from './campus';
 import Character from '../ui/Character';
 
-const CHAR_HEIGHT = 2.05; // world units — a touch larger than life so faces read on phones
+const CHAR_HEIGHT = 2.05; // world units, a touch larger than life so faces read on phones
 const CHAR_SVG_H = 230;   // Character viewBox height at size=120
 const OFFSET = new Vector3(30, 34, 30);
 // Aim a little behind the centre so the rooftop billboard and towers fit above the building.
@@ -183,7 +183,7 @@ function hasWebGL() {
 
 /**
  * actors: [{ id, mood, talking }]
- * bubble: { index, text } | null — which actor is speaking and what they say
+ * bubble: { index, text } | null, which actor is speaking and what they say
  */
 export default function Office({ place, actors = [], bubble = null, overview = false, label = true, pins = [], onPin, frameShift = 0, frameY = 0, guide = null }) {
   const actorEls = useRef([]);

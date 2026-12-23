@@ -1,0 +1,195 @@
+## daily-91 Cards That Won't Drop
+A furniture workshop runs its orders on a Launchly board, on a touch tablet by the saw. One worker has a hand tremor and keeps dropping cards in the wrong column. Marcus, the product manager, points out that the board already supports arrow keys, so he thinks the accessibility work is done. The tablet has no keyboard.
+- Ways to move a card today: Drag, or arrow keys
+- Cards dropped in the wrong column: 7 of 20
+ASK: What do you change on the board?
+P) Keep the board as it is, and send the workshop a short guide to the arrow key shortcuts we have.
+Q) Make the cards easier to grab, with a larger handle and wider drop areas around every column.
+R) Put a “Move to” menu on each card, so two or three taps can send it to any of the columns.
+
+## daily-92 Six Little Boxes
+Launchly now emails a six-digit code at every login, and it is the only second step on offer. Sam, the junior designer, drew six separate boxes. If you paste the code, only the first digit appears. An accountant with dyslexia writes that she swaps digits and gets locked out. Jonas, the staff engineer, says the code expires after 10 minutes and works once.
+- Codes entered wrongly at first try: 14%
+- What paste does today: Fills 1 of 6 boxes
+- Other ways to pass this step: None
+ASK: What do you ask Sam to change?
+P) Use one normal text field that takes a pasted code and lets the browser or phone fill it in.
+Q) Keep the six boxes, but let the code live for 30 minutes and allow more tries before a lockout.
+R) Keep the boxes and typing. Six digits is short, and typing them proves a real person is there.
+
+## daily-93 The Row Is Gone
+On the Files page, each row has a Delete button that opens a confirm dialog. Cancel works well: keyboard focus goes back to the button. But after a real delete, the row and its button no longer exist, so focus jumps to the top of the page. An office manager who uses only a keyboard cleans up old files every Friday and has to tab down again each time.
+- Files deleted in a typical session: 12
+- Tab presses to get back to the list: 31
+ASK: Where should keyboard focus go after a delete?
+P) To the “Files” heading above the list, so the person always lands on a clear and stable place.
+Q) To the row that moved up into the empty place, or to the row above if it was the last one.
+R) To the “File deleted” message, so the person knows it worked and can reach its Undo button.
+
+## daily-94 Lost Behind the Header
+The new project page has a sticky header, 96px tall, which sales demos rely on. Priya, the researcher, watches a tester who moves with the keyboard only. Going back up the page with Shift and Tab, the tester loses their place: the focused link scrolls to the very top of the window, underneath the header. The links have a clear focus ring everywhere else.
+- Header height: 96px
+- Height of a link in the list: 28px
+- Links fully hidden on the way up: 9 of 24
+ASK: Jonas, the staff engineer, has an hour. What do you ask for?
+P) Tell the browser to leave 96px and a small gap clear at the top when it scrolls to an item.
+Q) Shrink the sticky header from 96px to 56px once people scroll, so that it covers less content.
+R) Make the focus ring thicker and brighter, so it's easier to notice wherever it is on the page.
+
+## daily-95 Do Now Delete
+A six-minute training video for new admins goes live tomorrow. The video site has made automatic captions, and Marcus, the product manager, says they look about 95% right. You read them through. In the part about closing an account, the speaker says “do not delete the shared folder”. The caption says “do now delete the shared folder”.
+- Words spoken in the video: About 900
+- Wrong words in the captions: 46
+- Time to correct the file: About 1 hour
+ASK: The video is due tomorrow. What do you do?
+P) Turn the captions off, and put a corrected transcript of the whole talk on the page under the video.
+Q) Publish with the automatic captions tomorrow, then correct any mistakes that viewers report to us.
+R) Use the automatic file as a first draft, correct it by hand, and publish the video with it tomorrow.
+
+## daily-96 The Quiet Filter
+Launchly's template library has eight filter checkboxes. Tick one, and the list and the text “18 templates” change at once, without a page load. Priya, the researcher, tests with a blind teacher who uses a screen reader. She ticks “Education”, hears nothing about the results, and ticks it again, which turns the filter off. She decides that the filters are broken.
+- Filters used in a typical search: 3
+- Heard about the results: Nothing
+ASK: How should a screen reader user learn that the list changed?
+P) Move focus to the results heading after each tick, so people land right where the change happened.
+Q) Mark the “18 templates” text as a status message, so it's read out while focus stays on the filter.
+R) Mark the whole results list as a live area, so the new templates are read out on every change.
+
+## daily-97 Heading by Size
+Sam, the junior designer, built the long “Billing and invoices” help page. It looks tidy. But Sam chose heading level 4 for two main sections because its size looked right, and made the other seven section titles bold normal text. A customer who uses a screen reader jumps between headings to find “Refunds”, and it isn't in their list of headings.
+- Section titles you can see: 9
+- Titles coded as headings: 2, both level 4
+- Page length: 2,100 words
+ASK: What do you tell Sam?
+P) Leave it. The screen reader still reads every title out loud, in the right order, as part of the text.
+Q) Make all nine titles real headings, with levels from the page outline, then style how they look.
+R) Keep the titles, and add a list of links at the top of the page that jumps to each of the sections.
+
+## daily-98 Click Send
+On the invoices page, each of 20 rows has a button that shows the word “Send”. In the code, an engineer gave each one a hidden name for screen readers, such as “Email invoice 1042 to client”. A freelancer who controls her computer by voice says “click Send”, and nothing happens. Your screen reader tester likes that every button says which invoice it is for.
+- Word on the button: Send
+- Name in the code: Email invoice 1042 to client
+- Buttons on the page: 20
+ASK: What should the hidden name be?
+P) Remove the hidden names, so the name of every button is just the visible word “Send”.
+Q) Change each name to start with the visible word, such as “Send invoice 1042 to client”.
+R) Keep the names. They say more, and voice software can show numbers to click instead.
+
+## daily-99 The Moving Quotes
+The pricing page has a band of five customer quotes that slides to the next one every 4 seconds, forever. It sits right above the plan table. A visitor with ADHD writes: “I can't read your prices while that thing is moving.” Ana, the head of brand, has promised the five customers that their quotes will rotate, so the band has to stay and keep starting by itself.
+- Time per slide: 4 seconds
+- Ways to stop it today: None
+- Visitors on touch screens: 46%
+ASK: What do you change this week?
+P) Add a visible pause button that keeps the slides stopped until someone starts them.
+Q) Pause the slides while the mouse is over them, so that people can finish reading.
+R) Slow it down to 12 seconds per slide with a soft fade, so the movement feels calmer.
+
+## daily-100 Address Again Please
+Suppliers register through a five-step Launchly form. Step 1 asks for the company address. Step 4 asks for the invoice address, in six empty fields. A supplier who had a brain injury tells Priya, the researcher, that he couldn't remember what he had typed and had to start over. Marcus, the product manager, thinks typing it twice helps to catch mistakes.
+- Suppliers where both addresses match: 88%
+- People who quit at step 4: 1 in 6
+ASK: What do you do with step 4?
+P) Keep the empty fields, and show a warning if the two addresses do not match when people submit.
+Q) Leave the fields empty, but code them so that the browser can suggest a saved address for them.
+R) Fill in the address from step 1 and let people change it if the invoice address is different.
+
+## daily-101 Chart in One Line
+Launchly's budget report has a line chart: planned and actual spending for each month of the year. Its alt text is “Budget chart”. A city council wants to use the report. One of its budget holders is blind, and she has to approve or question the spending month by month. Jonas, the staff engineer, asks what the text for the chart should be.
+- Values in the chart: 24 (12 months × 2)
+- Alt text today: “Budget chart”
+- Her task: Check each month
+ASK: What do you tell Jonas to build?
+P) Detailed alt text with all 24 values in order, so that nothing in the chart is left out.
+Q) Alt text that gives the main message: “Spending is over plan from May, by 9% at year end”.
+R) Short alt text that names the chart, with a summary and a table of the 24 values under it.
+
+## daily-102 One Line of Code
+A university will renew only if Launchly shows real progress towards WCAG 2.2 AA within six weeks. An outside audit found four blockers, all in shared components: the menu, the date picker, the dialog and the form errors. Kofi, the head of sales, has found a widget that promises compliance with one line of code. Jonas, the staff engineer, needs three weeks for the four fixes.
+- Widget: $490 a month, live today
+- Fixing the four blockers: 3 weeks
+- Time the university gives: 6 weeks
+ASK: Kofi wants an answer before his call with the university. What do you say?
+P) Add the widget today and tell the university that Launchly is now compliant with WCAG 2.2 AA.
+Q) Add the widget today as a bridge, and plan the four real fixes for the quarter after the renewal.
+R) Skip the widget, send the audit with a dated plan, and start on the four component fixes now.
+
+## daily-103 The Running Tooltip
+Point at a project's risk score and a custom tooltip explains it in 40 words. It closes the moment the pointer leaves the score. An analyst with low vision works at 400% magnification. She sees half the tooltip, moves the pointer to bring the rest into view, and it vanishes. It also covers the scores below. For now, the explanation has to stay in a tooltip.
+- Her magnification: 400%
+- Tooltip length: 40 words
+- Ways to close it without moving: None
+ASK: What do you change?
+P) Replace it with the browser's built-in title tooltip, which WCAG doesn't hold us responsible for.
+Q) Keep the tooltip open for five more seconds after the pointer leaves, so she can finish reading.
+R) Let the pointer move onto the tooltip without closing it, and let the Escape key close it.
+
+## daily-104 An Extra Zero
+Launchly now pays freelancers from inside the app. Once a month you fill in one long form for up to 15 people and press “Pay all”. The bank sends the money at once, and it can't be called back. Last month a manager with a hand tremor typed $24,000 instead of $2,400. The account details were right, so the form accepted it. Some real payments are that large.
+- Typed: $24,000
+- Meant: $2,400
+- Can a payment be reversed?: No
+ASK: Which safeguard do you add before the next pay day?
+P) Check each field as people type: amount format, account number and any missing details.
+Q) Add a review page that lists each person, the amount and the total, with links to change them.
+R) Add a required tick box above the button: “I have checked that all payments are correct”.
+
+## daily-105 Please Rotate
+Launchly's site inspection web app is locked to portrait, because the checklist looks empty and stretched in landscape. An inspector who uses a power wheelchair has a tablet fixed to its arm, in landscape. For her, the whole app is sideways. The checklist is plain rows of text and tick boxes. A proper landscape design would take three weeks, and she starts on Monday.
+- Her tablet: Fixed in landscape
+- Time to remove the lock: Half a day
+- Proper landscape design: 3 weeks
+ASK: What do you ship by Monday?
+P) Remove the lock now, let the checklist stretch, and improve the landscape layout later.
+Q) Show a friendly “please rotate your tablet” screen until the landscape design is ready.
+R) Keep the lock on, and add a setting in the profile page that lets people turn it off.
+
+## daily-106 Help Moved Again
+Three teams built three parts of Launchly, and each put the Help link somewhere else. Priya, the researcher, watches a bookkeeper who has had memory loss since a stroke. The bookkeeper finds Help on the Projects page, then gets stuck in Billing, looks in the same place, and decides that Billing has no help. All three links open the same help page.
+- Help on Projects: Top bar, right
+- Help on Billing: Footer
+- Help on Settings: Bottom of side menu
+ASK: What do you propose to the three teams?
+P) Let each team place Help next to its hardest step, so it's always close to where people struggle.
+Q) Leave the links where they are, but give them the same icon, colour and label on every page.
+R) Move Help into the shared top bar, so it sits in the same position on every page of the app.
+
+## daily-107 No Last Name
+Launchly's profile form has two required fields, First name and Last name. A new customer in Indonesia writes in: several of their staff have only one name, so they repeated it to get past the form. Now their comments are signed “Suharti Suharti”. You check the code. Launchly uses names in two ways only: to show who wrote something, and to say hello.
+- Where names appear: Comments, greetings
+- Features that need a last name: 0
+ASK: How do you change the form?
+P) Rename the two fields to Given name and Family name, which make sense in more countries.
+Q) Keep both fields but make Last name optional, so that people with one name can continue.
+R) Use one Full name field, plus an optional one that asks “What should we call you?”.
+
+## daily-108 Why Do You Ask
+A charity uses a Launchly form to pick young adults for a mentoring programme. Its funder wants yearly totals by gender, to see who the programme reaches, and accepts blank answers. The charity never uses gender to choose people. In the draft, “Gender” is question 2 of 9, required, with no explanation. Some pilot applicants stopped there. One asked: “Will this affect my place?”
+- Pilot applicants who stopped at it: 3 of 11
+- Used to choose people?: No
+- Funder accepts blanks?: Yes
+ASK: What do you advise the charity?
+P) Keep it required so the totals are complete, and add “Other” next to “Female” and “Male”.
+Q) Keep it as question 2, but make it optional and add a “Prefer not to say” answer to the list.
+R) Ask after the application is sent, as an optional question that says why and who will see it.
+
+## daily-109 Someone Else Signed In
+Last night someone used stolen passwords to sign in to 300 customer accounts from a new device. The system signed them out before they opened any files. Each customer must choose a new password now. You have to write the first lines of the email. People reading it will be worried, may be on a phone, and may not have English as a first language.
+- Files opened: 0
+- What customers must do: Change password
+- Customers reading in a second language: 4 in 10
+ASK: Which opening do you send?
+P) “An unauthorised authentication event was detected. Credential rotation is required. No data was exfiltrated.”
+Q) “Your security matters to us. We noticed some unusual activity and dealt with it, so there is no need to worry.”
+R) “Someone else signed in to your account last night. Please change your password now. They did not open your files.”
+
+## daily-110 A Perfect Hundred
+Jonas, the staff engineer, shows you the new onboarding flow: the automated accessibility checker gives it 100 out of 100. Rhea, the CEO, wants to write “fully accessible” in Thursday's launch post. It is Tuesday morning. So far nobody has gone through the flow with only a keyboard, or with a screen reader. The post can say anything you can stand behind.
+- Checker score: 100 / 100
+- Checked by hand: Not yet
+- Main tasks in the flow: 3
+ASK: What do you do before Thursday?
+P) Run two more automated checkers today, and publish the claim if all of them agree.
+Q) Approve the post. A score of 100 is measured evidence, and we can fix reports later.
+R) Do the three tasks by keyboard and screen reader, then write only what you found.
+

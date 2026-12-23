@@ -134,7 +134,7 @@ const CH1 = [
       },
       {
         id: 'C',
-        text: "Switch the button to a dark blue that passes easily, and keep orange for the logo only.",
+        text: "Switch the button to a dark blue that passes easily, and keep orange just for the logo.",
         verdict: 'okay',
         meters: { users: 2, business: 0, team: -2, speed: 1 },
         reaction: { who: 'ana', mood: 'annoyed', says: "Blue? We're not a bank. I'm taking this to Rhea." },
@@ -232,7 +232,7 @@ const CH1 = [
     choices: [
       {
         id: 'A',
-        text: "All four. If they annoy people, the opt-out numbers will tell us within a week.",
+        text: "The four at once. If they annoy people, opt-out numbers will tell us within a week.",
         verdict: 'costly',
         meters: { users: -2, business: -1, team: 1, speed: 2 },
         reaction: { who: 'marcus', mood: 'happy', says: "Great. Growth will be thrilled." },
@@ -248,7 +248,7 @@ const CH1 = [
       },
       {
         id: 'C',
-        text: "None yet. Build a full notification preference centre first, then add all four.",
+        text: "None yet. Build a full notification preference centre first, then add the four types.",
         verdict: 'okay',
         meters: { users: 1, business: -1, team: -1, speed: -2 },
         reaction: { who: 'marcus', mood: 'annoyed', says: "A whole preference centre? That's not this sprint." },
@@ -550,7 +550,7 @@ const CH2 = [
     choices: [
       {
         id: 'A',
-        text: "Ship to everyone Monday. It's clearly better, and we'll watch activation closely.",
+        text: "Ship it to 100% of users Monday. It's clearly better, and we'll watch activation closely.",
         verdict: 'costly',
         meters: { users: -1, business: -1, team: 1, speed: 2 },
         reaction: { who: 'marcus', mood: 'happy', says: "Monday it is." },
@@ -736,7 +736,7 @@ const CH3 = [
       },
       {
         id: 'C',
-        text: "Add a standard “Are you sure?” dialog. It's the safety step everyone already recognises.",
+        text: "Add a standard “Are you sure?” dialog. It's the safety step people already recognise.",
         verdict: 'costly',
         meters: { users: -1, business: -1, team: -1, speed: 2 },
         reaction: { who: 'jonas', mood: 'neutral', says: "Fine. One dialog, coming up." },
@@ -776,7 +776,7 @@ const CH3 = [
     choices: [
       {
         id: 'A',
-        text: "Launch on time and fix it next sprint. It's a small group, and everything else is ready.",
+        text: "Launch on time and fix it next sprint. It's a small group, and the rest is ready.",
         verdict: 'costly',
         meters: { users: -2, business: -2, team: 1, speed: 2 },
         reaction: { who: 'marcus', mood: 'happy', says: "Thank you. On time it is." },
@@ -895,7 +895,7 @@ const CH3 = [
       },
       {
         id: 'B',
-        text: "Everyone on Monday at 9am. The press moment matters, and we'll hotfix whatever breaks.",
+        text: "100% on Monday at 9am. The press moment matters, and we'll hotfix whatever breaks.",
         verdict: 'costly',
         meters: { users: -2, business: -1, team: 0, speed: 2 },
         reaction: { who: 'rhea', mood: 'excited', says: "That's the spirit. Monday, 9am." },
@@ -946,7 +946,7 @@ const CH4 = [
     choices: [
       {
         id: 'A',
-        text: "Put a border around every widget and divider lines between rows, so each piece is separate.",
+        text: "Put a border around each widget and divider lines between rows, so each piece is separate.",
         verdict: 'costly',
         meters: { users: -1, business: 0, team: 1, speed: 1 },
         reaction: { who: 'sam', mood: 'happy', says: "Boxes! Easy. I'll do it tonight." },
@@ -1002,7 +1002,7 @@ const CH4 = [
     choices: [
       {
         id: 'A',
-        text: "Redraw every icon as filled, so the whole set is finally one consistent style.",
+        text: "Redraw the icons as filled, so the full set finally shares one consistent style.",
         verdict: 'okay',
         meters: { users: 0, business: 0, team: 1, speed: 1 },
         reaction: { who: 'sam', mood: 'happy', says: "One style. Clean." },
@@ -1018,7 +1018,7 @@ const CH4 = [
       },
       {
         id: 'C',
-        text: "Redraw them all as outlines, and show the active one only by turning it brand orange.",
+        text: "Redraw them as outlines, and show the active one just by turning it brand orange.",
         verdict: 'costly',
         meters: { users: -2, business: 0, team: 2, speed: 1 },
         reaction: { who: 'ana', mood: 'excited', says: "Orange for active. Perfect." },
@@ -1058,7 +1058,7 @@ const CH4 = [
     choices: [
       {
         id: 'A',
-        text: "Give every plan its own badge, so each one has a clear reason to be picked.",
+        text: "Give each of the three plans its own badge, so each has a clear reason to be picked.",
         verdict: 'costly',
         meters: { users: -1, business: -1, team: 2, speed: 1 },
         reaction: { who: 'kofi', mood: 'happy', says: "Everyone's a winner!" },
@@ -1228,7 +1228,7 @@ const CH5 = [
     choices: [
       {
         id: 'A',
-        text: "Three short screens: ask why, show an offer, then confirm. Each one is only one click.",
+        text: "Three short screens: ask why, show an offer, then confirm. Each one takes a single click.",
         verdict: 'costly',
         meters: { users: -2, business: -1, team: 1, speed: 1 },
         reaction: { who: 'rhea', mood: 'happy', says: "Three chances to save them. Good." },
@@ -1284,7 +1284,7 @@ const CH5 = [
     choices: [
       {
         id: 'A',
-        text: "Pre-select nothing, and make every new team actively pick a plan for themselves.",
+        text: "Pre-select no plan, and make each new team actively pick one for themselves.",
         verdict: 'okay',
         meters: { users: 1, business: -1, team: 0, speed: 1 },
         reaction: { who: 'marcus', mood: 'neutral', says: "Neutral. Hard to argue with." },
@@ -1395,7 +1395,7 @@ const CH5 = [
     choices: [
       {
         id: 'A',
-        text: "All 200 in an auto-scrolling carousel, so the sheer number shows how loved we are.",
+        text: "The 200 reviews in an auto-scrolling carousel, so the sheer number shows how loved we are.",
         verdict: 'costly',
         meters: { users: -1, business: -1, team: 2, speed: 1 },
         reaction: { who: 'ana', mood: 'happy', says: "Two hundred voices!" },
@@ -1510,7 +1510,7 @@ const CH6 = [
     choices: [
       {
         id: 'A',
-        text: "Cut every gap by 30% evenly. Things stay in proportion, and more fits on the screen.",
+        text: "Cut each gap by 30% evenly. Things stay in proportion, and more fits on the screen.",
         verdict: 'okay',
         meters: { users: 0, business: 0, team: 2, speed: 1 },
         reaction: { who: 'jonas', mood: 'happy', says: "Thirty percent. I like round numbers." },
@@ -1636,7 +1636,7 @@ const CH6 = [
       },
       {
         id: 'C',
-        text: "Keep an icon if you like, but always show the text label “Templates” next to it.",
+        text: "Keep an icon if you like, but keep the text label “Templates” visible next to it.",
         verdict: 'strong',
         meters: { users: 2, business: 1, team: 1, speed: 1 },
         reaction: { who: 'sam', mood: 'thinking', says: "So the icon decorates, and the word does the work." },
@@ -1710,7 +1710,7 @@ const CH6 = [
     choices: [
       {
         id: 'A',
-        text: "Ship them all as designed. Polish like this is what makes people love a product.",
+        text: "Ship the animations as designed. Polish like this is what makes people love a product.",
         verdict: 'costly',
         meters: { users: -2, business: -1, team: 1, speed: 1 },
         reaction: { who: 'rhea', mood: 'happy', says: "That's what I wanted to hear." },
@@ -1726,7 +1726,7 @@ const CH6 = [
       },
       {
         id: 'C',
-        text: "Skip the animations completely. Speed and accessibility matter more than polish.",
+        text: "Drop the animations from the release. Speed and accessibility matter more than polish.",
         verdict: 'okay',
         meters: { users: 1, business: 0, team: -1, speed: 2 },
         reaction: { who: 'rhea', mood: 'annoyed', says: "So no polish at all? Disappointing." },
@@ -1774,7 +1774,7 @@ const CH6 = [
       },
       {
         id: 'B',
-        text: "Increase every text size by 2px. Easier to read, and density barely changes.",
+        text: "Increase each text size by 2px. Easier to read, and density barely changes.",
         verdict: 'okay',
         meters: { users: 1, business: 0, team: 1, speed: 1 },
         reaction: { who: 'marcus', mood: 'happy', says: "Small change. I can live with that." },
@@ -1782,7 +1782,7 @@ const CH6 = [
       },
       {
         id: 'C',
-        text: "Keep 12px for density, and make all the headings bold uppercase so they stand out.",
+        text: "Keep 12px for density, and make the headings bold uppercase so they stand out.",
         verdict: 'costly',
         meters: { users: -1, business: 0, team: 2, speed: 2 },
         reaction: { who: 'marcus', mood: 'happy', says: "Density stays. Great." },
@@ -1841,7 +1841,7 @@ const CH7 = [
       },
       {
         id: 'C',
-        text: "Build it and ship it to everyone, with a short “What's moved” tour on first login.",
+        text: "Build it and ship it to 100% of users, with a short “What's moved” tour on first login.",
         verdict: 'costly',
         meters: { users: -2, business: -1, team: 1, speed: 2 },
         reaction: { who: 'marcus', mood: 'excited', says: "A tour! Nice touch." },
@@ -1881,7 +1881,7 @@ const CH7 = [
     choices: [
       {
         id: 'A',
-        text: "Add detailed tracking to every field on the schedule step, to see exactly where it breaks.",
+        text: "Add detailed tracking to each field on the schedule step, to see exactly where it breaks.",
         verdict: 'costly',
         meters: { users: -1, business: -1, team: 1, speed: 0 },
         reaction: { who: 'marcus', mood: 'happy', says: "More data. I'll get the events in this sprint." },
@@ -1897,7 +1897,7 @@ const CH7 = [
       },
       {
         id: 'C',
-        text: "Send a survey to everyone who quit, asking what stopped them, with a few set options.",
+        text: "Send a survey to the people who quit, asking what stopped them, with a few set options.",
         verdict: 'okay',
         meters: { users: 0, business: 0, team: 1, speed: 1 },
         reaction: { who: 'marcus', mood: 'thinking', says: "A survey's quick. Let's see what comes back." },
@@ -1937,7 +1937,7 @@ const CH7 = [
     choices: [
       {
         id: 'A',
-        text: "Build dark mode exactly as asked: a manual toggle in settings, for the whole app, six weeks.",
+        text: "Build dark mode exactly as asked: a manual toggle in settings, across the app, six weeks.",
         verdict: 'okay',
         meters: { users: 1, business: 0, team: 1, speed: -2 },
         reaction: { who: 'marcus', mood: 'happy', says: "1,400 people will be thrilled." },
@@ -1945,7 +1945,7 @@ const CH7 = [
       },
       {
         id: 'B',
-        text: "Skip dark mode; tone our pure white down to soft grey for everyone. Cheaper, same effect.",
+        text: "Skip dark mode; tone our pure white down to a soft grey by default. Cheaper, same effect.",
         verdict: 'costly',
         meters: { users: -2, business: -1, team: 0, speed: 2 },
         reaction: { who: 'jonas', mood: 'happy', says: "Two days of work. I'm in." },
@@ -1993,7 +1993,7 @@ const CH7 = [
     choices: [
       {
         id: 'A',
-        text: "Present all 47 findings in a detailed deck, so leadership sees the full picture.",
+        text: "Present the 47 findings in a detailed deck, so leadership sees the full picture.",
         verdict: 'costly',
         meters: { users: 0, business: -2, team: 0, speed: 0 },
         reaction: { who: 'rhea', mood: 'thinking', says: "Okay. Keep a fast pace." },
@@ -2056,7 +2056,7 @@ const CH7 = [
       },
       {
         id: 'B',
-        text: "Test two or three names with real tasks first, and rename only if one clearly wins.",
+        text: "Test two or three names with real tasks first, and rename if one of them clearly wins.",
         verdict: 'strong',
         meters: { users: 2, business: 1, team: 1, speed: -1 },
         reaction: { who: 'marcus', mood: 'thinking', says: "A test for one word? …Okay, one week." },
@@ -2107,7 +2107,7 @@ const CH8 = [
     choices: [
       {
         id: 'A',
-        text: "Audit every screen and fix all twelve buttons to match one standard, this month.",
+        text: "Audit the screens and fix the twelve buttons to match one standard, this month.",
         verdict: 'okay',
         meters: { users: 1, business: 0, team: 1, speed: -1 },
         reaction: { who: 'sam', mood: 'happy', says: "I'll help with the audit!" },
@@ -2115,7 +2115,7 @@ const CH8 = [
       },
       {
         id: 'B',
-        text: "Write a clear button guideline page in the docs, and ask every designer to follow it from now on.",
+        text: "Write a clear button guideline page in the docs, and ask designers to follow it from now on.",
         verdict: 'costly',
         meters: { users: -1, business: 0, team: 1, speed: 1 },
         reaction: { who: 'dana', mood: 'neutral', says: "A guideline. Let's see if people read it." },
@@ -2179,7 +2179,7 @@ const CH8 = [
       },
       {
         id: 'C',
-        text: "Spend the three days replacing all eight with the library modal; export goes next sprint.",
+        text: "Spend the three days replacing the eight with the library modal; export goes next sprint.",
         verdict: 'strong',
         meters: { users: 2, business: 1, team: 0, speed: -1 },
         reaction: { who: 'marcus', mood: 'annoyed', says: "Export slips a sprint. I'll tell Kofi." },
@@ -2309,7 +2309,7 @@ const CH8 = [
     choices: [
       {
         id: 'A',
-        text: "Have a designer sit with engineers during every build, to answer questions as they come up.",
+        text: "Have a designer sit with engineers during each build, to answer questions as they come up.",
         verdict: 'okay',
         meters: { users: 1, business: 0, team: 2, speed: -1 },
         reaction: { who: 'sam', mood: 'excited', says: "I'll pair with Jonas! I'll bring snacks." },
@@ -2325,7 +2325,7 @@ const CH8 = [
       },
       {
         id: 'C',
-        text: "Add a design review to every pull request, so nothing merges until a designer approves it.",
+        text: "Add a design review to each pull request, so it can't merge until a designer approves it.",
         verdict: 'costly',
         meters: { users: 1, business: -1, team: -2, speed: -2 },
         reaction: { who: 'jonas', mood: 'annoyed', says: "Every pull request waits for design? Okay… your call." },
@@ -2381,7 +2381,7 @@ const CH8 = [
       },
       {
         id: 'C',
-        text: "Presenters state the goal and the feedback they need; all critique is tied to that goal.",
+        text: "Presenters state the goal and the feedback they need; the critique is tied to that goal.",
         verdict: 'strong',
         meters: { users: 1, business: 1, team: 2, speed: 0 },
         reaction: { who: 'dana', mood: 'thinking', says: "Goal first, then feedback against it. Let's pilot it Thursday." },
@@ -2402,14 +2402,14 @@ const UX_TRACK = {
   number: '01',
   title: 'UX Thinking',
   subtitle: 'Make the right call',
-  blurb: "Your first year as Launchly's first product designer. Everyone has an opinion about your job. You need better-reasoned ones.",
+  blurb: "Your first year as Launchly's first product designer, from the signup form to a team of six.",
   color: '#2F9E6E',
   chapters: [
     {
       id: 'ux-ch1',
       title: 'The Signup Problem',
       tagline: 'Your first week. Your first test.',
-      intro: "You've just joined Launchly, a project tool for remote teams, as its first product designer. 40 people, 18,000 users, and a founder who moves fast. Nobody here has worked with a designer before. This week, they find out what that means.",
+      intro: "You've just joined Launchly, a project tool for remote teams, as its first product designer. 40 people, 18,000 users, and a founder who moves fast. Nobody here has worked with a designer before, and your first test is the signup form.",
       briefing: [
         { who: 'marcus', mood: 'thinking', says: "Signup completion is 38%. Rhea wants it fixed, Kofi wants better leads, and Growth wants more notifications. All this week." },
         { who: 'priya', mood: 'neutral', says: "I have five usability sessions booked for Tuesday. Please, nobody change the form before then." },
@@ -2427,7 +2427,7 @@ const UX_TRACK = {
     {
       id: 'ux-ch2',
       title: 'The Redesign',
-      tagline: 'Everything is on the table.',
+      tagline: 'Redesigning the screen everyone opens first',
       intro: "Month three. Launchly is growing, and the cracks are showing. Rhea has approved a redesign of the dashboard, the screen every customer opens each morning. You have a quarter, a PM with a sprint board, and a CFO who wants proof.",
       briefing: [
         { who: 'rhea', mood: 'excited', says: "Redesign starts today. One quarter. I want the screen people open every morning to feel like ours again." },
@@ -2446,7 +2446,7 @@ const UX_TRACK = {
     {
       id: 'ux-ch3',
       title: 'Scale & Trust',
-      tagline: 'Every decision now has a blast radius.',
+      tagline: 'More users, bigger mistakes',
       intro: "Month five. 80,000 users, a redesign almost ready, and a launch date the press already knows about. Mistakes used to annoy a few hundred people. Now they reach thousands before lunch.",
       briefing: [
         { who: 'rhea', mood: 'excited', says: "Eighty thousand users, and the press is covering the launch. This is the big one." },
@@ -2465,7 +2465,7 @@ const UX_TRACK = {
     {
       id: 'ux-ch4',
       title: 'Visual Thinking',
-      tagline: "Design isn't just decisions. It's perception.",
+      tagline: "How people see a screen",
       intro: "Month six. You finally have help: Sam Ortiz, a junior designer with great instincts and no fear. Your job now includes reviewing work, and explaining why something that looks fine doesn't work.",
       briefing: [
         { who: 'sam', mood: 'excited', says: "Hi! Sam. Junior designer. I have about forty ideas and I'd love feedback on all of them today." },
@@ -2484,7 +2484,7 @@ const UX_TRACK = {
     {
       id: 'ux-ch5',
       title: 'The Psychology of Decisions',
-      tagline: "People don't decide like spreadsheets.",
+      tagline: "Pricing, trials and how people choose",
       intro: "Month seven. The board wants revenue. Pricing, trials, upgrades and cancellations are suddenly everyone's favourite topic. Every screen near money is a test of how Launchly treats people.",
       briefing: [
         { who: 'rhea', mood: 'worried', says: "The board wants revenue this quarter. Pricing, trials, upgrades, cancellations. Everything near money is open." },
@@ -2503,7 +2503,7 @@ const UX_TRACK = {
     {
       id: 'ux-ch6',
       title: 'Visual Design Craft',
-      tagline: 'Taste is easy. Defending it is the job.',
+      tagline: 'Giving reasons for visual choices',
       intro: "Month eight. The product works. Now people want it to feel good, and everyone has an opinion about pixels: gaps, colours, icons, motion, type. Your answers need reasons, not just taste.",
       briefing: [
         { who: 'jonas', mood: 'annoyed', says: "Fair warning: I measured the Settings page. There's more empty space than settings." },
@@ -2522,7 +2522,7 @@ const UX_TRACK = {
     {
       id: 'ux-ch7',
       title: 'Research & Mental Models',
-      tagline: 'You design for users. Do you know them?',
+      tagline: 'Finding out what users really think',
       intro: "Month ten. 150,000 users, and lots of confident opinions about them. Priya has a full research calendar and a wall of sticky notes. Time to find out what people actually think, and why.",
       briefing: [
         { who: 'marcus', mood: 'excited', says: "The new navigation is designed and ready for engineering. We know our users by now. Right?" },
@@ -2541,8 +2541,8 @@ const UX_TRACK = {
     {
       id: 'ux-ch8',
       title: 'Systems & Scale',
-      tagline: "Design doesn't scale. Systems do.",
-      intro: "Year one is ending. 200,000 users, six designers, and a new Head of Design: Dana Park. What worked with one designer breaks with six. Now you design the system that designs the product.",
+      tagline: "Working as a team of six",
+      intro: "Year one is ending. 200,000 users, six designers, and a new Head of Design: Dana Park. What worked with one designer breaks with six, so you start on shared components and rules.",
       briefing: [
         { who: 'dana', mood: 'neutral', says: "Hi everyone. Dana, Head of Design as of Monday. I spent the weekend reading the product." },
         { who: 'dana', mood: 'thinking', says: "I counted twelve button styles. I'm not upset. I'm curious how we got here." },

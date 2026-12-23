@@ -1,0 +1,184 @@
+## daily-51 Everyone Said Yes
+You are recruiting eight people for sessions on paying freelancers. An online panel is sending your screener, written by Sam, the junior designer, to its members. It opens with one question: “Do you manage freelancers at work?” Below it sits the $80 reward. Almost everyone says yes, and Sam is delighted. Booking starts this afternoon.
+- Answered yes: 188 of 200
+- Reward for joining: $80
+ASK: What do you do before booking anyone?
+P) Resend it as a list of eight work tasks, and ask which ones they did last month.
+Q) Keep the question, but book twelve people so that a few poor fits don't matter.
+R) Keep the question, and add a second one asking how many freelancers they manage.
+
+## daily-52 Forty Quiet Seconds
+You are running a test. The task was to send a client the monthly report. The participant finished, but first she stopped for 40 seconds on the Share screen without speaking. You suspect she was looking for Export. The task is over, and you have time for one good follow-up question before the next one.
+- Pause on the Share screen: 40 seconds
+- What she said during it: Nothing
+ASK: Which question do you ask?
+P) “You seemed a bit lost there. Was it because Export is inside Share?”
+Q) “What was easy or difficult about getting that report to your client?”
+R) “What made that screen difficult for you when you were sending it?”
+
+## daily-53 Fast and Reliable
+Every quarter, Marcus, the product manager, asks customers: “How satisfied are you with the speed and reliability of Launchly?” The score just fell, and Jonas, the staff engineer, asks which one to work on, because they are different projects. Nobody can tell him. The next survey goes out tomorrow, and there is time to change it.
+- Score last quarter: 4.2 of 5
+- Score this quarter: 3.4 of 5
+ASK: What do you do with tomorrow's survey?
+P) Keep the exact wording so the trend stays comparable, and ask Jonas to improve a bit of both.
+Q) Ask about speed and reliability in two questions, and accept that the old trend ends here.
+R) Keep the wording, but add a comment box under it asking people to explain the score they gave.
+
+## daily-54 Gone by Week Four
+New teams love posting their weekly update in Launchly, then slowly go back to email. The logs show when they stop, not why. Priya, the researcher, already asked team leads about it, and most answered, “It just sort of faded.” The team decides what to build in six weeks, and 12 new team leads have agreed to take part in research.
+- Teams posting in week 1: 88%
+- Teams posting in week 4: 31%
+- Leads who recalled why they stopped: 2 of 9
+ASK: How do you find out why the habit fades?
+P) Interview 12 leads whose teams stopped last quarter, walking through that month week by week.
+Q) Watch the 12 leads post an update in a test this week, and fix whatever makes the task hard.
+R) Have the 12 leads log a two-minute note after each weekly update for a month, then talk to them.
+
+## daily-55 The Shared Tablet
+A company that rents film lights uses Launchly on one shared tablet in its warehouse. Tasks get ticked hours late, so clients are told their lights aren't ready when they are. On video calls, the manager and two workers all said the app is fine and they tick tasks “as we go”. You have a week and a small travel budget.
+- Usual delay before a tick: 3 to 5 hours
+- Distance to the warehouse: 2 hours by train
+ASK: What do you do next?
+P) Call six more people from the warehouse, since three voices are too few to rely on here.
+Q) Spend one shift in the warehouse, watching when each task is done and when it's ticked.
+R) Ask two workers to film the tablet on their next shift and send you the clips to review.
+
+## daily-56 The Silent Leavers
+The goal for next quarter is to stop customers leaving. Marcus, the product manager, has sorted last month's 212 support tickets by topic and wants the top five to become the plan. “Customers already told us what's wrong,” he says. Then Priya, the researcher, checks how many of the accounts that cancelled this year ever wrote to support.
+- Accounts that cancelled this year: 400
+- Of those, ever sent a ticket: 36 (9%)
+- Top ticket topic: Invoice settings
+ASK: What do you tell Marcus?
+P) Go with the top five. 212 real complaints are stronger evidence than anyone's opinion here.
+Q) Add a feedback button inside the product first, so more people report problems, then rank those.
+R) Fix the quick ticket issues, but interview accounts that left silently before planning the rest.
+
+## daily-57 The Task Gave Clues
+Support says new customers can't work out how to mark a client review and make other work wait for it. The screen has two buttons for this: “Add milestone” and “Add dependency”. Sam, the junior designer, tried a task that used both words, and all three colleagues did it in seconds. Real sessions start tomorrow, and you are rewriting the task.
+- Colleagues who finished: 3 of 3
+- Tickets asking how, this month: 46
+ASK: Which version do you give participants?
+P) “Mark the client's review on 14 May, then add a dependency so that building waits for it.”
+Q) “Your client sees the design on 14 May. Plan that, so building can't start before they approve.”
+R) “Add a milestone for the client's review on 14 May, then add a dependency from building to it.”
+
+## daily-58 Great, Exactly Right
+Sam, the junior designer, has just run a first test session and asks you to watch the recording. Sam is warm and says “Great, exactly right!” after each correct step, but goes quiet after wrong ones. By the third task, the participant pauses before every click and looks at Sam's face. There are five more sessions tomorrow.
+- Praise after a correct step: 14 times
+- Praise after a wrong step: 0 times
+ASK: What do you suggest for tomorrow?
+P) Give the same calm “mm-hm” for right and wrong steps, and save the warm thanks for the end.
+Q) Say nothing at all during the tasks, so that no word or tone of Sam's can push them either way.
+R) Keep encouraging them. People who feel relaxed talk more, and that's what makes a session useful.
+
+## daily-59 New Account, Old Hand
+You are testing whether first-time users understand the setup steps. You booked six people whose accounts are under a week old. While preparing, you notice that three of them used Launchly for years at previous companies. The sessions start in three days, and four people who have never used it are on the waiting list.
+- Booked, with a new account: 6
+- Of those, new to Launchly: 3
+- On the waiting list, new to Launchly: 4
+ASK: What do you do about the three experienced people?
+P) Keep them. Their accounts are new, so they'll see the same setup steps as everyone else.
+Q) Keep them, but ask them to behave as if they were seeing Launchly for the first time.
+R) Replace them with three from the list, and add past use of Launchly to the screener.
+
+## daily-60 Old One First
+You timed 16 people scheduling the same project in the old planner and then in the new one. The new one was 38% faster. Rhea, the CEO, wants to put that number on the pricing page. Reading the notes, you see that all 16 used the old planner first. Another 16 people could be tested next week, before the page goes live.
+- Old planner, always first: 170 seconds
+- New planner, always second: 105 seconds
+ASK: What do you do with the 38%?
+P) Test the next 16 with half of them starting on the new planner, and hold the claim until then.
+Q) Use it. The same people tried both, so differences between people can't explain the result.
+R) Publish it with a small note saying that all participants had used the old planner first.
+
+## daily-61 Forty by Tomorrow
+You have a rough prototype of “workload swap”, where teammates trade tasks. Two screens are still empty, and you don't know yet whether people will understand the idea at all. Marcus, the product manager, has found a tool that records people testing alone, with nobody present. The team decides on Friday whether to continue. Today is Tuesday.
+- Testing alone, recordings ready: 40 by tomorrow
+- Live video sessions possible: 6 by Thursday
+ASK: How do you test it before Friday?
+P) Run the six live sessions, asking about each confusion as it appears.
+Q) Run all 40 sessions alone. For a big decision, 40 people are safer than six.
+R) Run 10 sessions alone, with written follow-up questions shown after each task.
+
+## daily-62 One Flat Picture
+You redesigned the help centre home page. Your worry is simple: when somebody has a billing problem, will they start in the right place? You only have a flat picture of the page, nothing clickable. Marcus, the product manager, needs an answer tomorrow, before Jonas, the staff engineer, starts building. An online panel can give you 40 people today.
+- What exists: 1 flat image
+- Possible starting points on the page: 9
+ASK: What do you ask the 40 people to do?
+P) Show it next to the old page, and ask which one would be easier for finding help with a bill.
+Q) Tell them they were charged twice, and record the first place each of them clicks for help.
+R) Show it for five seconds, then ask what they remember and what the page seems to be for.
+
+## daily-63 Three Features, One Friday
+There are 57 open requests: 21 for spreadsheet export, 19 for calendar sync and 17 for a PDF button. Each would take about two weeks. Priya, the researcher, read every message, and most describe the same Friday job: putting together a progress update for a client who has no Launchly login. The team has four weeks free.
+- Requests in total: 57
+- Mention a client without a login: 44 of 57
+ASK: How should the team use the four weeks?
+P) Build the PDF button first, as it comes closest to something people could send to a client.
+Q) Build the export and the calendar sync. They have the most votes, and both fit into four weeks.
+R) Sketch a client progress page that needs no login, and check it with six people who wrote in.
+
+## daily-64 Busy Beth, 34
+After a two-hour workshop, Ana, the head of brand, shares four personas, including “Busy Beth, 34, loves yoga”. Nobody looked at any research to make them. The team now wants one setup path for each persona, a full quarter of work. Priya, the researcher, has 30 customer interviews from spring that nobody has analysed. Reading them would take two weeks.
+- Research behind the personas: None
+- Interviews not yet analysed: 30
+- Cost of four setup paths: 1 quarter
+ASK: What do you propose?
+P) Start with these four. A rough shared picture beats everyone designing for a different user.
+Q) Keep the four, but replace the ages and hobbies with real quotes from the 30 interviews.
+R) Group the 30 interviews by how people plan and hand over work, then decide on the paths.
+
+## daily-65 Smooth, They Said
+You are studying how work passes from sales to delivery teams, because some projects start late after it. Your first five interviews opened with “How do handovers usually work?” All five people described a tidy checklist. The data says otherwise. You have eight interviews left and want to learn what goes wrong when it does.
+- Said handovers go smoothly: 5 of 5
+- Projects starting late after one: 1 in 6
+ASK: Which opening question do you use for the next eight?
+P) “Walk me through the last handover you did, step by step, from the start.”
+Q) “How often do your handovers go wrong, and what are the most common causes?”
+R) “Tell me about one handover that went badly. What happened, from the start?”
+
+## daily-66 Three Dots, Jonas
+Jonas, the staff engineer, is sitting in on your test sessions. You asked him to stay quiet after he gave a hint this morning. Now a participant can't find the archive, and he leans in again: “It's under the three dots.” Two sessions are left today. He will rebuild this screen, and engineers rarely read research reports.
+- Hints from Jonas today: 2
+- Engineers who read the last report: 2 of 11
+ASK: How do you handle the last two sessions?
+P) Ask him to skip the last two, and send him the recordings and your notes tonight.
+Q) Move him next door with the live video, and collect his written questions for the end.
+R) Remind him about staying quiet, and move his chair behind the participant's back.
+
+## daily-67 Nobody Reads Reports
+Rhea, the CEO, is deciding whether to remove the Reports page, which was built for managers. Analytics say most teams open it every week. In interviews, almost every manager told Priya, the researcher, that they never look at it. Rhea asks you which source is wrong. The decision is in two weeks, and it would be hard to reverse.
+- Teams opening Reports each week: 72%
+- Managers who say they never look: 8 of 9
+ASK: What do you tell Rhea?
+P) Survey 500 managers about their use of Reports, to see if the nine interviews were typical.
+Q) Say both may be right. Check which roles open the page, then watch a few of them use it.
+R) Trust the analytics and keep the page. What people do is better evidence than what they say.
+
+## daily-68 Recorded for Quality
+In five minutes you interview a customer about why her team struggles with planning. The invitation said only, “This call may be recorded for quality.” Four colleagues will watch with their cameras off, and Rhea, the CEO, wants to play a clip at the company meeting on Friday. You are choosing how to open the call.
+- Colleagues watching: 4
+- People at the company meeting: 40
+ASK: How do you start?
+P) Say who is watching, what's recorded and where a clip may be shown, and get a clear yes to each.
+Q) Start with the questions. She accepted the invitation, and a formal speech makes people nervous.
+R) Say that it's recorded and check that's fine, then ask about the clip later if you want to use one.
+
+## daily-69 Six Expert Hours
+User tests of the new checkout start in two weeks. Before that, you want an expert review against a list of usability principles, to clear out the obvious problems. You have six hours of people's time to spend. Dana, the head of design, is the most experienced and could do it alone. Two other designers are free as well.
+- Total time available: 6 hours
+- Trained reviewers: Dana and 2 others
+ASK: How do you spend the six hours?
+P) Have all three review alone for 90 minutes, then spend 30 minutes merging their lists.
+Q) Give all six hours to Dana, since the most experienced eye will catch the most problems.
+R) Hold two hours together on one call, with all three agreeing on problems as they go.
+
+## daily-70 Two Equal Bullets
+You interviewed eight customers. Seven, from all kinds of teams, were confused by permissions. Two, both from agencies, want a client portal, which would take a quarter to build. Rhea, the CEO, gets one slide and acts fast: last time, she funded an idea that came from two people. On your draft, the two findings are equal bullets.
+- Confused by permissions: 7 of 8, all team types
+- Want a client portal: 2 of 8, agencies only
+ASK: How do you change the slide?
+P) Leave the bullets short and equal, and put the sample details on a backup slide for questions.
+Q) Mark permissions high confidence and the portal low, each with the reason and a next step.
+R) Add the counts, 7 of 8 and 2 of 8, beside the bullets, and let Rhea judge what they mean.
+

@@ -1,6 +1,8 @@
 // Private dashboard: who's playing, when, where they drop off, what they say. Key is checked server-side.
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { DAILY_POOL, findCase, TRACKS, trackCases } from '../content';
+import { DAILY_COUNT, findCase, TRACKS, trackCases } from '../content';
+import { batchOf } from '../content/daily/order.js';
+import AdminPeople from './AdminPeople';
 import { OWNER_KEY } from '../engine/analytics';
 
 const KEY = 'casework.adminKey';
@@ -16,6 +18,22 @@ const RANGES = [
   { id: 'all', label: 'All time', short: 'All' },
   { id: 'custom', label: 'Custom', short: 'Custom' },
 ];
+
+const TABS = [
+  { id: 'overview', label: 'Overview' },
+  { id: 'people', label: 'People' },
+  { id: 'daily', label: 'Daily case' },
+  { id: 'tracks', label: 'Tracks' },
+  { id: 'feedback', label: 'Feedback' },
+];
+const TAB_KEY = 'casework.adminTab';
+
+// This page is only ever opened by the owner, so it can afford to load every daily case for its titles.
+const dailyFiles = { ...import.meta.glob('../content/daily/b*.js'), ...import.meta.glob('../content/tracks/daily.js') };
+async function loadDailyTitles() {
+  const mods = await Promise.all(Object.values(dailyFiles).map(load => load()));
+  return Object.fromEntries(mods.flatMap(m => (Array.isArray(m.default) ? m.default : m.default.chapters.flatMap(ch => ch.cases))).map(c => [c.id, c.title]));
+}
 
 const session = {
   get(k, fallback) { try { return JSON.parse(sessionStorage.getItem(k)) ?? fallback; } catch { return fallback; } },
@@ -122,6 +140,43 @@ function Chart({ buckets, series, stacked = false, summary, tipExtra, highlightM
       <div className="chart__dates">
         {/* On phones every other label is hidden (see .is-alt) so they never collide. */}
         {buckets.map((b, i) => <span key={b.id} className={every > 1 && (i / every) % 2 === 1 ? 'is-alt' : ''}>{i % every === 0 ? b.axis : ''}</span>)}
+      </div>
+    </div>
+  );
+}
+
+const choiceText = (id, letter) => findCase(id)?.caseData.choices?.find(c => c.id === letter)?.text;
+
+/** "I disagree" reports: the cases people dispute most, then every report in the range. */
+function Disagreements({ data, titleOf, fromMs }) {
+  const list = (data.disagree || []).filter(d => d.at >= fromMs);
+  const top = Object.entries(data.disagreeCounts || {}).sort((a, b) => b[1] - a[1]).slice(0, 8);
+  return (
+    <div className="grid-2">
+      <div className="card">
+        <h2 className="display">Most disputed cases, all time</h2>
+        {top.length === 0 ? <p className="muted">Nobody has disagreed with a case yet.</p> : (
+          <div className="table-wrap"><table className="table">
+            <thead><tr><th>Case</th><th>Reports</th></tr></thead>
+            <tbody>{top.map(([id, n]) => <tr key={id}><td>{titleOf(id)} <span className="muted">· {id}</span></td><td>{n}</td></tr>)}</tbody>
+          </table></div>
+        )}
+        <p className="muted">Three or more reports on one case is worth a fresh look. Read the reasons before changing anything.</p>
+      </div>
+      <div className="card">
+        <h2 className="display">"I disagree" in this range ({list.length})</h2>
+        <div className="feedback-list">
+          {list.length === 0 && <p className="muted">None in this range.</p>}
+          {list.map((d, i) => (
+            <div key={i} className="feedback-item">
+              <div>
+                <span className="muted mono">{new Date(d.at).toLocaleDateString()} · {titleOf(d.case)}</span>
+                {d.choice && <p><b>Thinks best:</b> {choiceText(d.case, d.choice) || d.choice}</p>}
+                {d.comment && <p>{d.comment}</p>}
+              </div>
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   );
@@ -264,6 +319,8 @@ export default function AdminPage() {
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
+  const [tab, setTab] = useState(() => session.get(TAB_KEY, 'overview'));
+  const [dailyTitles, setDailyTitles] = useState({});
   const [owner, setOwner] = useState(() => { try { return localStorage.getItem(OWNER_KEY) === '1'; } catch { return false; } });
 
   const load = useCallback(async (k, r) => {
@@ -289,6 +346,9 @@ export default function AdminPage() {
   // Loading data when the key or range changes is the point of this effect; load() sets state after the fetch.
   // eslint-disable-next-line react-hooks/set-state-in-effect
   useEffect(() => { if (key) load(key, range); }, [key, range]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  useEffect(() => { loadDailyTitles().then(setDailyTitles).catch(() => {}); }, []);
+  const titleOf = (id) => dailyTitles[id] || findCase(id)?.caseData.title || id;
 
   const pick = (r) => { setRange(r); session.set(RANGE_KEY, r); };
   const toggleOwner = () => {
@@ -337,25 +397,33 @@ export default function AdminPage() {
         <div>
           <h1 className="display page-title">Dashboard</h1>
           <p className="muted admin__sub">
-            {rid === '24h' ? 'Last 24 hours' : `${fmtDay(data.range.from)} to ${fmtDay(data.range.to)}`}
+            {tab === 'people' ? 'Everyone since accounts were connected' : tab === 'tracks' ? 'All time' : rid === '24h' ? 'Last 24 hours' : `${fmtDay(data.range.from)} to ${fmtDay(data.range.to)}`}
             {loading ? ' · loading…' : ''}
           </p>
         </div>
         <button type="button" className="btn btn-ghost btn-sm" onClick={() => load(key, range)} disabled={loading}>Refresh</button>
       </header>
 
-      <div className="seg" role="tablist" aria-label="Time range">
+      <nav className="admin-tabs" aria-label="Dashboard sections">
+        {TABS.map(t => (
+          <button key={t.id} type="button" className={`admin-tabs__tab ${tab === t.id ? 'is-on' : ''}`} aria-current={tab === t.id ? 'page' : undefined} onClick={() => { setTab(t.id); session.set(TAB_KEY, t.id); }}>{t.label}</button>
+        ))}
+      </nav>
+
+      {tab === 'people' && <AdminPeople adminKey={key} titleOf={titleOf} />}
+
+      {tab !== 'people' && tab !== 'tracks' && <div className="seg" role="group" aria-label="Time range">
         {RANGES.map(r => (
           <button
-            key={r.id} type="button" role="tab" aria-selected={meta.id === r.id}
+            key={r.id} type="button" aria-pressed={meta.id === r.id}
             className={`seg__btn ${meta.id === r.id ? 'is-on' : ''}`}
             onClick={() => pick(r.id === 'custom' ? { id: 'custom', from: isoDay(Date.now() - 6 * DAY_MS), to: todayUtc() } : r)}
           >
             <span className="seg__long">{r.label}</span><span className="seg__short">{r.short}</span>
           </button>
         ))}
-      </div>
-      {range.id === 'custom' && (
+      </div>}
+      {tab !== 'people' && tab !== 'tracks' && range.id === 'custom' && (
         <div className="custom-range">
           <label><span className="label">From</span>
             <input className="input" type="date" min={ALL_START} max={range.to} value={range.from} onChange={e => e.target.value && pick({ ...range, from: e.target.value })} />
@@ -367,6 +435,7 @@ export default function AdminPage() {
       )}
       {error && <p className="c-bad">{error}</p>}
 
+      {tab === 'overview' && <>
       <div className="stat-grid stat-grid--admin">
         <Stat value={s.visitors} label="Visitors" delta={<Delta cur={s.visitors} prev={s.visitorsPrev} label={prevLabel} />} />
         <Stat value={s.visits} label="Visits" delta={<Delta cur={s.visits} prev={s.visitsPrev} label={prevLabel} />} />
@@ -420,7 +489,10 @@ export default function AdminPage() {
         )}
       </div>
 
-      {rid !== '24h' && (
+      </>}
+
+      {tab === 'daily' && rid === '24h' && <p className="muted">Pick 7 days or more to see daily cases.</p>}
+      {tab === 'daily' && rid !== '24h' && (
         <div className="grid-2">
           <div className="card">
             <span className="label">Daily case: opened vs answered</span>
@@ -438,11 +510,10 @@ export default function AdminPage() {
                 <thead><tr><th>Date</th><th>Case</th><th>Opened</th><th>Answered</th><th>Strong</th></tr></thead>
                 <tbody>
                   {[...daily].reverse().filter(d => d.daily.views).map(d => {
-                    const found = d.daily.case && findCase(d.daily.case);
                     return (
                       <tr key={d.day}>
                         <td className="mono nowrap">{fmtDay(d.day)}</td>
-                        <td>{found?.caseData.title || d.daily.case}</td>
+                        <td>{d.daily.case ? titleOf(d.daily.case) : '-'}{d.daily.case && batchOf(d.daily.case) === 0 && <span className="muted"> · first 50</span>}</td>
                         <td>{d.daily.views || 0}</td>
                         <td>{d.daily.answers || 0}</td>
                         <td>{d.daily.answers ? `${Math.round(((d.daily.strong || 0) / d.daily.answers) * 100)}%` : '-'}</td>
@@ -452,12 +523,14 @@ export default function AdminPage() {
                 </tbody>
               </table>
             </div>
-            <p className="muted">{DAILY_POOL.length} cases in the daily pool.</p>
+            <p className="muted">{DAILY_COUNT} cases in the daily pool.</p>
           </div>
         </div>
       )}
 
-      <div className="grid-2">
+      {tab === 'feedback' && <Disagreements data={data} titleOf={titleOf} fromMs={fromMs} />}
+
+      {tab === 'feedback' && <div className="grid-2">
         <div className="card">
           <span className="label">Feedback in this range ({feedback.length})</span>
           <div className="feedback-list">
@@ -478,18 +551,17 @@ export default function AdminPage() {
           {Object.keys(data.shares).length === 0 && <p className="muted">No shares yet.</p>}
           {Object.entries(data.shares).map(([k, v]) => <p key={k}><b>{v}</b> <span className="muted">{k}</span></p>)}
         </div>
-      </div>
+      </div>}
 
-      <h2 className="display admin__section">Tracks · all time</h2>
-      {TRACKS.map(t => <Funnel key={t.id} track={t} data={data.tracks[t.id]} />)}
+      {tab === 'tracks' && TRACKS.map(t => <Funnel key={t.id} track={t} data={data.tracks[t.id]} />)}
 
-      <div className="card owner">
+      {tab === 'overview' && <div className="card owner">
         <div>
           <b>{owner ? 'Your visits from this browser are not counted.' : 'Your visits from this browser are counted.'}</b>
           <p className="muted">Turn this on in every browser and phone you use, by opening this dashboard there once.</p>
         </div>
         <button type="button" className="btn btn-ghost btn-sm" onClick={toggleOwner}>{owner ? 'Count me again' : 'Stop counting me'}</button>
-      </div>
+      </div>}
     </main>
   );
 }

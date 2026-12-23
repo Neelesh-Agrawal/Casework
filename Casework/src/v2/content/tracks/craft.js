@@ -15,7 +15,7 @@ export default {
     {
       id: 'craft-ch1',
       title: 'The Library',
-      tagline: 'One Button, twelve jobs.',
+      tagline: 'Starting the component library',
       intro:
         "Launchly is building a new editor, and at last a real component library to build it with. Jonas writes the code, Sam designs the parts, and you review both. Whatever you start this month is what everyone builds with for years.",
       briefing: [
@@ -226,7 +226,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'Switch the one size to large, 960px. Nothing will be cramped, and there is still just one size.',
+              text: 'Switch the one size to large, 960px. Content won\'t be cramped, and there is still just one size.',
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 2 },
               reaction: { who: 'jonas', mood: 'happy', says: 'One number changes. Done in ten minutes.' },
@@ -291,7 +291,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Keep tabs on desktop, and swap them for a dropdown menu on phones so nothing overflows.',
+              text: 'Keep tabs on desktop, and swap them for a dropdown menu on phones so the tabs do not overflow.',
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 1 },
               reaction: { who: 'marcus', mood: 'happy', says: 'Desktop stays as it is. I like changes that small.' },
@@ -340,7 +340,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'Shrink the table font to 11px on phones, so all eight columns fit on a 375px screen.',
+              text: 'Shrink the table font to 11px on phones, so the eight columns fit on a 375px screen.',
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 0, speed: 2 },
               reaction: { who: 'jonas', mood: 'happy', says: 'One line of CSS. My favourite kind of fix.' },
@@ -356,7 +356,7 @@ export default {
             },
             {
               id: 'C',
-              text: 'Keep all eight columns, let the table scroll sideways, and pin the name column on the left.',
+              text: 'Keep the eight columns, let the table scroll sideways, and pin the name column on the left.',
               verdict: 'okay',
               meters: { users: 1, business: 0, team: 1, speed: 1 },
               reaction: { who: 'jonas', mood: 'neutral', says: 'Overflow plus a sticky column. Easy enough.' },
@@ -379,7 +379,7 @@ export default {
     {
       id: 'craft-ch2',
       title: "Sam's Parts",
-      tagline: 'Small parts, big consequences.',
+      tagline: 'Reviewing the first components',
       intro:
         "The library has its first dozen components. Sam is fast and keen, and Jonas's PRs keep coming. Every small detail you approve now will be copied into every screen of the editor.",
       briefing: [
@@ -736,7 +736,7 @@ export default {
     {
       id: 'craft-ch3',
       title: 'Review Week',
-      tagline: 'Every PR is a promise.',
+      tagline: 'A full queue before the beta',
       intro:
         "The editor beta is three weeks away and the PR queue is full. Jonas wants approvals, Marcus wants dates, and Sam wants to know why so many mocks keep coming back. This week, reviewing is the job.",
       briefing: [
@@ -775,7 +775,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'Nothing. Both matter, both are orange, and the split shows people value both options.',
+              text: 'Leave it. Both matter, both are orange, and the split shows people value both options.',
               verdict: 'costly',
               meters: { users: -1, business: -2, team: 1, speed: 2 },
               reaction: { who: 'ana', mood: 'happy', says: 'Good. The orange stays loud.' },
@@ -1003,7 +1003,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: "Nothing new. It's a one-time screen, and the Import button is already up in the top menu.",
+              text: "No change. It's a one-time screen, and the Import button is already up in the top menu.",
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 1, speed: 2 },
               reaction: { who: 'sam', mood: 'happy', says: 'Great, one less screen to design.' },
@@ -1076,7 +1076,7 @@ export default {
     {
       id: 'craft-ch4',
       title: 'The Editor Moves',
-      tagline: 'Static screens are easy. Behaviour is the design.',
+      tagline: 'How the editor behaves',
       intro:
         "The editor beta is live for 300 teams. The mocks looked finished, but now people are typing, searching, deleting and waiting. How things behave matters as much as how they look, and Marcus wants every decision this sprint.",
       briefing: [
@@ -1116,7 +1116,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'Check each field when people leave it, clear the error as they fix it, and check all on submit.',
+              text: 'Check each field when people leave it, clear the error as they fix it, and check the full form on submit.',
               verdict: 'strong',
               meters: { users: 2, business: 1, team: 1, speed: 0 },
               reaction: { who: 'sam', mood: 'thinking', says: 'So it waits until I am done with a field. Polite. I like it.' },
@@ -1229,7 +1229,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'Infinite scroll: load the next batch as people near the bottom, so reading never stops.',
+              text: 'Infinite scroll: load the next batch as people near the bottom, so reading goes on without a break.',
               verdict: 'costly',
               meters: { users: -1, business: -2, team: 1, speed: 1 },
               reaction: { who: 'jonas', mood: 'happy', says: 'An intersection observer and we are done.' },
@@ -1286,7 +1286,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: "Search runs when people press Enter. It's simple, predictable and works for any query.",
+              text: "Search runs when people press Enter. It's simple, predictable and easy to build.",
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 2 },
               reaction: { who: 'kofi', mood: 'neutral', says: 'Enter it is. My team will cope.' },
@@ -1294,7 +1294,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Search as people type, but start only at 3 characters to keep the number of requests down.',
+              text: 'Search as people type, but wait for 3 characters to keep the number of requests down.',
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 1, speed: 1 },
               reaction: { who: 'jonas', mood: 'happy', says: 'Three characters. The server thanks you.' },
@@ -1351,7 +1351,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Keep one dialog for both. People learn one pattern, and every delete gets the same safety check.',
+              text: 'Keep one dialog for both. People learn one pattern, and each delete gets the same safety check.',
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 1, speed: 2 },
               reaction: { who: 'jonas', mood: 'neutral', says: 'Nothing to build. My favourite estimate.' },
@@ -1439,9 +1439,9 @@ export default {
     {
       id: 'craft-ch5',
       title: 'Feedback Loops',
-      tagline: 'Did it work? The interface should say.',
+      tagline: 'Telling people what happened',
       intro:
-        "Beta teams love the editor, but support has a new kind of ticket: 'Did it save?', 'Is it loading?', 'Why did it send twice?'. The screens are right. What's missing is the product talking back.",
+        "Beta teams love the editor, but support has a new kind of ticket: 'Did it save?', 'Is it loading?', 'Why did it send twice?'. The screens look right, but they don't say what happened.",
       briefing: [
         { who: 'priya', mood: 'worried', says: 'New ticket type this week: \'Did it save?\' Forty of them. The screens are fine. Nobody can tell what happened.' },
         { who: 'jonas', mood: 'annoyed', says: 'And a client got a report emailed twice. Kofi has already called me about it. Twice, funnily enough.' },
@@ -1478,7 +1478,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'Show both a toast and an inline check by the button, so one of them is always noticed.',
+              text: 'Show both a toast and an inline check by the button, so people notice at least one of them.',
               verdict: 'okay',
               meters: { users: 1, business: 0, team: 1, speed: 0 },
               reaction: { who: 'jonas', mood: 'neutral', says: 'Belt and braces. Okay.' },
@@ -1486,7 +1486,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Keep the toast. People know the pattern, and every other screen in the editor uses it.',
+              text: 'Keep the toast. People know the pattern, and the other screens in the editor use it.',
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 1, speed: 2 },
               reaction: { who: 'jonas', mood: 'happy', says: 'Nothing to change. Lovely.' },
@@ -1591,7 +1591,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'A full-page spinner over everything, nav included, until every widget has finished loading.',
+              text: 'A full-page spinner over the screen, nav included, until the last widget has finished loading.',
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 1, speed: 2 },
               reaction: { who: 'jonas', mood: 'happy', says: 'One overlay. Simple.' },
@@ -1607,7 +1607,7 @@ export default {
             },
             {
               id: 'C',
-              text: 'One spinner in the content area while it all loads, and leave the sidebar usable.',
+              text: 'One spinner in the content area while the widgets load, and leave the sidebar usable.',
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 1, speed: 1 },
               reaction: { who: 'sam', mood: 'neutral', says: 'At least the sidebar works. That was my main worry.' },
@@ -1656,7 +1656,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Ignore repeats on the server for 3 seconds. Nothing in the interface needs to change.',
+              text: 'Ignore repeats on the server for 3 seconds. The interface itself does not need to change.',
               verdict: 'costly',
               meters: { users: -1, business: -1, team: 1, speed: 1 },
               reaction: { who: 'kofi', mood: 'thinking', says: 'Invisible fix. Clients never see a thing. Nice.' },
@@ -1769,7 +1769,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Keep Save enabled, but skip the API call and the message when nothing has changed.',
+              text: 'Keep Save enabled, but skip the API call and the message when there is no change.',
               verdict: 'costly',
               meters: { users: -1, business: 0, team: 1, speed: 2 },
               reaction: { who: 'jonas', mood: 'happy', says: 'An early return. Easiest fix of the week.' },
@@ -1799,9 +1799,9 @@ export default {
     {
       id: 'craft-ch6',
       title: 'The States Nobody Drew',
-      tagline: 'Every component has more than one face.',
+      tagline: 'Hover, focus, error and the rest',
       intro:
-        "Dana Park has joined as Head of Design, and the first request is simple: before the editor leaves beta, every component needs every state. Focus, hover, error, success, offline. The ones nobody drew are the ones users meet.",
+        "Dana Park has joined as Head of Design, and the first request is simple: before the editor leaves beta, every component needs every state. Focus, hover, error, success, offline. Most of these were never designed.",
       briefing: [
         { who: 'dana', mood: 'neutral', says: 'Hi everyone. One request before the editor leaves beta: every component, every state. Focus, error, loading, success, offline.' },
         { who: 'sam', mood: 'worried', says: 'Every state? I have default and hover for most of them…' },
@@ -1847,7 +1847,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Request changes: use :focus-visible with a 2px ring that contrasts with every surface.',
+              text: 'Request changes: use :focus-visible with a 2px ring that contrasts with each surface.',
               verdict: 'strong',
               meters: { users: 2, business: 2, team: 1, speed: 0 },
               reaction: { who: 'ana', mood: 'thinking', says: 'No ring on mouse clicks? And I pick the colour? Deal.' },
@@ -1911,7 +1911,7 @@ export default {
             },
             {
               id: 'C',
-              text: 'Add a visible cue on every card, like “Use template →”, plus clear hover and focus styles.',
+              text: 'Add a visible cue on each card, like “Use template →”, plus clear hover and focus styles.',
               verdict: 'strong',
               meters: { users: 2, business: 1, team: 0, speed: 0 },
               reaction: { who: 'sam', mood: 'thinking', says: 'A bit more text on each card… but it does say what happens.' },

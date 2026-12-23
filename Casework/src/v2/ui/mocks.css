@@ -1,4 +1,4 @@
-/* Mock product UIs used by hands-on cases (light surfaces) — ported from v2. */
+/* Mock product UIs used by hands-on cases (light surfaces), ported from v2. */
 /* ─── Mock UIs (light product surfaces inside the dark game) ─────────────── */
 .mock {
   --m-ink: #0F172A; --m-ink-2: #475569; --m-line: #E2E8F0; --m-bg: #FFFFFF; --m-brand: #FF6B2C;
@@ -53,7 +53,7 @@
 .mock-shame { text-align: center; font-size: 12px; color: #A0AEC0; text-decoration: underline; }
 .mock-phone { font-size: 12px; color: var(--m-ink-2); text-align: center; padding: 8px; border-radius: 8px; background: #F8FAFC; }
 
-/* Choice visuals — small animated product previews */
+/* Choice visuals, small animated product previews */
 .choice--visual { flex-wrap: wrap; }
 .choice__visual { flex-basis: 100%; order: -1; position: relative; z-index: 1; margin-bottom: 4px; }
 .mini-ui {
@@ -61,7 +61,7 @@
   box-shadow: inset 0 0 0 1px rgba(0,0,0,0.06); font-family: var(--ui);
 }
 .mini-layer { position: absolute; inset: 0; }
-/* 8s cycle: 0–50% waiting, 50–92% loaded, then reset */
+/* 8s cycle: 0 to 50% waiting, 50 to 92% loaded, then reset */
 .mini-layer--wait { animation: phase-wait 8s infinite; }
 .mini-layer--loaded { animation: phase-loaded 8s infinite; }
 @keyframes phase-wait { 0%, 48% { opacity: 1; } 52%, 94% { opacity: 0; } 98%, 100% { opacity: 1; } }

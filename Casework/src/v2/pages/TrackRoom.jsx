@@ -266,8 +266,8 @@ function TrackProfile({ track, answers, onReplay }) {
         <div className="archetype__stats">
           <div><b>{rep}</b><span className="label">Rep</span></div>
           <div><b className="c-good">{counts.strong}</b><span className="label">Strong</span></div>
-          <div><b className="c-mid">{counts.okay}</b><span className="label">Defensible</span></div>
-          <div><b className="c-bad">{counts.costly}</b><span className="label">Costly</span></div>
+          <div><b className="c-mid">{counts.okay}</b><span className="label">Fair calls</span></div>
+          <div><b className="c-bad">{counts.costly}</b><span className="label">Costly calls</span></div>
         </div>
       </div>
       <div className="grid-2">

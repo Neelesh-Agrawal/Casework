@@ -1,0 +1,122 @@
+{
+  "daily-111": {
+    "pick": "P",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-112": {
+    "pick": "R",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-113": {
+    "pick": "Q",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-114": {
+    "pick": "R",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-115": {
+    "pick": "Q",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-116": {
+    "pick": "P",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-117": {
+    "pick": "R",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-118": {
+    "pick": "R",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-119": {
+    "pick": "R",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-120": {
+    "pick": "R",
+    "sure": 4,
+    "rival": null,
+    "note": "Best option, but a set picked to hold many failures finds problems; it does not estimate the real pass rate."
+  },
+  "daily-121": {
+    "pick": "R",
+    "sure": 4,
+    "rival": "P",
+    "note": "Showing suggestions only after typing avoids anchoring and might keep some of the completion gain. The facts do not rule it out."
+  },
+  "daily-122": {
+    "pick": "R",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-123": {
+    "pick": "P",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-124": {
+    "pick": "Q",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-125": {
+    "pick": "R",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-126": {
+    "pick": "Q",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-127": {
+    "pick": "R",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-128": {
+    "pick": "P",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-129": {
+    "pick": "Q",
+    "sure": 5,
+    "rival": null,
+    "note": ""
+  },
+  "daily-130": {
+    "pick": "R",
+    "sure": 3,
+    "rival": "Q",
+    "note": "A side panel also removes the interruption, and nothing in the facts shows it fails. The case for R rests on the model having a usable confidence signal, which is not stated."
+  }
+}

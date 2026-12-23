@@ -1,5 +1,9 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { readFileSync } from 'node:fs'
+
+// `vite preview` sends the same security headers as Vercel, so the production build can be tested with them.
+const vercelHeaders = Object.fromEntries(JSON.parse(readFileSync(new URL('./vercel.json', import.meta.url), 'utf8')).headers[0].headers.filter(h => h.key !== 'Strict-Transport-Security').map(h => [h.key, h.value]))
 
 // Serves the Vercel functions in /api during `vite dev`, so the whole game runs locally.
 function vercelApiInDev() {
@@ -40,4 +44,5 @@ function vercelApiInDev() {
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), vercelApiInDev()],
+  preview: { headers: vercelHeaders },
 })

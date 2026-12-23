@@ -149,7 +149,7 @@ export async function shareOrDownload(blob, filename, text) {
       await navigator.share({ files: [file], text });
       return 'shared';
     } catch {
-      // User cancelled — fall through to download.
+      // User cancelled, fall through to download.
     }
   }
   const a = document.createElement('a');

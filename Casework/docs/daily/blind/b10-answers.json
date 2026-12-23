@@ -1,0 +1,22 @@
+{
+"daily-231":{"pick":"R","sure":5,"rival":null},
+"daily-232":{"pick":"R","sure":5,"rival":null},
+"daily-233":{"pick":"P","sure":5,"rival":null},
+"daily-234":{"pick":"Q","sure":5,"rival":null},
+"daily-235":{"pick":"R","sure":4,"rival":null},
+"daily-236":{"pick":"Q","sure":5,"rival":null},
+"daily-237":{"pick":"P","sure":5,"rival":null},
+"daily-238":{"pick":"P","sure":5,"rival":null},
+"daily-239":{"pick":"Q","sure":5,"rival":null},
+"daily-240":{"pick":"Q","sure":5,"rival":null},
+"daily-241":{"pick":"Q","sure":5,"rival":null},
+"daily-242":{"pick":"R","sure":5,"rival":null},
+"daily-243":{"pick":"P","sure":4,"rival":null},
+"daily-244":{"pick":"R","sure":4,"rival":null},
+"daily-245":{"pick":"R","sure":5,"rival":null},
+"daily-246":{"pick":"R","sure":5,"rival":null},
+"daily-247":{"pick":"R","sure":5,"rival":null},
+"daily-248":{"pick":"Q","sure":5,"rival":null},
+"daily-249":{"pick":"Q","sure":3,"rival":"R","note":"One of the three hours is left after the message. Nothing says how long the button fix takes or why 44px is worth keeping, so using the spare hour on the buttons is defensible."},
+"daily-250":{"pick":"P","sure":4,"rival":"Q","note":"Shipping the tested, faster filter on one page as the first step of a rollout is arguable. The facts lean to P because people use several pages the same day, but no commitment to the rollout is given."}
+}

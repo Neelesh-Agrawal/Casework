@@ -13,7 +13,7 @@ export default {
     {
       id: 'systems-ch1',
       title: 'Twelve Buttons',
-      tagline: "Everything is almost the same. That's the problem.",
+      tagline: "Twelve versions of one button",
       intro:
         "Launchly now has 6 designers and 40 engineers. Dana Park, the new Head of Design, has one request: lead the design system. You have twelve button styles, a Confluence page nobody trusts, and teams who'd rather build their own.",
       briefing: [
@@ -162,7 +162,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'Name tokens only by role, like --color-action, and let each one store its own hex value.',
+              text: 'Name tokens just by role, like --color-action, and let each one store its own hex value.',
               verdict: 'okay',
               meters: { users: 1, business: 0, team: 1, speed: 0 },
               reaction: { who: 'sam', mood: 'happy', says: 'Simple. One list, one name per job.' },
@@ -170,7 +170,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Keep value names like --blue-500. Everyone can read them at a glance, and renaming later is cheap.',
+              text: 'Keep value names like --blue-500. Designers can read them at a glance, and renaming later is cheap.',
               verdict: 'costly',
               meters: { users: -1, business: -1, team: 0, speed: 1 },
               reaction: { who: 'jonas', mood: 'neutral', says: 'Okay. Readable wins, I guess.' },
@@ -227,7 +227,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Make tokens for the values in use today, so nothing on screen moves when teams switch over.',
+              text: 'Make tokens for the values in use today, so no screen moves when teams switch over.',
               verdict: 'costly',
               meters: { users: 0, business: 0, team: 1, speed: 1 },
               reaction: { who: 'sam', mood: 'happy', says: 'Nice, so no visual changes to check.' },
@@ -398,7 +398,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Define four named breakpoint tokens (sm, md, lg, xl) and move all 40 files onto them.',
+              text: 'Define four named breakpoint tokens (sm, md, lg, xl) and move the 40 files onto them.',
               verdict: 'strong',
               meters: { users: 2, business: 1, team: 1, speed: -1 },
               reaction: { who: 'jonas', mood: 'neutral', says: "Forty files. I'll write a script for most of it." },
@@ -429,7 +429,7 @@ export default {
     {
       id: 'systems-ch2',
       title: 'Shared Language',
-      tagline: 'Name it once. Use it everywhere.',
+      tagline: 'Naming tokens and parts',
       intro:
         'The first tokens are landing. Now the team needs shared words for the pieces (what is an atom, what is a card, where the nav lives) without letting the words get in the way of shipping.',
       briefing: [
@@ -468,7 +468,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'Two tokens: 8px for everything, and 999px for avatars and pills. As simple as it gets.',
+              text: 'Two tokens: 8px for most elements, and 999px for avatars and pills. As simple as it gets.',
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 2, speed: 1 },
               reaction: { who: 'ana', mood: 'happy', says: 'Two values. I can live with that.' },
@@ -484,7 +484,7 @@ export default {
             },
             {
               id: 'C',
-              text: 'Compute radius as 25% of each element height, so every size gets its own matching curve.',
+              text: 'Compute radius as 25% of each element height, so each size gets its own matching curve.',
               verdict: 'costly',
               meters: { users: -1, business: 0, team: 0, speed: -1 },
               reaction: { who: 'sam', mood: 'excited', says: "Oh, a formula! I'll make a Figma plugin for it." },
@@ -648,7 +648,7 @@ export default {
             },
             {
               id: 'C',
-              text: "The levels don't matter much. Put every component on one page, sorted A to Z, and skip the debate.",
+              text: "The levels don't matter much. Put the components on one page, sorted A to Z, and skip the debate.",
               verdict: 'okay',
               meters: { users: 0, business: 0, team: 0, speed: 1 },
               reaction: { who: 'sam', mood: 'happy', says: 'Oh good. A to Z I can do.' },
@@ -811,7 +811,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Hold it. If it lands in the wrong level now, moving it later breaks every team’s imports.',
+              text: 'Hold it. If it lands in the wrong level now, moving it later breaks each team’s imports.',
               verdict: 'costly',
               meters: { users: -1, business: -1, team: -1, speed: -2 },
               reaction: { who: 'marcus', mood: 'annoyed', says: 'Another week. Right.' },
@@ -841,7 +841,7 @@ export default {
     {
       id: 'systems-ch3',
       title: 'Building Blocks',
-      tagline: 'Build what teams need. Then find the pattern.',
+      tagline: 'Deciding what to build first',
       intro:
         'Product teams want components, not theory. Your team is small, the queue is long, and every request sounds urgent. Time to decide what the system builds first, and who else is allowed to build it.',
       briefing: [
@@ -954,7 +954,7 @@ export default {
             },
             {
               id: 'C',
-              text: 'Audit all five first, build one EmptyState from what they share, and use it on Reports.',
+              text: 'Audit the five first, build one EmptyState from what they share, and use it on Reports.',
               verdict: 'strong',
               meters: { users: 2, business: 1, team: 1, speed: 0 },
               reaction: { who: 'priya', mood: 'happy', says: 'Want my clips from the Files test for the audit?' },
@@ -1003,7 +1003,7 @@ export default {
             },
             {
               id: 'B',
-              text: "Add 'when to use', 'when not to use' and real product examples to every component.",
+              text: "Add 'when to use', 'when not to use' and real product examples to each component.",
               verdict: 'strong',
               meters: { users: 2, business: 1, team: 1, speed: -1 },
               reaction: { who: 'sam', mood: 'neutral', says: 'Examples from our own product. Okay.' },
@@ -1146,7 +1146,7 @@ export default {
         {
           id: 'systems-20',
           kind: 'triage',
-          title: 'Six Requests',
+          title: 'Room for Three',
           principle: 'Design system roadmap prioritisation',
           place: 'lounge',
           time: 'Fri 10:00',
@@ -1182,7 +1182,7 @@ export default {
     {
       id: 'systems-ch4',
       title: 'Rules of the Road',
-      tagline: 'Change things without breaking anyone.',
+      tagline: 'Versions, changes and docs',
       intro:
         'Five teams depend on the system now. Every rename can break a build, every out-of-date docs page costs someone a day, and people are watching to see whether the rules apply to everyone.',
       briefing: [
@@ -1295,7 +1295,7 @@ export default {
             },
             {
               id: 'C',
-              text: 'Move all docs next to the code: live examples, props from code, guidance edited in the same PR.',
+              text: 'Move the docs next to the code: live examples, props from code, guidance edited in the same PR.',
               verdict: 'strong',
               meters: { users: 2, business: 1, team: 1, speed: -1 },
               reaction: { who: 'jonas', mood: 'thinking', says: 'Same PR? Then reviewers have to check the docs too.' },
@@ -1533,7 +1533,7 @@ export default {
             },
             {
               id: 'C',
-              text: 'Say nothing for now, and make the system so fast to use that one-offs stop making sense.',
+              text: 'Stay quiet for now, and make the system so fast to use that one-offs stop making sense.',
               verdict: 'okay',
               meters: { users: 0, business: -1, team: 0, speed: 0 },
               reaction: { who: 'sam', mood: 'worried', says: 'So we just wait? Okay...' },
@@ -1612,9 +1612,9 @@ export default {
     {
       id: 'systems-ch5',
       title: 'Grown-Up System',
-      tagline: 'Beyond one screen, one team, one product.',
+      tagline: 'Mobile, a second product, and proving value',
       intro:
-        'Launchly is going mobile, launching a second product, and Rhea wants proof the system pays for itself. The decisions get bigger, and the best ones borrow from systems that have been here before.',
+        'Launchly is going mobile, launching a second product, and Rhea wants proof the system pays for itself. The decisions get bigger, and other companies\' systems have useful lessons.',
       briefing: [
         { who: "rhea", mood: "excited", says: "Mobile apps, Launchly Boards, and a quarterly review on Friday. I need to know the system is worth it." },
         { who: "jonas", mood: "thinking", says: "Mobile won't run our web components anyway. The real question is what we share." },
@@ -1717,7 +1717,7 @@ export default {
             },
             {
               id: 'B',
-              text: 'Same components and same behaviour on every platform. One Launchly is easier to learn and test.',
+              text: 'Same components and same behaviour on iOS, Android and web. One Launchly is easier to learn and test.',
               verdict: 'costly',
               meters: { users: -2, business: -1, team: 0, speed: 1 },
               reaction: { who: 'marcus', mood: 'happy', says: 'One version to test. QA will love you.' },
@@ -1937,7 +1937,7 @@ export default {
           choices: [
             {
               id: 'A',
-              text: 'Open source all of it now. Outside contributors will improve it faster than three people can.',
+              text: 'Open source the whole system now. Outside contributors will improve it faster than three people can.',
               verdict: 'costly',
               meters: { users: -1, business: 0, team: -1, speed: -2 },
               reaction: { who: 'kofi', mood: 'happy', says: "Great! I'll tell the agencies." },

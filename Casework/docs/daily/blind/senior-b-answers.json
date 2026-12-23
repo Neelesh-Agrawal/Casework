@@ -1,0 +1,20 @@
+{
+ "daily-124": {"pick":"Q","sure":5,"rival":null,"note":"Reasoning made no difference and confidence is miscalibrated; both P and R ruled out by the stats at a glance."},
+ "daily-130": {"pick":"R","sure":5,"rival":null,"note":"61% on confident ones clears 35%; Q cuts volume blindly. Easy."},
+ "daily-136": {"pick":"R","sure":4,"rival":"P","note":"Repair is 6-15 days on partly read untested code vs a firm 8 to rebuild. P is a real contender; decided by the repair range and that Jonas has read only part."},
+ "daily-142": {"pick":"Q","sure":4,"rival":"P","note":"P also answers Rhea's 'no real data' objection; Q wins on agreeing a stop condition with someone who has the final say, but P is defensible."},
+ "daily-143": {"pick":"P","sure":4,"rival":null,"note":"Q dodges Sam's direct question; R undermines the decision."},
+ "daily-144": {"pick":"P","sure":4,"rival":null,"note":"Evidence already exists so testing again (Q) delays; R too late since build starts after."},
+ "daily-146": {"pick":"P","sure":5,"rival":null,"note":"Easy: no decider named, Dana can name one."},
+ "daily-155": {"pick":"Q","sure":4,"rival":"R","note":"Optional fields sit inside logical groups, so moving them out breaks the groups; people do not read the top text so per-field labels. R is a real contender."},
+ "daily-158": {"pick":"R","sure":5,"rival":"P","note":"NIST 800-63B: 15 min when password is the only factor, 8 only with MFA. Fair only if the solver knows that; P is the trap."},
+ "daily-161": {"pick":"P","sure":5,"rival":null,"note":"Q asks people to wait up to an hour on a page. Easy."},
+ "daily-180": {"pick":"R","sure":5,"rival":null,"note":"Only 3 in 10 close the keyboard so Q hides Send from most; P breaks multi-paragraph."},
+ "daily-187": {"pick":"P","sure":5,"rival":null,"note":"6 in 10 admins also handle billing kills Q; reorgs kill R. Easy."},
+ "daily-188": {"pick":"Q","sure":5,"rival":null,"note":"30s of 70 is screen waits, which R keeps; P hurts the 94%."},
+ "daily-195": {"pick":"R","sure":4,"rival":"Q","note":"Q still puts two scales on one chart implying correlation; R is clearer in one minute."},
+ "daily-206": {"pick":"P","sure":5,"rival":null,"note":"Yellow fails 3:1 for icons too, so R is out once you read the numbers."},
+ "daily-219": {"pick":"Q","sure":4,"rival":null,"note":"Only 1 in 30 workspaces; P notifies everyone once and is forgotten."},
+ "daily-224": {"pick":"P","sure":5,"rival":null,"note":"Spam rate already over Gmail's limit and the address carries password resets, so any mail to 7,900 is risky."},
+ "daily-242": {"pick":"R","sure":4,"rival":null,"note":"Data safe was checked, so it is a fact, not a guess, and answers the top question."}
+}

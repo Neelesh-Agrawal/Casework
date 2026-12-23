@@ -1,9 +1,10 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { Portrait } from '../ui/Character';
-import { CAST, getPerson } from '../content/cast';
+import { CAST } from '../content/cast';
 import { onLinkClick } from '../ui/router';
 import { VERDICT } from '../engine/scoring';
 import { roomFor } from '../content';
+import ReviewNudge from '../ui/ReviewNudge';
 
 const Office = lazy(() => import('../scene/Office'));
 
@@ -41,9 +42,9 @@ function useHeroShift() {
 // Phone hero: Dana walks in and says the hero text, one line at a time.
 const GREETING = [
   { mood: 'happy', text: "Hi, I'm Dana, head of design. Welcome to Launchly!" },
-  { mood: 'excited', text: 'This is where you sharpen your design judgment.' },
-  { mood: 'thinking', text: 'Stakeholders disagree, deadlines are real, and every choice has a cost.' },
-  { mood: 'happy', text: 'Pick your answer, see where it leads, and learn the principle behind it.' },
+  { mood: 'excited', text: 'Here you practise the decisions designers make at work.' },
+  { mood: 'thinking', text: 'Each case is a real work situation, with people who want different things.' },
+  { mood: 'happy', text: 'Choose what you would do. Then see what happened, and why.' },
 ];
 
 function useGreeting() {
@@ -70,7 +71,7 @@ function caseCount(track) {
   return track.chapters ? track.chapters.reduce((n, ch) => n + ch.cases.length, 0) : 0;
 }
 
-export default function Home({ tracks, progressFor, daily, dailyEntry, streak }) {
+export default function Home({ onNews, store, tracks, progressFor, daily, dailyEntry, streak }) {
   const ux = tracks.find(t => t.id === 'ux' && t.released);
   const startTo = ux ? '/play/ux' : '/daily';
   const heroShift = useHeroShift();
@@ -87,8 +88,8 @@ export default function Home({ tracks, progressFor, daily, dailyEntry, streak })
           <span className="label">A design judgment game</span>
           <h1 className="display hero__title">Sharpen your design judgment.</h1>
           <p className="hero__lede">
-            You've just joined Launchly's product team. Stakeholders disagree, deadlines are real, and every
-            choice has a cost. Pick your answer, see where it leads, and learn the principle behind it.
+            Short cases from a product team at work. Read the situation, choose what you would do, then see
+            what happened and the principle behind it.
           </p>
           <div className="hero__actions">
             <a href={startTo} className="btn btn-orange" onClick={e => onLinkClick(e, startTo)}>Start with UX Thinking</a>
@@ -107,6 +108,7 @@ export default function Home({ tracks, progressFor, daily, dailyEntry, streak })
 
       {daily && (
         <section className="section">
+          <ReviewNudge store={store} />
           <a href="/daily" className="ticket rise" onClick={e => onLinkClick(e, '/daily')}>
             <div className="ticket__stub">
               <span className="label">Daily case</span>
@@ -115,10 +117,10 @@ export default function Home({ tracks, progressFor, daily, dailyEntry, streak })
             </div>
             <div className="ticket__body">
               <div className="ticket__who">
-                <Portrait id={daily.caseData.scene[0].who} mood={daily.caseData.scene[0].mood} size={52} />
+                <Portrait id={daily.caseData.scene?.[0].who || 'dana'} mood={daily.caseData.scene?.[0].mood || 'thinking'} size={52} />
                 <div>
                   <h2 className="display">{daily.caseData.title}</h2>
-                  <p className="muted">{getPerson(daily.caseData.scene[0].who).name} needs a decision · about a minute</p>
+                  <p className="muted">One situation, one decision, about two minutes</p>
                 </div>
               </div>
               <div className="ticket__cta">
@@ -188,7 +190,7 @@ export default function Home({ tracks, progressFor, daily, dailyEntry, streak })
       </section>
 
       <footer className="footer">
-        <p>Made by <a href="https://www.linkedin.com/in/neelesh-agrawal-92472b278/" target="_blank" rel="noreferrer">Neelesh Agrawal</a> · part of <a href="https://ship69-hub.vercel.app/" target="_blank" rel="noreferrer">Ship69</a></p>
+        <p>Made by <a href="https://www.linkedin.com/in/neelesh-agrawal-92472b278/" target="_blank" rel="noreferrer">Neelesh Agrawal</a> · part of <a href="https://ship69-hub.vercel.app/" target="_blank" rel="noreferrer">Ship69</a> · <a href="/privacy" onClick={e => onLinkClick(e, '/privacy')}>Privacy</a> · <button type="button" className="footer__link" onClick={onNews}>What's new</button></p>
       </footer>
     </main>
   );

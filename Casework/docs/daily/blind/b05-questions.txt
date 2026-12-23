@@ -1,0 +1,200 @@
+## daily-131 Eight Tidy Rows
+Sam, the junior designer, used an AI tool to make the new invoices screen in ten minutes. It shows eight tidy rows, all paid, and it looks ready to ship. Marcus, the product manager, wants it handed to Jonas, the staff engineer, today. The build starts on Monday, two working days from now.
+- States shown in the design: 1 (all paid)
+- Accounts with no invoices yet: 31%
+- Accounts with an overdue invoice: 18%
+ASK: What should Sam do with the screen before Monday?
+P) Hand it over today with a note asking Jonas to fill in any missing states as the build goes on.
+Q) Replace the AI styling with Launchly components, then hand the screen to Jonas this afternoon.
+R) Use the two days to design the empty, overdue and failed screens, then hand over the full set.
+
+## daily-132 Twelve Nurses Agree
+Launchly may build shift swapping for hospital teams. Marcus, the product manager, asked an AI tool to play twelve nurses, and all twelve loved the idea. Marcus wants to skip the planned interviews. Priya, the researcher, has five real nurses booked for next week, and the build doesn't start for three weeks.
+- AI “nurses” in favour: 12 of 12
+- Real nurses interviewed: 0
+- Time until the build starts: 3 weeks
+ASK: Marcus asks what is left to learn. What do you suggest?
+P) Start designing now, since twelve out of twelve is clear, and talk to real nurses after launch.
+Q) Show the twelve AI answers to the five nurses, and ask if they agree with each of the points.
+R) Ask the five nurses to describe their last shift swap, and treat the AI answers as guesses.
+
+## daily-133 The Perfect Quote
+An AI tool turned your eight customer interviews into three themes with quotes. Its top theme, that customers leave because of price, comes with a perfect quote you don't remember hearing. You present to Rhea, the CEO, tomorrow at 10:00, and she may cut prices based on it. All eight transcripts are searchable.
+- AI claim: price is why they leave: 5 of 8 people
+- Quotes in the summary: 9
+- Time to search for all nine: About 1 hour
+ASK: It is 15:00. How do you prepare the summary?
+P) Present it as planned, with a label on each slide saying that AI wrote it and it is unchecked.
+Q) Ask the AI tool to check its own quotes and counts again, then fix whatever it says is wrong.
+R) Search the transcripts for each quote, recount who said what, and cut anything you can't find.
+
+## daily-134 Paste the Tickets
+You have 400 support tickets to sort into themes by Thursday, and today is Monday. A free public AI chat could do it in minutes. The tickets hold names, emails and details of customers' private projects. Launchly also pays for an approved AI workspace, covered by its customer contracts. Access takes one day.
+- Tickets with a name or email: 400 of 400
+- Wait for the approved workspace: 1 day
+- Themes needed by: Thursday
+ASK: How do you get the tickets sorted?
+P) Delete the names and emails first, then paste the rest of the ticket text into the free tool.
+Q) Turn off the free tool's training setting, so nothing is learned from it, then paste them all.
+R) Ask for access to the approved workspace today, and start sorting the tickets there tomorrow.
+
+## daily-135 Ten Good Options
+An AI tool made ten versions of the welcome screen for new teams. All ten look good. Marcus, the product manager, Ana, the head of brand, and Sam, the junior designer, each love a different one. The brief has one goal: get more new teams to create their first project. You choose which two to test this afternoon.
+- Versions to compare: 10
+- New teams that create a project: 44%
+- Agreed way to judge them: None
+ASK: How do you get from ten to two?
+P) Let each person present their favourite and explain why it fits the brief, then pick two of them.
+Q) Share all ten in the team channel, ask everyone to vote by 15:00, and test the two with most votes.
+R) Agree on three checks taken from the brief, then go through all ten and score them together.
+
+## daily-136 Live by Monday
+In two days you built a working client portal with an AI coding tool, and it tested well. Kofi, the head of sales, has promised to show it to a law firm on Monday and wants the firm to upload real case files that day. Jonas, the staff engineer, checked the code: any logged-in client can open another client's files.
+- Test users who finished the task: 5 of 6
+- Estimate to rebuild it properly: 8 days
+- Estimate to repair this code: 6 to 15 days
+ASK: What do you tell Kofi?
+P) Keep your code and ask Jonas to repair the problems first, then let the firm in when it is ready.
+Q) Go live on Monday for this one firm as a private beta, and fix the code before others join.
+R) Show it on Monday with sample files, and have Jonas rebuild it before any real files go in.
+
+## daily-137 A Face for Alex
+Alex, an operations manager at a customer company, wrote a great quote for your homepage. Alex agreed to share a name, job title and company logo, but said no to a photo. The other two quotes have photos. Ana, the head of brand, suggests an AI portrait so that the row looks complete. The page goes live tonight.
+- Quotes with a real photo: 2 of 3
+- Alex agreed to share: Name, title, logo
+- Alex said no to: Photo
+ASK: What goes next to Alex's quote?
+P) Use an AI portrait of a typical manager, since the quote, the name and the company are all real.
+Q) Use an AI portrait, and add a small line at the bottom of the page saying some images are examples.
+R) Show the company logo where the photo would go, and keep Alex's name and title under the quote.
+
+## daily-138 Clean and Modern
+Sam, the junior designer, needs a team permissions page and has asked an AI design tool for “a clean, modern permissions page” three times. Each result is pretty, but it invents roles that Launchly doesn't have and uses buttons that aren't yours. Launchly has four real roles, and the tool can read your component library.
+- Tries so far: 3
+- Roles shown by the AI: 6 (real: 4)
+- Launchly components used: 0
+ASK: Sam asks how to get a useful result. What do you say?
+P) Ask for twenty more versions with stronger style words, and keep the one that comes closest.
+Q) Attach a screenshot of a permissions page you both admire and ask it to follow that style.
+R) Give it the four roles, the task the admin has to do, the states you need and your library.
+
+## daily-139 I Led the Redesign
+Sam, the junior designer, shows you a portfolio case study before sending it to a mentoring programme. It says “I led the onboarding redesign”. In fact Priya, the researcher, ran the interviews, you designed the flow, and Sam designed the checklist, starting from twelve AI drafts. Sam worries that a small part won't impress anyone.
+- Teams finishing onboarding: 34% to 46%
+- Sam's part: The checklist
+- AI drafts Sam rejected: 11 of 12
+ASK: What do you tell Sam to change?
+P) Keep “I led”, because reviewers skim pages quickly, and explain the team's part on the call.
+Q) Change “I” to “we” all the way through, and thank the whole team by name at the end of the page.
+R) Say who did what, say that AI made the drafts, and explain why eleven of them were wrong.
+
+## daily-140 Forty Minutes on Green
+You need the team to choose between two structures for the new planning page: a timeline or a board. Last week you showed both as polished mockups, and people talked about the shade of green for 40 of 45 minutes. No structure was chosen. You have a second meeting tomorrow, with the same people.
+- Time spent on colour: 40 of 45 min
+- Decision needed: Timeline or board
+- Time to redraw as wireframes: 1 hour
+ASK: What do you bring tomorrow?
+P) Show both as plain grey wireframes, and open with the one question: timeline or board?
+Q) Show the same mockups, and start by asking everyone to ignore the colours for today.
+R) Fix the green and polish both mockups first, so there is nothing left to say about style.
+
+## daily-141 We Need Live Chat
+Kofi, the head of sales, asks you to design a live chat box for the pricing page. “Our competitors all have one.” Building it takes two weeks, and Kofi's two salespeople would have to answer it all day. Kofi hasn't said what is going wrong on the page today, and he is free to talk this afternoon.
+- Cost to build live chat: 2 weeks
+- People who would answer it: 2
+- Problem it should solve: Not stated
+ASK: What do you do this afternoon?
+P) Offer Kofi a simple contact form instead, which takes two days and needs nobody on duty.
+Q) Ask Kofi which recent deals made him think of chat, and what those buyers couldn't find out.
+R) Start on the chat design, since Kofi talks to buyers every day and knows what they expect.
+
+## daily-142 Rhea's Favourite
+Rhea, the CEO, loves her idea for a daily video greeting on the home page. In your test, seven of eight customers skipped it. Rhea read the report and says it proves nothing, because the video in the prototype had no real project data. She has the final say, and wants the six-week build to start on Monday.
+- Customers who skipped the video: 7 of 8
+- Full build: 6 weeks
+- Live trial with real data, 5% of users: 1 week
+ASK: You meet Rhea tomorrow. What do you propose?
+P) Go through the test recordings with Rhea again, and firmly advise her to drop the idea.
+Q) Offer the one-week trial with real data, and agree now what result would stop the build.
+R) Build a smaller version in the plan, so that Rhea feels heard and it can be removed later.
+
+## daily-143 After the Decision
+In yesterday's meeting you argued that billing needs its own page. Dana, the head of design, heard you out and chose to keep it inside settings. It is easy to change later, and Dana will review the support numbers in six weeks. Nothing new has come up since. Sam, the junior designer, was there, and now asks what you really think.
+- Decision: Billing in settings
+- New facts since the meeting: None
+- Review of support numbers: In 6 weeks
+ASK: Sam starts on the design today. What do you say?
+P) Say you argued for a separate page, Dana decided, and you both will make settings work well.
+Q) Say you now think that settings is the right place, so Sam can start with full confidence.
+R) Say that you still think it's a mistake, and ask Sam to note each problem for the review.
+
+## daily-144 Your Boss Is Presenting
+Dana, the head of design and your manager, shows a new reports page in design review and asks everyone for problems. Engineers will start building it right after the meeting. The date filter now sits at the bottom of the page. Last month you tested a page with a filter in the same place. Nobody has mentioned it, and five minutes are left.
+- Testers who missed that filter: 5 of 6
+- Time left in the review: 5 min
+- Build starts: After the review
+ASK: What do you do?
+P) Say that five of six people missed a filter in that place, and ask Dana how users will find it.
+Q) Say that you would put the filter at the top, because the page would look more balanced that way.
+R) Say nothing in front of the group, and send Dana a friendly private message about it this evening.
+
+## daily-145 Make It Pop
+Ana, the head of brand, has looked at your event page twice. Both times she said it “needs to pop”. The first time you used brighter colours. The second time you made the headline bigger. She still isn't happy, and sign-ups open on Friday, in two days. She has ten minutes for you now.
+- Rounds of changes so far: 2
+- Feedback both times: “Needs to pop”
+- Days until sign-ups open: 2
+ASK: How do you use the ten minutes?
+P) Ask Ana what a visitor should notice first on the page, and what she notices first right now.
+Q) Take her through the page's grid and contrast, and explain that it already follows the brand rules.
+R) Offer to make three new versions, each bold in a different way, and let Ana choose one tomorrow.
+
+## daily-146 Twelve Threads
+Your checkout design has twelve open comment threads from seven people. In five of the threads, people want opposite things, and each day adds new replies. Everyone thinks someone else has the final say. Dana, the head of design, can settle that question. The design must be final in three days.
+- People commenting: 7
+- Threads that contradict each other: 5 of 12
+- Person with the final say: Nobody named
+ASK: How do you get to a final design?
+P) Ask Dana to name one person who decides, then take that person the five threads that clash.
+Q) Change the design so that each of the seven people gets at least one thing they asked for.
+R) Invite all seven people to one meeting, and stay there until everyone agrees on each thread.
+
+## daily-147 Two Weeks Left
+Repeating tasks were planned as five types: daily, weekly, monthly, yearly and custom. All five, fully finished, need five more weeks. You have two, and the date is fixed because a yearly customer event will announce the feature. Jonas, the staff engineer, says one type can be fully finished in that time.
+- Requests that ask for weekly: 71%
+- Finished work possible in 2 weeks: 1 type
+- Customers who mostly use phones: 38%
+ASK: Marcus, the product manager, asks what to cut. What do you say?
+P) Launch only weekly tasks, with editing, error messages and phones all done, and add types later.
+Q) Launch all five types, and leave the editing, the error messages and the phone layout for later.
+R) Launch weekly and monthly on desktop, and tell people that phones will follow the month after.
+
+## daily-148 Two to Ten Weeks
+Marcus, the product manager, wants to know how long it will take to sync Launchly with outside calendars. Nobody on the team has done this before. You think two weeks, and Jonas, the staff engineer, thinks ten. It is Monday, and Rhea, the CEO, will promise customers a month on Friday, based on your answer. You both have time this week.
+- Your guess: 2 weeks
+- Jonas's guess: 10 weeks
+- Answer needed by: Friday
+ASK: What do you tell Marcus today?
+P) Promise an answer on Thursday, after you and Jonas spend two days on a rough sync you'll throw away.
+Q) Tell him it is two to ten weeks, and explain exactly why nobody can be more precise than that.
+R) Tell him six weeks, which is right in the middle, and add two more weeks to be on the safe side.
+
+## daily-149 Slide Twenty-Two
+You have 20 minutes with Rhea, the CEO, to ask for one engineer for six weeks to fix approvals on phones. Your 34 slides follow your process: interviews, map, sketches, tests, then the request on slide 30. Last month Rhea had to leave when a colleague was on slide 22, and that request was never heard.
+- Approvals abandoned on phones: 52%
+- Approvals abandoned on desktop: 11%
+- Your request appears on: Slide 30 of 34
+ASK: How do you change the presentation?
+P) Keep every slide and talk faster, so Rhea can see how much careful work is behind the request.
+Q) Open with the 52% and the request for one engineer, and keep the process slides for questions.
+R) Keep the same order but cut it down to 15 slides, so that the request comes by minute twelve.
+
+## daily-150 The Same Debate
+For the third time in five months, the team has debated whether a task can have two owners. Each time the answer was no, because tasks with two owners were finished late more often. The meetings were recorded, but nobody wrote the reason down. Today ended with the same no, and two new people join the team next week.
+- Debates so far: 3
+- Cost of each debate: 6 people x 2 hours
+- Written reasons: None
+ASK: How do you stop a fourth round?
+P) Put the recordings and notes of all three meetings in one folder, and share the link with the team.
+Q) Write one page today with the choice, the reasons, the rejected option and what would reopen it.
+R) Add a clear note to the design file that says one owner per task is final and closed to debate.
+

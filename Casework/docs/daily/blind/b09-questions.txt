@@ -1,0 +1,185 @@
+## daily-211 I Like Wasting Time
+Sam, the junior designer, made a pop-up for the Launchly newsletter. The big button says "Send me tips". The small link to close it says "No thanks, I like wasting time". Signups went up, and Sam is proud of the joke. You are reviewing it before it goes on every page.
+- Newsletter signups since the pop-up: Up 18%
+- New subscribers who leave within a week: 41%, was 12%
+ASK: What do you tell Sam to do with the close link?
+P) Change it to a plain "No thanks", and let the offer above it do all of the persuading.
+Q) Keep it. People smile at the joke, and the signup number shows that the wording works.
+R) Soften the joke to "No thanks, I'll miss out", so it keeps some charm but hurts less.
+
+## daily-212 The Ticked Box
+The new signup form has a box that says "Email me product news". Marcus, the PM, wants it ticked from the start, because people who don't want the emails can untick it. Launchly relies on this box as its permission to email people, and many new customers are in Germany and Spain.
+- People who leave the box as they find it: 9 in 10
+- New signups from the EU: 46%
+ASK: How should the news option work at signup?
+P) Remove the box, and let people who want news turn it on later in their settings.
+Q) Keep it ticked, but make the label large and clear so that nobody can miss it.
+R) Leave the box empty, and say in its label what we send and how often we send it.
+
+## daily-213 Accept or Settings
+Launchly's marketing site uses advertising cookies, so visitors see a banner first. It has a large orange "Accept all" button and a grey link, "Cookie settings". To refuse, you open the settings, turn off three switches and save. The site is about to launch in French, and Marcus, the PM, asks you to check the banner.
+- Clicks to accept: 1
+- Clicks to refuse: 5
+ASK: What do you change before the French launch?
+P) Put "Refuse all" next to "Accept all", on the first screen, with the same size and weight.
+Q) Turn the three switches off by default, so opening settings and saving is enough to refuse.
+R) Add a "Refuse all" text link in small grey letters, just below the "Accept all" button.
+
+## daily-214 Day Thirty-One
+Launchly's 30-day trial asks for a card at the start and charges $240 for a year on day 31. The terms are clear at signup, but many people forget, and support is full of angry refund requests. Rhea, the CEO, wants fewer refunds without removing the card step.
+- Refund requests that say "I forgot": 7 in 10
+- Forgetters who opened the app in week 4: 1 in 8
+ASK: What do you add to the trial?
+P) Send a clear receipt right after the charge, with a button that refunds it in one click.
+Q) Show a banner in the app for the last 7 days, with the date, the amount and a cancel link.
+R) Email everyone 7 days before the charge, with the date, the amount and a link to cancel.
+
+## daily-215 Was $149
+Launchly's yearly plan has cost $99 since the day it launched. Monthly billing costs $12. Kofi, the head of sales, wants the pricing page to show "$149" crossed out next to the $99, because buyers love a discount. No customer has ever been offered the plan at $149.
+- Yearly plan: $99
+- Twelve monthly payments: $144
+ASK: How do you show the value of the yearly plan?
+P) Charge $149 for two weeks first, then cross it out, so the old price is a real one.
+Q) Show $99, with the line "Save $45 compared with 12 monthly payments of $12".
+R) Show $99 alone with no comparison, so there's nothing on the page to argue about.
+
+## daily-216 The Plan Nobody Needs
+Launchly sells Team at $24 and Business at $48. A pricing consultant suggests a third plan, Team Plus, at $46 with far less than Business. Nobody is meant to buy it. It's there to make Business look like a bargain. Rhea, the CEO, likes it. Priya, the researcher, has just spoken to 40 buyers.
+- Buyers who could say what Business adds: 11 of 40
+- Buyers who needed what Team Plus offers: 0 of 40
+ASK: What do you recommend for the pricing page?
+P) Keep two plans, and show beside the price what Business adds and which teams tend to need it.
+Q) Run Team Plus as an A/B test for one quarter, and keep it if upgrades rise and refunds don't.
+R) Add Team Plus and list its features honestly, so buyers can see for themselves that Business is better.
+
+## daily-217 Which One Is Mine
+Launchly's pricing page has three plans and a table with 31 rows of features. "Which plan is right for me?" is the most common question in sales chat. Kofi, the head of sales, says the answer nearly always depends on the same three things: team size, outside guests and single sign-on.
+- Chats that ask which plan to choose: 38%
+- Of those, settled by the three facts: 9 in 10
+- New customers who change plan in month one: 22%
+ASK: What do you change first on the page?
+P) Replace the table with a six-question quiz that ends by naming the one best plan for you.
+Q) Start each plan with who it suits, by team size, guests and sign-on, and move the table lower.
+R) Put a "Most popular" badge on the middle plan, since many people just want to be told.
+
+## daily-218 Date of Birth, Please
+Marcus, the PM, wants to add date of birth to every Launchly profile. The team might send birthday messages one day, and age groups could be useful for reports. Marcus says asking now is easier than going back to 20,000 people later. Many of those people work in the EU.
+- Features that use a birth date today: 0
+- Planned for the next two quarters: 0
+ASK: What do you do with the new field?
+P) Add the field but make it optional, with a note that it may help us improve Launchly later.
+Q) Leave it out for now, and ask on the day a real feature needs it, with the reason beside it.
+R) Ask only for day and month, not the year, so we could send birthday messages but never know ages.
+
+## daily-219 Private to Whom
+Launchly chat has "Private messages". A new tool for banks lets a workspace owner export all of them for legal checks. Kofi, the head of sales, needs it for a signed contract, so it will ship. Most users don't know that an owner could read their messages. You own the chat screen.
+- Users who think only the two people can read them: 71%
+- Users who opened the privacy page last year: Under 1%
+ASK: What do you change when the export ships?
+P) Explain the export in the privacy page and help centre, and give admins a template to tell their staff.
+Q) In workspaces with export on, say by the message box that owners can export these messages.
+R) Rename them "Direct messages" everywhere, so that the product no longer promises they are private.
+
+## daily-220 Launchly for Schools
+Launchly is opening to schools in Ireland and Spain. Students will be 13 to 17. In the normal product, each profile, with name, photo and activity, is visible to everyone in every connected organisation. Forty schools and nine outside clubs will be connected. You must choose the starting setting for students.
+- Adults outside the school who could see a profile: About 600
+- Pilot students who changed any setting: 3 of 120
+ASK: How should student profiles start?
+P) Start private, seen only by a student's own classes, and let them share more widely if they choose.
+Q) Ask each student to pick visible or private at signup, with neither of the two selected first.
+R) Start visible like everyone else, and add a clear notice at signup with a link to change it.
+
+## daily-221 Twenty Dollars a Friend
+Launchly gives a $20 credit each time someone you invite creates an account. Signups jumped, and Rhea, the CEO, is delighted. Then you look closer. Most new accounts never do anything, and a few people have collected credit for dozens of friends whose email addresses look almost the same.
+- Accounts from invites this month: 1,400
+- Of those, ever created a project: 210
+- Credit paid out: $28,000
+ASK: How do you change the reward?
+P) Keep it as it is, but have support check odd accounts weekly and take back the false credits.
+Q) Ask new accounts to confirm a phone number, and limit each person to five rewards a year.
+R) Pay the $20 once the invited team pays its second bill, and show the sender how far along it is.
+
+## daily-222 Ends at Midnight
+Launchly's half-price offer really does end at the end of 31 March. The current text says "Ends midnight, 31 March". Last year, customers in India and the US missed it and were upset. The same line appears on the website, in emails and in the PDF quotes that sales sends. Launchly knows each customer's city.
+- True end of the offer: 31 March, 11:59pm UTC
+- Complaints about missing it last year: 64
+ASK: How do you show the deadline?
+P) Half price ends 11:59pm UTC on 31 March, in bold, on the website, email and PDF quote.
+Q) Half price ends 11:59pm UTC on 31 March, then the reader's own local date and time.
+R) A live countdown in hours and minutes, which is correct for everyone wherever they are.
+
+## daily-223 Card Before Coffee
+New users sign up and at once must choose a plan and enter a card, before they see a single screen of Launchly. Rhea, the CEO, added this to raise income. Priya, the researcher, says people in tests ask, "What am I paying for?" Most teams see the point once they share their first task.
+- New users who leave at the plan screen: 58%
+- Time to share a first task: About 6 minutes
+- Teams that grow past 3 people in a month: 1 in 3
+ASK: Where does the request to pay belong?
+P) Let people start with no card, and ask them to choose a plan when they invite a fourth person.
+Q) Keep the plan screen, but open it with a 90-second film that shows how Launchly works for a team.
+R) Keep the plan screen where it is, but add a small link under the card form that says "Skip for now".
+
+## daily-224 We Miss You
+Nine thousand people stopped using Launchly this year. Marcus, the PM, wants a series of five emails to bring them back. All of them once agreed to receive email. The last "We miss you" message did badly, and Jonas, the staff engineer, warns that password reset emails are sent from the same address.
+- Opened the last message: 2%
+- Marked it as spam in Gmail: 0.4%
+- Lapsed people with a task or reply waiting: 1,100
+ASK: Who gets an email, and what does it say?
+P) Email the 1,100 once, showing the task or reply that is waiting for them, and then stop.
+Q) Spread the five emails over ten weeks, with warm subject lines and an easy way to unsubscribe.
+R) Email all 9,000 once, with a 30% discount for anyone who comes back before the month ends.
+
+## daily-225 Half a Quote
+A real customer wrote: "Setup was painful, but after a month we save hours every week." Ana, the head of brand, wants it on the US home page as "We save hours every week." Every word is the customer's own. The quote has to fit a small space, and the page goes live on Thursday.
+- Recent customers who called setup hard: 11 of 20
+- Space on the page: 50 characters
+ASK: What goes on the page?
+P) Shorten it to "Setup was hard. Now we save hours a week", and get the customer's approval.
+Q) Write "...after a month we save hours every week", so the dots show that words are missing.
+R) Use the short version. It's word for word what they wrote, and nothing has been added.
+
+## daily-226 The Way Out
+Buyers keep asking, "How do we move our work to another tool if we leave?" Today the answer is that they can't. Kofi, the head of sales, worries that an easy export will help customers go. Jonas, the staff engineer, can build one option this quarter. Many of these buyers are companies in the EU.
+- Lost deals that named lock-in as the reason: 7 of 30
+- Customers who left last year: 6%
+ASK: Which export do you ask Jonas to build?
+P) A button that lets any admin download tasks, comments and files as CSV and JSON, at any time.
+Q) A full CSV and JSON export, prepared by support within five days after an admin asks for it.
+R) A one-click PDF of every project, with a clean layout that a manager can read and store.
+
+## daily-227 An Exciting Update
+From 1 June, existing Launchly customers will pay $13 per person each month instead of $10. It is the first rise in four years. Marcus, the PM, has drafted an email called "An exciting update to your plan". It lists six new features, and the price comes in the ninth paragraph. Today is 1 April.
+- Price rise: 30%
+- Test readers who noticed the new price: 4 of 15
+ASK: How do you tell customers?
+P) Put both prices and the date on the May invoice, since that goes to the people who handle the money.
+Q) Keep Marcus's email but put the price in bold, so the reasons come first and nobody misses the number.
+R) Email now with the subject "Your price goes up on 1 June", then both prices, the reason and the options.
+
+## daily-228 No More Free Guests
+Launchly's free plan lets teams invite three outside guests. Rhea, the CEO, wants guests to be a paid feature, so that new teams have a reason to upgrade. Free teams also bring in paying customers by telling others about Launchly. You must decide what happens to the teams that already use guests.
+- Free teams using guests today: 900 of 6,200
+- Cost to keep their guests: $40 a month in total
+- Paying customers who came from a free team: 1 in 4
+ASK: What do you propose for the change?
+P) Give all 900 teams 90 days of notice and a way to move their files, then turn guests off.
+Q) Make guests paid for new teams from now on, and let the 900 keep the guests they have.
+R) Turn guests off for all free teams on one date, and give the 900 a 30% discount to upgrade.
+
+## daily-229 Looks Like a Template
+Launchly's template gallery shows cards picked by the team. Now partners will pay to have their own cards in it, starting in the US. Kofi, the head of sales, wants the paid cards to match the others exactly, because partners pay for clicks. In a test, people were asked who chose each card.
+- Said the paid card was picked by Launchly: 8 of 10
+- People who read the top of the page: 2 of 10
+ASK: How do you mark the paid cards?
+P) Mark each paid card "Promoted" in small text at the bottom, as many other galleries and feeds do.
+Q) Say at the top of the gallery that some templates come from paid partners, and leave the cards alone.
+R) Put the word "Ad" above the title on each paid card, and give those cards an outlined, shaded box.
+
+## daily-230 Gone or Just Hidden
+The only way to leave Launchly's iPhone app is a button called "Deactivate account". It hides your profile, but all your data stays on our servers. Support gets messages from people who believed that everything was erased. Marcus, the PM, wants to fix this in the next release, and asks you for the design.
+- People who thought deactivating erased their data: 13 of 20
+- People who come back after deactivating: 1 in 6
+ASK: What should the account screen offer?
+P) Call the button "Delete account", but keep the data for a year in case someone wants to return.
+Q) Offer "Deactivate" and "Delete" side by side, each with one line on what we keep and what we erase.
+R) Keep the button, and add a line saying that people can email support to have their data erased.
+

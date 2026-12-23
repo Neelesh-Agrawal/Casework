@@ -1,4 +1,4 @@
-// Illustrated cast members — flat, slightly chibi proportions so faces read at small sizes.
+// Illustrated cast members, flat, slightly chibi proportions so faces read at small sizes.
 // Each look is data; expressions come from `mood`; `talking` animates the mouth.
 
 const LOOKS = {

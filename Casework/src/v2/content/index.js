@@ -1,5 +1,7 @@
+import { batchOf, TOTAL_DAILY } from './daily/order.js';
+
 // Loads every track file in ./tracks. A track appears in the game as soon as its file exists.
-const modules = import.meta.glob('./tracks/*.js', { eager: true });
+const modules = import.meta.glob(['./tracks/*.js', '!./tracks/daily.js'], { eager: true });
 
 const ORDER = ['ux', 'ai', 'visual', 'craft', 'systems'];
 
@@ -8,10 +10,7 @@ const loaded = Object.values(modules)
   .filter(t => t && Array.isArray(t.chapters));
 
 export const TRACKS = loaded
-  .filter(t => t.id !== 'daily')
   .sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
-
-export const DAILY = loaded.find(t => t.id === 'daily') || null;
 
 // Shown on the home page as "coming soon" until their file lands.
 const PLACEHOLDERS = [
@@ -50,7 +49,7 @@ export function trackCases(track) {
 }
 
 export function findCase(caseId) {
-  for (const track of [...TRACKS, ...(DAILY ? [DAILY] : [])]) {
+  for (const track of TRACKS) {
     for (const chapter of track.chapters) {
       const found = chapter.cases.find(c => c.id === caseId);
       if (found) return { track, chapter, caseData: found };
@@ -59,4 +58,15 @@ export function findCase(caseId) {
   return null;
 }
 
-export const DAILY_POOL = DAILY ? DAILY.chapters.flatMap(ch => ch.cases) : [];
+export const DAILY_COUNT = TOTAL_DAILY;
+
+// Daily cases are loaded a small file at a time: nobody needs all 250 to play one.
+const batches = import.meta.glob('./daily/b*.js');
+
+export async function loadDailyCase(id) {
+  const n = batchOf(id);
+  const cases = n === 0
+    ? (await import('./tracks/daily.js')).default.chapters.flatMap(ch => ch.cases)
+    : (await batches[`./daily/b${String(n).padStart(2, '0')}.js`]()).default;
+  return cases.find(c => c.id === id) || null;
+}

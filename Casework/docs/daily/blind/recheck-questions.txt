@@ -1,0 +1,284 @@
+## daily-51 Everyone Said Yes
+You are recruiting eight people for sessions on paying freelancers. An online panel is sending your screener, written by Sam, the junior designer, to its members. It opens with one question: “Do you manage freelancers at work?” Below it sits the $80 reward. Almost everyone says yes, and Sam is delighted. Booking starts this afternoon.
+- Answered yes: 188 of 200
+- Reward for joining: $80
+ASK: What do you do before booking anyone?
+P) Send new members a list of eight work tasks, and ask which they did last month.
+Q) Keep the question, but book twelve people so that a few poor fits don't matter.
+R) Keep the question, and add a second one asking how many freelancers they manage.
+
+## daily-54 Gone by Week Four
+New teams love posting their weekly update in Launchly, then slowly go back to email. The logs show when they stop, not why. Priya, the researcher, already asked team leads about it, and most answered, “It just sort of faded.” The team decides what to build in six weeks, and 12 new team leads have agreed to take part in research.
+- Teams posting in week 1: 88%
+- Teams posting in week 4: 31%
+- Leads who recalled why they stopped: 2 of 9
+ASK: How do you find out why the habit fades?
+P) Interview 12 leads whose teams stopped last quarter, walking through that month week by week.
+Q) Watch the 12 leads post an update in a test this week, and fix whatever makes the task hard.
+R) Have the 12 leads write a short note every Friday for a month, even if they didn't post, then talk.
+
+## daily-58 Great, Exactly Right
+Sam, the junior designer, has just run a first test session and asks you to watch the recording. Sam is warm and says “Great, exactly right!” after each correct step, but says nothing after wrong ones. By the third task, the participant looks at Sam's face before every click, and stops thinking aloud whenever Sam is silent. There are five more sessions tomorrow.
+- Praise after a correct step: 14 times
+- Praise after a wrong step: 0 times
+ASK: What do you suggest for tomorrow?
+P) Give the same calm “mm-hm” for right and wrong steps, and save the warm thanks for the end.
+Q) Say nothing at all during the tasks, so that no word or tone of Sam's can push them either way.
+R) Keep encouraging them. People who feel relaxed talk more, and that's what makes a session useful.
+
+## daily-66 Three Dots, Jonas
+Jonas, the staff engineer, is sitting in on your test sessions. You asked him to stay quiet after he gave a hint this morning. Now a participant can't find the archive, and he leans in again: “It's under the three dots.” Two sessions are left today. He will rebuild this screen, and engineers rarely read research reports.
+- Hints from Jonas today: 2
+- Engineers who read the last report: 2 of 11
+ASK: How do you handle the last two sessions?
+P) Ask him to skip the last two, and send him the recordings and your notes tonight.
+Q) Move him next door with the live video, and collect his written questions for the end.
+R) Remind him about staying quiet, and move his chair behind the participant's back.
+
+## daily-84 Eight Points Down
+This quarter's Net Promoter Score, the “would you recommend us?” survey, fell by 8 points, more than chance alone would explain. Rhea, the CEO, wants to know by Friday what the team will do about it. The survey also has an optional comment box, and nobody has read the answers yet. Reading and sorting them would take you about a day.
+- NPS, last quarter and this quarter: 32, then 24
+- Responses each quarter: 1,500
+- Comments not yet read: 640
+ASK: What do you bring Rhea on Friday?
+P) A plan to wait for the next survey, since a second drop in a row would prove there is a trend.
+Q) The main reasons in the comments, counted by customer type, and the first one to look into.
+R) A target: get back to 32 next quarter, with every team asked to win back two of the points.
+
+## daily-88 Launch It Tuesday
+Shared calendars are ready to launch on Tuesday. No customer has been promised the date. In a month, Rhea, the CEO, will decide whether to keep paying for the feature, based on “whether it works”. You find out that nothing in it is tracked. Jonas, the staff engineer, says tracking the two most important actions would take one day.
+- Events tracked in shared calendars: 0
+- Time to add tracking: 1 day
+- What “it works” means: Not written down
+ASK: What do you suggest to the team?
+P) Launch on Tuesday, then ask customers and the sales team in a month how it is going for them.
+Q) Launch on Tuesday, and add the tracking in the next two-week sprint once things calm down.
+R) Launch on Wednesday, after agreeing with Rhea what success means and adding the tracking for it.
+
+## daily-93 The Row Is Gone
+On the Files page, each row has a Delete button that opens a confirm dialog. Cancel works well: keyboard focus goes back to the button. But after a real delete, the row and its button no longer exist, so focus jumps to the top of the page. An office manager who uses only a keyboard cleans up old files every Friday and has to tab down again each time.
+- Files deleted in a typical session: 12
+- Tab presses to get back to the list: 31
+- “File deleted” message: Closes after 8 seconds
+ASK: Where should keyboard focus go after a delete?
+P) To the “Files” heading above the list, so the person always lands on a clear and stable place.
+Q) To the row that moved up into the empty place, or to the row above if it was the last one.
+R) To the “File deleted” message, so the person knows it worked and can reach its Undo button.
+
+## daily-102 One Line of Code
+A university will renew only if Launchly shows real progress towards WCAG 2.2 AA within six weeks. An outside audit found four blockers, all in shared components: the menu, the date picker, the dialog and the form errors. Kofi, the head of sales, has found a widget that promises compliance with one line of code. Jonas, the staff engineer, needs three weeks for the four fixes.
+- Widget: $490 a month, live today
+- Fixing the four blockers: 3 weeks
+- Time the university gives: 6 weeks
+ASK: Kofi wants an answer before his call with the university. What do you say?
+P) Add the widget today and tell the university that Launchly is now compliant with WCAG 2.2 AA.
+Q) Add the widget today as a bridge, and plan the four real fixes for the quarter after the renewal.
+R) Skip the widget, send the audit with a dated plan, and start on the four component fixes now.
+
+## daily-107 No Last Name
+Launchly's profile form has two required fields, First name and Last name. A new customer in Indonesia writes in: several of their staff have only one name, so they repeated it to get past the form. Now their comments are signed “Suharti Suharti”. You check the code. Launchly uses names in two ways only: to show who wrote something, and to say hello.
+- Where names appear: Comments, greetings
+- Features that need a last name: 0
+- Complaint from Hungary, where family name comes first: Greeted by family name
+ASK: How do you change the form?
+P) Rename the two fields to Given name and Family name, which make sense in more countries.
+Q) Keep both fields but make Last name optional, so that people with one name can continue.
+R) Use one Full name field, plus an optional one that asks “What should we call you?”.
+
+## daily-115 One Voice Missing
+A construction firm uses Launchly's AI to summarise comment threads. One summary said "The team agrees to pour the foundation on Monday". It left out a single comment from the site engineer: the drawing in use was out of date. The project director reads only summaries. The firm caught the problem by luck and has asked what you will change.
+- Comments in the thread: 23
+- Comments in favour of Monday: 22
+- Directors who open the full thread: 1 in 12
+ASK: How do you change the summary?
+P) Show how strong the agreement is, such as "22 of 23 comments in favour", and link to the thread.
+Q) Add a fixed section for objections and open questions, naming each person and linking the comment.
+R) Make summaries longer, from three lines to eight, so that more of the comments fit into the text.
+
+## daily-120 Ten Out of Ten
+Launchly's AI turns meeting notes into tasks. In the demo it handles all ten sample notes perfectly, and Rhea, the CEO, wants to launch it next week. The samples were written by the team: clean, short and in English. A small beta has been running for a month, with 600 real notes from customers who agreed to share them for testing.
+- Demo notes handled correctly: 10 of 10
+- Real notes corrected by beta users: 140 of 600
+- Days until the planned launch: 7
+ASK: What do you test it on before anyone decides about the launch?
+P) Have the team write 200 new notes covering every feature, meeting type and length we can imagine.
+Q) Run the ten demo notes 30 times each, so we have 300 results that show whether it is stable.
+R) Take 40 real notes from the beta, many of them failures, and write the right tasks for each one.
+
+## daily-121 All Good Here
+Launchly's weekly check-in asks each person, "What got in your way this week?" Last month you added three suggested replies, such as "All good here" and "A bit busy, but fine". Completion went up and Marcus, the PM, is pleased. But managers use this question to find problems early, and say the answers now sound the same. In tests, people often began their own answer, then deleted it and tapped a suggestion.
+- Check-ins completed: 61% to 83%
+- Answers sent as an unedited suggestion: 67%
+- Answers that name a real problem: 48% to 15%
+ASK: What do you do with the suggestions?
+P) Show the suggestions only after a person has typed a few words, to help them finish the thought.
+Q) Offer nine suggestions written by AI from each person's own tasks, so answers are more varied.
+R) Remove them from this question, and keep suggestions for simple replies like meeting times.
+
+## daily-127 Fifteen or Fifty
+Building site managers talk to Launchly's mobile app while wearing gloves. Most entries are quick notes, such as "paint delivered". Some are orders, such as "fifteen doors to Hill Street", which go to the supplier at once and can't be recalled. Last week the app heard fifty. Now Marcus, the PM, wants every entry confirmed.
+- Entries that are only notes: 8 in 10
+- Last month's wrong orders with a wrong quantity or address: 18 of 20
+- Entries one manager makes a day: 40
+ASK: When should the app ask for a yes?
+P) Never by voice. Show each entry as text on the screen, so managers can review it when free.
+Q) Before every entry is saved. The app reads it back in full and waits for the manager's yes.
+R) Before an order goes out. The app reads back the quantity and the address. Notes just save.
+
+## daily-130 Stop Finishing My Sentence
+Launchly's editor suggests the rest of your sentence in grey text each time you pause. Tab accepts it, and typing on removes it. People accept about a quarter of the suggestions. Marcus, the PM, has a goal of 35% acceptance this quarter. Priya, the researcher, finds that people stop to read each one, even those they reject. They like the good ones because they don't have to look away from the line.
+- All suggestions, 31 a page: 24% accepted
+- Those the model is confident about, 9 a page: 61% accepted
+- Time to write a page with suggestions on: 8% longer
+ASK: What do you change this quarter?
+P) Let Enter accept a suggestion as well as Tab, so that good ones take less effort to accept.
+Q) Move suggestions from the text to a small panel at the side, so people look only if they want to.
+R) Show a suggestion only when the model is confident, and track the time to finish a page.
+
+## daily-135 Ten Good Options
+An AI tool made ten versions of the welcome screen for new teams. All ten look good. Marcus, the product manager, Ana, the head of brand, and Sam, the junior designer, each love a different one. The brief has one goal: get more new teams to create their first project. You choose which two to test this afternoon.
+- Versions to compare: 10
+- New teams that create a project: 44%
+- Agreed way to judge them: None
+ASK: How do you get from ten to two?
+P) Let each person present their favourite and explain why it fits the brief, then pick two of them.
+Q) Share all ten in the team channel, ask everyone to vote by 15:00, and test the two with most votes.
+R) Agree on three checks taken from the brief, then go through all ten and score them together.
+
+## daily-143 After the Decision
+In yesterday's meeting you argued that billing needs its own page. Dana, the head of design, heard you out and chose to keep it inside settings. It is easy to change later, and Dana will review the support numbers in six weeks. Nothing new has come up since. Sam, the junior designer, was there, and now asks what you really think.
+- Decision: Billing in settings
+- New facts since the meeting: None
+- Review of support numbers: In 6 weeks
+ASK: Sam starts on the design today. What do you say?
+P) Say you argued for a separate page, Dana decided, and you'll both make settings work well.
+Q) Say you now think that settings is the right place, so Sam can start with full confidence.
+R) Say that you still think it's a mistake, and ask Sam to note each problem for the review.
+
+## daily-144 Your Boss Is Presenting
+Dana, the head of design and your manager, shows a new reports page in design review and asks everyone for problems. Engineers will start building it right after the meeting. The date filter now sits at the bottom of the page. Last month you tested a page with a filter in the same place. Nobody has mentioned it, and five minutes are left.
+- Testers who missed that filter: 5 of 6
+- Time left in the review: 5 min
+- Build starts: After the review
+ASK: What do you do?
+P) Say that five of six people missed a filter in that place, and ask Dana how users will find it.
+Q) Say that you would put the filter at the top, because the page would look more balanced that way.
+R) Say nothing in front of the group, and send Dana a friendly private message about it this evening.
+
+## daily-148 Two to Ten Weeks
+Marcus, the product manager, wants to know how long it will take to sync Launchly with outside calendars. Nobody on the team has done this before. You think two weeks, and Jonas, the staff engineer, thinks ten. It is Monday, and on Friday Rhea, the CEO, will tell customers which month it arrives, based on your answer. You both have time this week.
+- Your guess: 2 weeks
+- Jonas's guess: 10 weeks
+- Answer needed by: Friday
+ASK: What do you tell Marcus today?
+P) Promise an answer on Thursday, after you and Jonas spend two days on a rough sync you'll throw away.
+Q) Tell him it is two to ten weeks, and explain exactly why nobody can be more precise than that.
+R) Tell him six weeks, which is right in the middle, and add two more weeks to be on the safe side.
+
+## daily-155 Which Ones Can I Skip
+Suppliers register in Launchly with a 16-field form. Eleven fields are required and five are optional, but only the optional ones say so, in small grey text. A third of suppliers get an error for a required field they left empty. In calls, several said they guessed that phone and VAT number “couldn't be necessary”. Recordings show that few people read the text above the first field.
+- First tries with an empty required field: 34%
+- Required / optional fields: 11 / 5
+- Fields the legal team lets you remove: 0
+ASK: How do you stop people guessing?
+P) Keep the Send button disabled until all eleven required fields have been filled in.
+Q) Mark every field beside its label, as either required or optional, all the way down.
+R) Add a note at the top: “All fields are required unless they are marked optional.”
+
+## daily-167 Forty Minutes, Six Documents
+Suppliers complete a security review in Launchly before they can start work. It takes about 40 minutes. Colleagues in finance and legal must send documents and also answer some of the questions, often on different days. If they close the tab, everything is lost. Marcus, the product manager, has room for one change this month. Suppliers already have accounts.
+- Suppliers who finish on the first visit: 31%
+- Leavers who stop at a document question: 7 in 10
+ASK: Which change do you choose?
+P) Save every answer as people go, and let them return to a list of finished and open sections.
+Q) Add a start page that says how long it takes and lists the six documents people should have ready.
+R) Split the review into one question per page with a progress bar, so it feels shorter and lighter.
+
+## daily-195 Two Lines, One Story
+Kofi, the head of sales, has a slide for the board: demo calls on the left axis, new signups on the right. Both lines climb at the same angle and almost touch. The slide will be shown for a minute, to people who haven't seen the data. The two scales were picked by the spreadsheet, and nobody has tested whether calls lead to signups.
+- Demo calls, January to June: 400 to 440 (+10%)
+- Signups, January to June: 1,000 to 1,500 (+50%)
+- Range of the left and right axis: 390-450 and 850-1,600
+ASK: Kofi wants your help to polish the slide. What do you do?
+P) Add a headline saying that signups rise with demo calls, so that the board gets the point at once.
+Q) Colour each axis and its numbers to match its line, so that the board can see which scale is which.
+R) Split it into two charts, one above the other, each with its own zero-based axis and its growth in %.
+
+## daily-196 Which Yellow Is Worse
+The new workload map shows each person's planned hours per week as a coloured square. The colours run through the rainbow: purple for 0 hours, then blue, green, yellow, orange and red for 50. In testing, managers were asked to find the fullest week that wasn't red yet. Several picked bright yellow squares over orange ones, because yellow glowed the most. The squares are too small to hold a number.
+- Picked the wrong week: 5 of 8
+- Yellow means: About 30 hours
+- Orange means: About 40 hours
+ASK: How do you fix the colours?
+P) Add extra colours to the rainbow, one for every five hours, so that close values are easier to tell apart.
+Q) Use a single hue that goes from pale to dark as hours rise, so a darker square means more work.
+R) Keep the rainbow, and place a large labelled colour key above the map, with a mark every ten hours.
+
+## daily-198 The Selected Look
+Launchly's sidebar has eight icons from two free sets, each with a text label. Five are thin outlines and three are solid shapes. The current page is also marked with a solid icon. In testing, people on the Tasks page said they were on Reports or Files, because those icons are always solid. Rows with new activity already get a coloured background.
+- Outline icons, solid icons: 5 and 3
+- Named the wrong current page: 4 of 7
+- Both styles available in one set: Yes, all 8 icons
+ASK: How do you fix the sidebar?
+P) Redraw all eight at one size and in one grey, so that the two styles look like they belong together.
+Q) Keep the icons, but add a coloured background to the row of whichever page is open right now.
+R) Take all eight from one set, use its outline version, and save solid for the page that's open.
+
+## daily-222 Ends at Midnight
+Launchly's half-price offer really does end at the end of 31 March. The current text says "Ends midnight, 31 March". Last year, customers in Brazil and the US missed it and were upset. The same line appears on the website, in emails and in the PDF quotes that sales sends. Launchly knows each customer's city.
+- True end of the offer: 31 March, 11:59pm UTC
+- Complaints about missing it last year: 64
+ASK: How do you show the deadline?
+P) Half price ends 11:59pm UTC on 31 March, in bold, on the website, email and PDF quote.
+Q) Half price ends 11:59pm UTC on 31 March, then the reader's own local date and time.
+R) A live countdown in hours and minutes, which is correct for everyone wherever they are.
+
+## daily-225 Half a Quote
+A real customer wrote: "Setup was painful, but after a month we save hours every week." Ana, the head of brand, wants it on the US home page as "We save hours every week." Every word is the customer's own. The quote has to fit a small space, and the page goes live on Thursday.
+- Recent customers who called setup hard: 11 of 20
+- Space on the page: 50 characters
+ASK: What goes on the page?
+P) Use "Setup was painful, but we save hours every week", once the customer approves it.
+Q) Write "...after a month we save hours every week", so the dots show that words are missing.
+R) Use the short version. It's word for word what they wrote, and nothing has been added.
+
+## daily-233 Twelve and a Half
+A company works in Chicago and Munich. A manager in Chicago sets a project budget in Launchly as “12,500 euros”, and everyone sees exactly that text. In Germany a comma marks the decimals, so a new colleague in Munich reads twelve and a half. Budgets can reach millions and many include cents. Each person's account already knows their country.
+- Usual way to write it in Chicago: 12,500.00
+- Usual way to write it in Munich: 12.500,00
+- Budget questions to support: 46 last month
+ASK: How should Launchly show the budget?
+P) Store the budget as a number, and show it in the usual format of each person's country
+Q) Show the Chicago format to everyone, with a note that explains the comma and the point
+R) Remove the commas and points that group digits, so the budget is 12500 for everyone
+
+## daily-245 Sent to Sixty Clients
+Agencies use Launchly to email project updates to a list of clients with one click. Some notice a mistake right after they click: a wrong date, or the wrong client list. By then the emails are out, and an email cannot be pulled back. Most agencies send several updates every day, to different lists.
+- Clients per update: About 60
+- Updates with a mistake seen after sending: 1 in 25
+- Typical time to notice it: 6 seconds
+ASK: What do you add?
+P) Ask before each send: “Send this update to 60 clients?” with Cancel and Send buttons
+Q) Add a “Delete for everyone” option, so a wrong update can be removed at any time later
+R) Wait 20 seconds before the emails really go out, with a clear “Undo” on the screen
+
+## daily-249 Fourteen Small Differences
+You compare the finished signup page with your design file and find 14 differences. Most people sign up on a phone. Launch is tomorrow, and Jonas, the staff engineer, has three hours for one round of fixes. Twelve differences are 1 to 3px of spacing. The buttons are also taller than you drew. And when a password is refused, no message appears at all.
+- Button height, design and build: 36px and 44px
+- Attempts with a refused password: 1 in 5
+- Time to build the message: 2 of the 3 hours
+ASK: What do you send to Jonas?
+P) All 14 in one list, so that the page people see tomorrow matches the approved design
+Q) The missing message only. Keep the taller buttons, and update your file to match them
+R) The missing message, then the buttons back to 36px, as that is the easiest change to see
+
+## daily-250 Sam's Better Filter
+Sam, the junior designer, has made a new date filter for the reports page, which ships in two weeks. In a fair test it beat the current one, which works and is used on 14 other pages. Changing all 15 pages takes six weeks, and nobody is free for that until next quarter. Most customers who filter reports also filter on other pages the same day.
+- Time to filter, current and new: 12s and 9s
+- People who finished the task: 24 of 24 with both
+- People who made mistakes when switching between the two: 9 of 24
+ASK: What do you decide for the reports page?
+P) Ship the current filter now, and plan Sam's version as the replacement on all 15 pages
+Q) Ship Sam's filter on the reports page now, as the test shows it is a quarter faster to use
+R) Ship the current filter, and close Sam's idea, because one shared pattern matters more
+

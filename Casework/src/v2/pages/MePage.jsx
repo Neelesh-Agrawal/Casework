@@ -1,9 +1,21 @@
 import { WeekStrip, MonthCalendar } from './DailyHistory';
+import { dateKey } from '../engine/daily';
+
+/** Daily cases played Monday to Sunday of this week. */
+function weekCount(history) {
+  const d = new Date();
+  d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
+  return Array.from({ length: 7 }, (_, i) => { const x = new Date(d); x.setDate(d.getDate() + i); return dateKey(x); }).filter(k => history[k]).length;
+}
 import { countVerdicts, getArchetype, sumMeters, VERDICT } from '../engine/scoring';
 import { trackCases } from '../content';
 import { onLinkClick } from '../ui/router';
+import { useAccount } from '../engine/account';
+import AccountCard from './AccountCard';
+import ReviewNudge from '../ui/ReviewNudge';
 
-export default function MePage({ store, tracks, streak }) {
+export default function MePage({ store, tracks, streak, onSignIn }) {
+  const { configured, user } = useAccount();
   const allAnswers = Object.values(store.tracks).reduce((acc, t) => ({ ...acc, ...(t.answers || {}) }), {});
   const dailyEntries = Object.entries(store.daily.history).sort((a, b) => (a[0] < b[0] ? 1 : -1));
   const dailyAnswers = Object.fromEntries(dailyEntries.map(([k, e]) => [`d-${k}`, e]));
@@ -18,8 +30,20 @@ export default function MePage({ store, tracks, streak }) {
       <div className="rise">
         <span className="label">Your desk</span>
         <h1 className="display page-title">{played ? 'How you make the call' : 'Your desk is empty for now'}</h1>
-        <p className="muted">Everything here lives in this browser. No account, no tracking of who you are.</p>
+        <p className="muted">{user ? `Saved to your account, ${user.email}.` : 'Saved in this browser only.'}</p>
       </div>
+
+      {configured && !user && played > 0 && (
+        <div className="card save-card rise rise-2">
+          <div>
+            <h2 className="display">Keep this if you change browser</h2>
+            <p className="muted">Sign in to save your answers and streak to an account.</p>
+          </div>
+          <button type="button" className="btn btn-primary btn-sm" onClick={() => onSignIn('desk')}>Sign in with Google</button>
+        </div>
+      )}
+
+      <ReviewNudge store={store} />
 
       <div className="stat-grid rise rise-2">
         <div className="stat stat--hero"><b>🔥 {streak}</b><span className="label">day streak</span></div>
@@ -30,10 +54,10 @@ export default function MePage({ store, tracks, streak }) {
 
       <div className="card daily-card rise rise-3">
         <div className="daily-card__week">
-          <span className="label">Daily cases · this week</span>
-          <WeekStrip history={store.daily.history} />
+          <div className="daily-card__top"><b>This week</b><span>{weekCount(store.daily.history)} of 7 days</span></div>
+          <WeekStrip history={store.daily.history} practice={store.tracks.daily?.answers} />
         </div>
-        <MonthCalendar history={store.daily.history} />
+        <MonthCalendar history={store.daily.history} practice={store.tracks.daily?.answers} />
       </div>
 
       {archetype && (
@@ -75,6 +99,8 @@ export default function MePage({ store, tracks, streak }) {
           </div>
         </div>
       )}
+
+      {user && <AccountCard user={user} />}
     </main>
   );
 }

@@ -1,0 +1,197 @@
+## daily-231 The German Button
+Launchly's German version goes live next week, with French and Portuguese after it. Every main button is fixed at 120px wide with 16px of padding on each side. “Save changes” fits. The German “Änderungen speichern” gets cut off, and so do 63 other buttons. Marcus, the product manager, asks for one fix today.
+- Room for text inside the button: 88px
+- “Save changes”: 84px
+- “Änderungen speichern”: 139px
+ASK: What do you change?
+P) Ask the translator for shorter German words that fit in 88px, as the button is already approved
+Q) Make every main button 180px wide, so the German labels fit and all buttons still match
+R) Let the width follow the text, keep 120px as the minimum, and allow a second line if needed
+
+## daily-232 Three Icons in Arabic
+You are preparing Launchly's Arabic version. The layout already runs from right to left. Sam, the junior designer, asks about three icons drawn for the English version: the back arrow, which points left, the clock on due dates, and the check mark on finished tasks. The icons do not flip by themselves.
+- Reading direction in Arabic: Right to left
+- Icons to decide: Back arrow, clock, check mark
+ASK: What do you tell Sam?
+P) Flip none of them. People know these icons, so they should look the same in every language
+Q) Flip all three icons, so that the whole set matches the mirrored layout that is around it
+R) Flip the back arrow only. The clock and the check mark stay exactly as they are in English
+
+## daily-233 Due 03/04
+Launchly's PDF invoices are in English and say “Due 03/04/2026”. Customers in the US read that as 4 March. Customers in the UK read it as 3 April, which is the date we mean. Many people forward the PDF to an accountant in another country, who reads it and pays by hand. Late payments are rising.
+- Invoices forwarded to another country: 3 in 10
+- Support tickets about the due date: 46 last month
+ASK: How should the due date appear?
+P) Write the month as a word, “3 April 2026”, on every invoice in every country
+Q) Use the date format of the customer's own country, so US accounts see 04/03/2026
+R) Use the international standard format, 2026-04-03, on every invoice in every country
+
+## daily-234 Five Zadań
+Notifications are built from pieces in code: “You have” + number + “task” + “s” if the number is not 1. The Polish translator writes that this cannot work, because the Polish word for “task” changes with the number in more than two ways. Jonas, the staff engineer, can change how texts are stored, but wants to do it only once.
+- 1 task: 1 zadanie
+- 2 tasks: 2 zadania
+- 5 tasks: 5 zadań
+ASK: What do you ask Jonas to build?
+P) Keep the pieces, but let each translator change the order they appear in for their language
+Q) Store full sentences with a slot for the number, and one version for each plural form
+R) Keep the pieces, and add a second ending for each language to use when the number is not 1
+
+## daily-235 Whose Friday
+It is December. A client in New York sets a proposal deadline: Friday 17:00, their time. The Launchly project shows “Due Fri 17:00” to everyone. The team works from New York, Berlin and Manila, and each person reads it as their own time. In Berlin, someone rushed to finish six hours early and is annoyed.
+- In New York: Fri 17:00
+- In Berlin: Fri 23:00
+- In Manila: Sat 06:00
+ASK: What should the deadline show?
+P) Keep one text for all, and add the zone, so that everyone reads “Due Fri 17:00 New York”
+Q) Show only the day, “Due Friday”, and let the team agree the exact hour in the project chat
+R) Show each person their own time, then the original: “Sat 06:00 (Fri 17:00 New York)”
+
+## daily-236 Click, Type, Then What
+You are handing over editable table cells: click a task name, type a new one, done. The file shows the cell before and after, built with library parts, so Jonas, the staff engineer, can read all sizes and colours from it. You leave for a week tonight, and Jonas starts tomorrow. You have one hour left.
+- Screens in the file: Before, after
+- Sizes and colours: Already in the library
+- Jonas's questions on the last feature: 11, of which 9 on behaviour
+ASK: How do you use the hour?
+P) Build a clickable prototype of the edit, so Jonas can see and feel the finished movement
+Q) Write down what happens on Enter, on Escape, on a click outside and when a save fails
+R) Add exact measurements for spacing, type and colour to both screens, so nothing is guessed
+
+## daily-237 Signal at the Farm
+A company that installs solar panels uses Launchly on old Android phones, often on farms with weak signal. The crew opens a task to read the address and the checklist. The page also loads a live map and full-size photos, which most visits never use. Waiting takes so long that crews phone the office instead.
+- Task page: 4.8 MB, about 38 seconds
+- Map and photos alone: 3.9 MB
+- Crew connection: About 1 megabit per second
+ASK: What do you change first?
+P) Load the text first, and fetch the map and the photos only when someone taps to open them
+Q) Show a grey outline of the page while it loads, so crews can see that something is coming
+R) Compress the map and the photos to half their size, and keep the page layout as it is now
+
+## daily-238 Nine Thousand Colleagues
+To give a task to someone, people pick a name from a menu. It was designed for teams of about ten. A hospital group has just joined with 9,400 staff in one workspace, and the menu is now an endless list from A to Z. Most tasks there still go to the same few close colleagues.
+- Names in the menu: 9,400
+- Tasks given to a recent colleague: 8 in 10
+- People named Maria Silva: 7
+ASK: How do you redesign the menu?
+P) Open with recent colleagues, let people type to search, and show the department by each name
+Q) Keep the full list, and add a row of letters to jump to, like the contacts app on a phone
+R) Load the names 50 at a time as people scroll, so that the menu opens fast even with 9,400
+
+## daily-239 The Vanished Paragraph
+Two people can edit a project brief at once, and the last person to save wins. A customer lost a legal paragraph this way: one colleague added it at 10:05, another saved an older copy at 10:20, and nobody was told. Live editing together is a year away. Jonas, the staff engineer, can detect when a copy is out of date.
+- Saves that replace a newer version: 3 in 100
+- Briefs left open for over two hours: 45%
+ASK: What should happen at 10:20?
+P) Show a note at the top, “Priya is editing too”, so that people can agree who saves first
+Q) Stop the second save, show both versions side by side, and let the person choose what to keep
+R) Lock the brief while someone has it open, so that two people can never edit it at one time
+
+## daily-240 Three Out of Five
+A customer drags five files into a task. Three upload. One is over the 200 MB limit, and one stops when the wifi drops for a moment. Today the screen says “Upload failed”, so people send all five again and end up with copies. Marcus, the product manager, asks for a better design.
+- Uploaded: 3 of 5
+- Over the limit: 1 file, 240 MB
+- Tasks with duplicate files: 1 in 9
+ASK: What should people see?
+P) Say “3 of 5 files uploaded”, with one button that uploads the whole group of files again
+Q) Keep the three. Mark the other two, each with its own reason and its own way to fix it
+R) Remove all five if any one fails, so people start again from a clean and simple state
+
+## daily-241 The Finance Email
+Your new screen for pausing a plan tests very well: “Paused. You pay nothing until 1 June.” An hour later the finance team's system emails the same customer: “Your account is unpaid and will close in 7 days.” It was written years ago, before pausing existed. Calls to support are up, and your screen's score is still excellent.
+- People who understood the pause screen: 19 of 20
+- Paused customers who then call support: 1 in 4
+- What most callers mention: The email
+ASK: What do you do?
+P) Give support a ready answer about the email, and keep your team focused on the app itself
+Q) Work with finance to stop or rewrite that email, then walk through the full journey with them
+R) Add a line to your screen: “You may get an email about payment. You can safely ignore it.”
+
+## daily-242 Twenty Minutes Down
+It is 14:05. Projects have not opened for any customer since 13:45. Jonas, the staff engineer, knows that no data is lost, but not the cause yet. The status page still says “All systems working”. Rhea, the CEO, wants no public guesses, and support has 70 new messages. You own the words on the status page.
+- Customers affected: All
+- Data lost: None, checked at 14:00
+- Cause: Not known
+ASK: What do you publish, and when?
+P) Wait until Jonas finds the cause, then publish one accurate message with a time for the fix
+Q) Publish now: we are looking into an issue with some projects and will post when we know more
+R) Publish now: projects won't open, your data is safe, cause not known, next update at 14:30
+
+## daily-243 The New Board
+The redesigned project board is ready, except for bulk editing, which comes in April. New users like it. But 2,600 people use the old board all day, and a third of them bulk edit every week. Marcus, the product manager, wants the old board gone soon, as keeping both alive takes two engineering days a week.
+- Task time on the new board, new users: 20% faster
+- Daily users of the old board: 2,600
+- Bulk editing on the new board: April
+ASK: How do you move people over?
+P) Offer it now with a way back, make it the default after April, and give the old one an end date
+Q) Switch everyone on Monday with a short tour, and point anyone who complains to a help article
+R) Let people choose either board, and keep both of them until almost nobody opens the old one
+
+## daily-244 One Box, Three Names
+One component has three names. Design says “orange panel”, engineering says “PlanBanner”, and Kofi, the head of sales, says “the upsell”. It appears in three places: to upgrade a plan, to invite teammates and to finish setup. Last month two teams each built a new one, because they did not know it existed.
+- Places it is used: 3
+- What all three do: Ask for one next step
+- Copies built by accident: 2
+ASK: Which single name do you propose?
+P) “Orange panel”. Everybody can picture it at once, and designers already use the name
+Q) “Upgrade card”. It says what the box is for, and it is close to the name used in code
+R) “Action prompt”. It says what the box does in all three places where it is used today
+
+## daily-245 Sent to Sixty Clients
+Agencies use Launchly to email a weekly update to all their clients with one click. Some notice a mistake right after they click: a wrong date, or the wrong client list. By then the emails are out, and an email cannot be pulled back. Most of these people send several updates every day.
+- Clients per update: About 60
+- Updates with a mistake seen after sending: 1 in 25
+- Typical time to notice it: 6 seconds
+ASK: What do you add?
+P) Ask before each send: “Send this update to 60 clients?” with Cancel and Send buttons
+Q) Add a “Delete for everyone” option, so a wrong update can be removed at any time later
+R) Wait 20 seconds before the emails really go out, with a clear “Undo” on the screen
+
+## daily-246 Started on the Phone
+Event planners write site notes in Launchly on their phones, standing in a venue. Back at a desk they open the laptop to finish, and the draft is not there, because drafts are kept only on the device. Many retype the notes. Kofi, the head of sales, says planners love the phone app for photos and quick notes.
+- Notes started on a phone, finished on a laptop: 6 in 10
+- Typical gap between the two: 2 hours
+- Drafts retyped by hand: About a third
+ASK: What do you build?
+P) Add a “Send to my email” button to the draft, so planners can open the text on a laptop
+Q) Bring the full editor to the phone, so planners can finish on site and never need to switch
+R) Save drafts to the account, and offer “Continue your note” when the laptop app opens
+
+## daily-247 The Board Meeting Copy
+A charity prints its Launchly status report for a monthly board meeting. The nine board members have no Launchly account and want paper to write on. The print has a dark side menu on every sheet, a table that continues without its column names, and status dots that all look grey on their black and white printer.
+- Pages printed: 4
+- Status shown by: Coloured dots only
+- Accounts printing a report monthly: 1 in 6
+ASK: What do you design?
+P) Add a “Save as PDF” button that copies the screen exactly, so paper matches the product
+Q) Hide the menu and buttons when someone prints, and leave the rest of the page as it is
+R) Give print its own layout: no menu, status in words, and column names on every page
+
+## daily-248 The Viewer's Settings
+Each project has an approval rule, such as “Two managers must approve any cost over $500”. Only admins can change it. Viewers, who cannot, see nothing at all, since the settings page is hidden from them. The rule still affects their work, and they keep asking support what it is. The rule is not confidential.
+- Viewers who need the rule in a month: 7 in 10
+- Viewers allowed to change it: None
+- Tickets asking what the rule is: 120 a month
+ASK: What should viewers get?
+P) Show the same form that admins see, with every field and button greyed out for viewers
+Q) Show the rule as plain text, with no controls, and name the admins who can change it
+R) Keep it hidden, and add a help article on how to find an admin and what to ask them for
+
+## daily-249 Fourteen Small Differences
+You compare the finished signup page with your design file and find 14 differences. Launch is tomorrow, and Jonas, the staff engineer, has three hours for one round of fixes. Twelve differences are 1 to 3px of spacing. The buttons are also taller than you drew. And when a password is refused, no message appears at all.
+- Button height, design and build: 36px and 44px
+- Attempts with a refused password: 1 in 5
+- Time to build the message: 2 of the 3 hours
+ASK: What do you send to Jonas?
+P) All 14 in one list, so that the page people see tomorrow matches the approved design
+Q) The missing message only. Keep the taller buttons, and update your file to match them
+R) The missing message, and then the buttons, as they are the easiest difference to see
+
+## daily-250 Sam's Better Filter
+Sam, the junior designer, has made a new date filter for the reports page. In a fair test it beat the current one, which 14 other pages use. The reports page ships in two weeks. Changing all 15 pages takes six weeks. Most customers who filter reports also filter on other pages the same day, and the current filter works.
+- Time to filter, current and new: 12s and 9s
+- People who finished the task: 24 of 24 with both
+- Pages with the current filter: 14
+ASK: What do you decide for the reports page?
+P) Ship the current filter now, and plan Sam's version as the replacement on all 15 pages
+Q) Ship Sam's filter on the reports page now, as the test shows it is a quarter faster to use
+R) Ship the current filter, and close Sam's idea, because one shared pattern matters more
+

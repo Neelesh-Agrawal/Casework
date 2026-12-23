@@ -1,0 +1,104 @@
+{
+  "daily-151": {
+    "pick": "P",
+    "sure": 5,
+    "rival": null
+  },
+  "daily-152": {
+    "pick": "P",
+    "sure": 5,
+    "rival": null
+  },
+  "daily-153": {
+    "pick": "R",
+    "sure": 5,
+    "rival": null
+  },
+  "daily-154": {
+    "pick": "Q",
+    "sure": 5,
+    "rival": null
+  },
+  "daily-155": {
+    "pick": "Q",
+    "sure": 4,
+    "rival": "R",
+    "note": "Marking only optional fields with a clear note at the top is a real convention (GOV.UK style). Q wins only because optional-only marking is already failing here."
+  },
+  "daily-156": {
+    "pick": "Q",
+    "sure": 5,
+    "rival": null
+  },
+  "daily-157": {
+    "pick": "P",
+    "sure": 5,
+    "rival": null
+  },
+  "daily-158": {
+    "pick": "R",
+    "sure": 5,
+    "rival": null
+  },
+  "daily-159": {
+    "pick": "P",
+    "sure": 4,
+    "rival": null
+  },
+  "daily-160": {
+    "pick": "P",
+    "sure": 4,
+    "rival": null
+  },
+  "daily-161": {
+    "pick": "P",
+    "sure": 5,
+    "rival": null
+  },
+  "daily-162": {
+    "pick": "Q",
+    "sure": 5,
+    "rival": null
+  },
+  "daily-163": {
+    "pick": "Q",
+    "sure": 4,
+    "rival": null
+  },
+  "daily-164": {
+    "pick": "P",
+    "sure": 4,
+    "rival": null
+  },
+  "daily-165": {
+    "pick": "R",
+    "sure": 5,
+    "rival": null
+  },
+  "daily-166": {
+    "pick": "P",
+    "sure": 5,
+    "rival": null
+  },
+  "daily-167": {
+    "pick": "P",
+    "sure": 3,
+    "rival": "Q",
+    "note": "7 in 10 leavers stop at a document question, so a checklist up front targets the stated cause directly and is cheap. P wins because the documents sit with colleagues, so one sitting is unrealistic."
+  },
+  "daily-168": {
+    "pick": "Q",
+    "sure": 5,
+    "rival": null
+  },
+  "daily-169": {
+    "pick": "Q",
+    "sure": 5,
+    "rival": null
+  },
+  "daily-170": {
+    "pick": "Q",
+    "sure": 5,
+    "rival": null
+  }
+}

@@ -1,0 +1,10 @@
+# Never upload local secrets or large local-only files to Vercel.
+**/.env
+**/.env.*
+!**/.env.example
+Casework/film
+Casework/dist
+Casework/.claude
+Casework/docs/daily/blind
+**/*.log
+**/node_modules

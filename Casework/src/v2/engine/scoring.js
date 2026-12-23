@@ -2,8 +2,8 @@
 
 export const VERDICT = {
   strong: { label: 'Strong call', rep: 15, tone: 'good' },
-  okay:   { label: 'Defensible', rep: 5, tone: 'mid' },
-  costly: { label: 'Costly', rep: -10, tone: 'bad' },
+  okay:   { label: 'Fair call', rep: 5, tone: 'mid' },
+  costly: { label: 'Costly call', rep: -10, tone: 'bad' },
 };
 
 export const METERS = [

@@ -3,7 +3,7 @@
  *   GET  /api/votes?ids=ux-01,ux-03  → { configured, votes: { [caseId]: { [choiceId]: count } } }
  *   POST /api/votes { caseId, choiceId } → { ok }
  */
-import { configured, ID_RE, pairs, pipeline } from './_lib/redis.js';
+import { clientIp, configured, ID_RE, overLimit, pairs, pipeline } from './_lib/redis.js';
 
 const CHOICE_RE = /^[A-Za-z0-9]{1,12}$/;
 const key = (caseId) => `casework:votes:${caseId}`;
@@ -13,6 +13,7 @@ export default async function handler(req, res) {
   if (!configured) return res.status(200).json({ configured: false });
 
   try {
+    if (await overLimit(`votes:${clientIp(req)}`, 240, 60)) return res.status(429).json({ error: 'Too many requests' });
     if (req.method === 'GET') {
       const ids = String(req.query?.ids || '').split(',').filter(id => ID_RE.test(id)).slice(0, 60);
       if (!ids.length) return res.status(400).json({ error: 'No valid ids' });

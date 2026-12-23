@@ -1,0 +1,226 @@
+ux-01 | Three More Fields | Interaction cost & progressive profiling | Before adding a form field, ask: do we need this before people see any value?
+ux-02 | Five Users, Three Quit | Form usability | Watch recordings of people filling in your form, not screenshots. Labels, rules and the main button fail mid-task.
+ux-03 | The Brand Orange | Text contrast (WCAG 1.4.3) | When a brand colour fails contrast, try a deeper shade of the same hue before leaving the brand.
+ux-04 | The Four-Second Wait | Perceived performance | If a wait is unavoidable, show the shape of what's coming. Use a progress bar only when it tracks real progress.
+ux-05 | Four New Pings | Notification value & the one-way opt-out | Before approving a notification, ask: is this about a person they care about? Opt-outs are rarely undone.
+ux-06 | Error 403 | Help users recognise, diagnose & recover from errors | Make every error say what happened, why, and the next step. If retrying can't work, never say “try again”.
+ux-07 | Fourteen Widgets | Progressive disclosure & smart defaults | Ship a small, role-based default and make everything else easy to add. Most people never change defaults.
+ux-08 | The Bolder Font | Type systems: display vs. text faces | Give each typeface one job: expressive faces for big headlines, plain readable faces for small UI text and numbers.
+ux-09 | Three Slots | Severity = frequency × impact × persistence | Rank usability issues by how many people hit them, how badly it hurts, and whether it keeps hurting. Polish comes last.
+ux-10 | Mobile Can Wait | Design for the critical path first | When most usage is mobile, find the two or three things people do on phones and make those work at launch.
+ux-11 | Clearly Better | A/B testing & control groups | If anything else changes at the same time, compare against a control group, not against last month.
+ux-12 | The CFO's Question | Research as persuasion | When leaders ask “is it better?”, show a real user struggling and then succeeding, plus one number.
+ux-13 | Nothing to See | Empty states as onboarding | Make every empty state say what will appear, why it's worth it, and give one action to fill it.
+ux-14 | Delete Workspace | Error prevention: slips vs. mistakes | Put distance between safe and destructive actions, and add friction only where the damage can't be undone.
+ux-15 | Stuck in the Modal | Keyboard accessibility (WCAG 2.1.2 & 2.4.7) | Treat any task keyboard users can't complete as a launch blocker, not a backlog item.
+ux-16 | Six More Buttons | Hick's Law & progressive disclosure | Keep the few most-used actions in front and rare ones one click away. A contract needs features, not toolbar spots.
+ux-17 | Launch Day | Staged rollouts & guardrail metrics | Before launching to everyone, agree which numbers would stop the rollout, then release in steps.
+ux-18 | Where Do I Look | Gestalt: proximity | Group related items by placing them close, with bigger gaps between groups. Try space before lines and boxes.
+ux-19 | Active or Not | Gestalt: similarity (and WCAG 1.4.1) | Show every state change in at least two ways, like shape and colour. Never rely on colour alone.
+ux-20 | Three Equal Plans | Von Restorff effect (isolation effect) | To recommend one option, make it the only one that looks different. If everything is highlighted, nothing is.
+ux-21 | The Busy Hero | Gestalt: figure-ground | When content sits on a photo, quiet the background (blur, darken or simplify it) so the foreground wins.
+ux-22 | The 24px Button | Fitts's Law | Keep your most-used button easy to hit. Make room by shrinking or hiding what people rarely touch.
+ux-23 | Make Them Earn It | Peak-end rule | Design the exit as carefully as the entrance: one relevant offer, then an easy way out.
+ux-24 | The Default Plan | Default effect | Pre-select what fits the user best, using what they've already told you. A default is a decision made for them.
+ux-25 | Only 3 Seats Left | Dark patterns & honest urgency | Never fake urgency. If you need people to act now, find a real reason, like a real deadline.
+ux-26 | Two Hundred Reviews | Social proof: similarity & specificity | Pick a few testimonials from people like your visitors, with specific results, over a big pile of general praise.
+ux-27 | Three Days Left | Nudges vs. nagging | Tell people what they need to know, then let them dismiss it. Repeat at the right moments, not every second.
+ux-28 | Wasted Space | Whitespace as structure | Keep gaps between groups clearly bigger than gaps inside them. Save space inside groups first.
+ux-29 | The Red Badge | Colour conventions | Don't use red for anything that isn't a problem. People read colour before they read words.
+ux-30 | The Elegant Icon | Icon labels: recognition over recall | Put a visible text label next to any icon that isn't truly universal. Tooltips don't count on touch screens.
+ux-31 | Sam's First Card | Contrast, proximity, alignment & hierarchy | Review designs at real size on a normal screen: check contrast, alignment, label spacing and one clear main button.
+ux-32 | Card Flips | Purposeful motion & prefers-reduced-motion | Keep UI motion short and purposeful, and switch it off when the user's system asks for reduced motion.
+ux-33 | Everything Is 12px | Typographic hierarchy & type scales | Give each text level a size clearly different from the next. Get density from spacing, not tiny text.
+ux-34 | We Know Our Users | Test before you build | Test a new structure with five people on the prototype before anyone writes code.
+ux-35 | The Numbers Say Enough | Quantitative vs. qualitative research | Use analytics to find where people struggle, then talk to and watch a few of them to learn why.
+ux-36 | Dark Mode | Jobs to be done | Before building exactly what was asked for, ask: what job is this request doing for them?
+ux-37 | Forty-Seven Findings | Affinity mapping & synthesis | Turn research into 3 to 4 themes, each with a quote, a count and the decision it points to.
+ux-38 | What's a Workspace | Match the user's mental model | Before renaming something, test the new words with real tasks, and check they don't clash with other names.
+ux-39 | Twelve Buttons | Design systems: one source of truth | Make the right component the easiest one to grab, in the design tool and in code. Rules people must remember won't hold.
+ux-40 | The Copied Modal | Design debt compounds | Pay down design debt before it's copied further, especially when it hurts users today.
+ux-41 | The Cancel Flow | Make leaving as easy as joining | Judge a cancel flow by complaints and refunds too, not only by the cancellation rate.
+ux-42 | Twelve Settings | Tesler's Law (conservation of complexity) | Let the product carry complexity with smart defaults; keep expert controls one step away, not in front of everyone.
+ux-43 | Lost in Handoff | Design tokens | Give every colour, spacing and type value a shared name, so nobody has to type or guess raw numbers.
+ux-44 | Brutal Reviews | Design critique | Start every critique with the goal and the feedback wanted. Judge the work against that goal, not taste.
+ai-01 | The Empty Box | The blank-prompt problem & showing what the system can do | Before shipping an empty AI input, put 3 or 4 actions next to it that the AI can do well on this screen.
+ai-02 | Nine Seconds | Streaming & perceived latency | If AI output takes more than a second, stream it as it is written and give people a way to stop it.
+ai-03 | Made-Up Dates | Hallucination & grounding answers in sources | For every AI claim people might act on, ask: can they check where it came from in one click?
+ai-04 | The Answer Card | Designing AI output for appropriate trust | Review AI output cards for four things: an AI label, sources, no unearned confidence score, and editing before sending.
+ai-05 | Meet Your Teammate | Set expectations: what it can do, and how well | Introduce an AI feature at the moment it can help, and say in one line what it does well and what to check.
+ai-06 | Meet Lumi | Anthropomorphism & over-trust | Give AI a friendly but clearly non-human voice: no face, no feelings, no apologies like a person.
+ai-07 | Sent in Nine Seconds | Automation bias & over-reliance | When people accept AI output without edits, check whether it is quality or blind trust before celebrating.
+ai-08 | Ninety-Two Percent | Communicating uncertainty honestly | Only show AI confidence you have tested against reality; otherwise say in words what data is missing.
+ai-09 | On Thin Ice | Failing gracefully when the AI can't know | When the AI can't be sure, say what is known, what is missing, and link straight to the missing part.
+ai-10 | At Risk | Explain why: specific, local, actionable | Explain each AI result with its 2 or 3 specific reasons for this case, each one linked to something people can act on.
+ai-11 | Thumbs Down | Feedback that does something, and says what | Before adding a feedback button, decide what it does right now for the user and what the team does with it.
+ai-12 | Provider Down | Graceful degradation | For every AI panel, design what it shows when the model is slow or down, and never block the page on it.
+ai-13 | Fully Automatic | Levels of autonomy: suggest before you act | Match AI autonomy to accuracy and the cost of a mistake: suggest first, automate only where it has proved itself.
+ai-14 | The Usual Suspects | Bias in AI outputs | Before launching AI that affects people, compare its outcomes across groups, and keep checking after launch.
+ai-15 | Six Requests | Risk = cost of a mistake × how much the AI acts alone | Rank AI ideas by what a wrong answer costs and who catches it, not by how good they look in a demo.
+ai-16 | From Marcus, Sort Of | Disclose AI-generated content | If no person reviewed an AI message, never send it under a person's name. Label it and say who to reply to.
+ai-17 | The Token Bill | Cost-aware AI design | For every AI call, ask: did someone ask for this, and could we reuse the last answer?
+ai-18 | Better With Your Data | Consent for training on customer data | Before training on customer data, ask in plain words and make it opt-in, even if the terms already allow it.
+ai-19 | Admin Keys | Least privilege for AI agents | Give an AI agent only the permissions each task needs, and ask before it touches settings, billing or people.
+ai-20 | Approve All | Confirmations that actually inform | Make agent confirmations lead with the riskiest actions, flag anything leaving the company, and never pre-tick "always".
+ai-21 | 140 Tasks Later | Undo over confirmation, matched to reversibility | Ask before what can't be undone, and make everything else undoable, ideally a whole run at once.
+ai-22 | Inactive Members | Human-in-the-loop for high-stakes actions | When an AI action is hard to undo and affects other people, let the AI prepare it and a person approve it.
+ai-23 | Hidden Instructions | Prompt injection: limit what untrusted content can trigger | Assume anything the AI reads may contain instructions; require a person's click for any sending or sharing it triggers.
+ai-24 | It Remembers | AI memory & user control | If AI remembers things, show each new memory as it's saved and give people one place to see and delete them.
+ai-25 | Usage Is Up | Measure outcomes, not usage | Measure an AI feature by the job it does (time saved, errors avoided) against people working without it.
+ai-26 | Hi, I'm Sophie | Disclose that people are talking to an AI | Tell people they're talking to an AI in the first message, and make a human easy to reach at any point.
+ai-27 | Word by Word | Accessible chat & streaming | Test streaming AI answers with a screen reader: announce when it starts and finishes, and read the result once.
+ai-28 | Twelve or Seventeen | Use AI for language, not for facts you can compute | If an answer has one exact value in your database, get it with code and let the AI only write the words.
+ai-29 | The New Model | A model change is a product change | Treat every model change like a release: run it on your own real tasks first, then roll it out gradually.
+ai-30 | The Off Switch | Control over where AI runs | Let admins turn AI off per feature and per team, so cautious customers don't switch everything off.
+visual-01 | The Brand Orange | Text contrast (WCAG 1.4.3) | Before putting text on a brand colour, measure it: 4.5:1 for normal text, 3:1 for large. Give bright colours shapes, not text.
+visual-02 | Five Shades of Blue | Choosing colour by criteria | When colours look alike, compare them on checks: label contrast, contrast with body text, and room for hover and pressed shades.
+visual-03 | Red for Success | Colour conventions | Before choosing a colour for a message, check what that colour already means in your product, and match it.
+visual-04 | Red Fields Only | Use of colour (WCAG 1.4.1) & error identification (3.3.1) | For every state shown in colour, ask: could someone who can't see colour still tell what happened and what to do next?
+visual-05 | Light and Airy | Contrast for text (1.4.3) and UI components (1.4.11) | In a contrast review, check everything that carries meaning: text, borders, icons, status. Skip disabled and purely decorative parts.
+visual-06 | Just Invert It | Semantic colour tokens | Before building a theme, name every colour by its job. If colours are hard-coded hex values, fix that first.
+visual-07 | The Wellbeing Check-in | Colour meaning in context | Before using the brand colour on sensitive data, check what that colour already means elsewhere in the product.
+visual-08 | Eleven Colours | Limiting categorical colours | Give distinct colours to the few categories that matter most, group the rest, and label lines directly instead of using a legend.
+visual-09 | Playfair Everywhere | Display vs. UI typefaces | Before using a brand font in the product, test it at your real UI sizes, 12 to 14px, not in a headline mockup.
+visual-10 | Tiny Type | Readable body text size | For any text people must actually read, start at 16px. Use smaller sizes only for short labels people glance at.
+visual-11 | Wall of Text | Line height (leading) | When text feels heavy, check line height before rewriting anything. Body text usually wants about 1.4 to 1.6.
+visual-12 | Seven Weights | Typographic hierarchy | Keep two or three font weights, and give each one a single job you can describe in one sentence.
+visual-13 | The Help Article | Readable, consistent typography | Review an article by reading it top to bottom: check line length, alignment, heading styles, and that key text isn't the faintest.
+visual-14 | Script in the Table | Functional typography | Use expressive type where people pause and look, and plain type where they scan and hunt for something.
+visual-15 | Same Size Everywhere | Responsive type scale | On small screens, scale headings down and keep body text around 16px. Never shrink reading text to make things fit.
+visual-16 | All Caps Urgency | Case and legibility | To make text stand out, change its size, weight, colour or position, not its case. Keep full sentences in sentence case.
+visual-17 | The 7px Padding | 8pt grid: measure the visible result | Check the grid against what you see on screen, not the CSS number. Borders take space, so subtract them from padding.
+visual-18 | Twelve Fields | Proximity & grouping | In long forms, keep gaps inside a group small and gaps between groups clearly bigger, with a heading for each group.
+visual-19 | Three Card Paddings | Component consistency | Before documenting a variant, ask: is there a real need, or are we making an accident official?
+visual-20 | Margin or Padding | Padding inside, spacing from the layout | Keep outer margins off components. Let the parent layout set the space between them.
+visual-21 | Pixel for Pixel | Proximity & alignment | When reviewing spacing, ask of every gap: what does this distance say belongs together? Then check the shared edges.
+visual-22 | Twenty-Three Values | Spacing scale & tokens | Turn spacing values into named tokens first, then move the most-used components to them before anything else.
+visual-23 | Cramped on Mobile | Proportional spacing | On phones, shrink spacing in proportion, to about 16px side padding, rather than cutting it to almost nothing.
+visual-24 | Cramped Button | Target size & padding | Treat accessibility minimums as the floor. Aim for primary buttons about 44px tall, with side padding about twice the vertical.
+visual-25 | Everything Is Important | Visual hierarchy | Before designing a dashboard, list the three questions most people come to answer. Make those the biggest things on the page.
+visual-26 | Z or F | Scanning patterns (the F-pattern) | Don't pick a layout pattern first. Write headings so their first two or three words carry the meaning.
+visual-27 | Heavy on the Left | Visual weight | Squint at the screen: the heaviest thing on it should be the action you want people to take.
+visual-28 | Grids Are Boring | Grid systems | To make a layout bolder, change how you use the grid (spans, scale, full-bleed images) before leaving the grid.
+visual-29 | The Lost Button | Call-to-action placement | Put the main action where the decision happens, and repeat it where long reading ends.
+visual-30 | The Diagonal Stripe | Figure-ground: decoration vs. content | If decoration crosses text, move it before you fade it or remove it.
+visual-31 | Fold Anxiety | Above the fold: priority, not cramming | When something important sits below the fold, bring its shortest form, a logo and one line, up next to the action.
+visual-32 | Launch Week Review | Prioritise by impact on people | Rank visual issues by who they block and how badly: unreadable text and broken errors first, polish last.
+craft-01 | Twelve Jobs | Component variants & consolidation | Before adding a variant, list every job the component already does. If you can't name each variant, audit first.
+craft-02 | Where Did It Go | Persistent labels (WCAG 3.3.2 Labels or Instructions) | Cover the label with your thumb while filling the form. If you'd lose track of a field, the label must stay visible.
+craft-03 | Forty Faces | Cards vs tables | Ask what people do with the list. If they compare or find by attribute, use a table; if they browse visuals, use cards.
+craft-04 | One Size Fits None | Size containers to content | Give containers a few sizes and choose by content. One size for every job makes the content pay for the box.
+craft-05 | Eight Tabs Wide | Choose navigation by the number of items | Count the items and next quarter's items. Past a handful of sections, use a vertical list, not tabs.
+craft-06 | Eight Columns, One Phone | Responsive tables: prioritise columns by task | For a table on mobile, keep the columns that answer the top mobile task. Put everything else one tap away.
+craft-07 | The Mystery Icon | Icon clarity: labels over tooltips | If an icon needs a tooltip to be understood, give it a visible label when there's room.
+craft-08 | The Shouting Icon | Optical balance in buttons | Size icons to the text's line height and keep a fixed gap. Never scale the text to match an icon.
+craft-09 | The Members Table | Data table craft | Review every table for four things: a visible sort order, aligned numbers, status in words, and actions that work without hover.
+craft-10 | Twenty-Eight Pixels | Target size (WCAG 2.5.8 and platform guidance) | Treat 24px as the floor, not the goal. Make main touch actions at least 44px tall.
+craft-11 | Nothing Happens | Error states (WCAG 3.3.1 Error Identification) | Before shipping a form, submit every field wrong once. Each error must show by its field and say how to fix it.
+craft-12 | No Way Out | User control & freedom: a visible exit | Check every modal on a phone with no keyboard. If you can't see a way out, add a visible close button.
+craft-13 | Two Orange Buttons | Visual hierarchy: one primary action | Find the one primary action on each view. If two things look equally primary, demote one.
+craft-14 | The Div Dropdown | Keyboard accessibility (WCAG 2.1.1 Keyboard) | Before building a custom control, ask if a native element already does the job. If it does, use it.
+craft-15 | The Squashed Card | Fluid, intrinsic components | Test components at the smallest and largest container they live in, not at one phone width.
+craft-16 | Two Seconds to Undo | Timing of transient messages | Time every toast against how long it takes to act on it. Anything with Undo waits for the person.
+craft-17 | The White Void | Empty states as onboarding | Design the empty state for someone who comes back to it three times, and put the next action right in it.
+craft-18 | Six Review Comments | Severity = frequency × impact × persistence | In reviews, block on lost work and visible errors first, then friction, then polish.
+craft-19 | Errors at the End | Inline validation timing | Validate a field when people leave it, update while they fix it, and check everything on submit.
+craft-20 | Edit Beside the List | Keep context: modal vs non-modal | If people check other items while editing, don't hide them behind a modal. Use a side panel.
+craft-21 | Five Hundred a Day | Pagination vs infinite scroll vs Load more | Pick a loading pattern by what's below the list and how people return to it, not by what feels modern.
+craft-22 | Searching for 3M | Search as you type, with a short delay | When search is fast, show results as people type, with a short pause. Never add a minimum length that blocks real names.
+craft-23 | Same Dialog, Different Stakes | Match friction to consequences | Match friction to how reversible an action is: Undo for easy-to-reverse, typed confirmation for permanent.
+craft-24 | Remove Maya | Confirmation dialog copy | Read only the button of a confirmation dialog. If you can't tell what will happen, rewrite it.
+craft-25 | Did It Save | Feedback near the point of action | Show feedback where the person's eyes already are: next to the control they just used.
+craft-26 | Twenty Questions | Progressive disclosure | When most visitors want one answer, show the questions first and open answers on demand.
+craft-27 | The Slowest Widget | Perceived performance & non-blocking loading | Never make the whole page wait for its slowest part. Load sections on their own and keep navigation usable.
+craft-28 | Sent Twice | Loading states & duplicate actions | For every action that takes time, show that it's working, block repeats, and have the server ignore duplicates.
+craft-29 | The Silent Bell | Empty states teach | Write empty states that say what will appear and offer one useful action. Never hide the feature instead.
+craft-30 | Saving Nothing | Disabled states need visible reasons | If a control is disabled, put the reason in visible text beside it, never only in a tooltip.
+craft-31 | Outline None | Focus visible (WCAG 2.4.7) | Never remove focus styles without replacing them. Use :focus-visible and check the ring on every background.
+craft-32 | Are These Clickable | Signifiers that don't rely on hover | Ask: would someone know this is clickable before touching it? If not, add a visible cue, not just hover.
+craft-33 | The State Sheet | Complete component states | Before handoff, check every component for focus, error text, loading, success and disabled states.
+craft-34 | Wrong Key | Specific, actionable error messages | If the system knows why something failed, say that reason and the fix, right next to the field.
+craft-35 | Did It Upload | Success states show the result | Show success as the result itself: the new item, in the place people will look for it.
+craft-36 | Saved, Supposedly | Offline & failed-save states | If something saves automatically, show its save status and keep a local copy when saving fails.
+systems-01 | Spot the Strays | Interface inventory | Before building a component, put every live version side by side and sort them: deliberate variant, or accidental drift?
+systems-02 | Twenty-Three Oranges | Design tokens (single source of truth) | When a value appears in more than one place, give it a name before you change it.
+systems-03 | What Blue Means | Token tiers: primitive and semantic | Name palette tokens by what they are, and the tokens components use by what they do.
+systems-04 | Seven, Thirteen, Twenty-One | Spacing scale (4/8-point system) | Pick a spacing scale with a small base step, and treat any value off the scale as a bug in review.
+systems-05 | Fourteen Sizes | Typography scale | Keep a short list of named type sizes, and don't add a 'custom size' escape hatch. It will be used.
+systems-06 | Lights Out | Theming with semantic tokens | Build themes by giving the same token names different values, never by flipping colours.
+systems-07 | At Exactly 768 | Breakpoint tokens | Store breakpoints as named tokens, and flag any raw pixel number in a media query.
+systems-08 | How Round | Border radius tokens | Give radius a few named steps (small, medium, large, full) sized to the kind of element.
+systems-09 | Whose Shadow | Token scope: shared vs component values | Turn a value into a token when several components share it, and name it for the shared job.
+systems-10 | Token Review | Token naming conventions | Review a token file for one name per job, one naming style, and values that sit on the scale.
+systems-11 | Is a Button an Atom | Atomic design: atoms and molecules | Treat atomic levels as shared words for size: basic elements are atoms, small working groups are molecules.
+systems-12 | Three Cards | Composition over variants (slots) | When things share a shell but differ inside, build the shell once with slots, not a variant per case.
+systems-13 | Where the Nav Lives | Atomic design: organisms and templates | Ask 'is this a section or a page layout?' A section used on many pages is still a section.
+systems-14 | Two Weeks of Labels | Design system pragmatism | When a naming debate blocks a ready component, ship it with a plain name and settle the label later.
+systems-15 | Primitives First | Iterative system design | Build the components teams need now, and extract shared primitives only once a pattern repeats.
+systems-16 | The Sixth Empty State | Pattern extraction | Before designing a shared component, collect every existing version of the pattern first.
+systems-17 | Modal or Drawer | Design system documentation (usage guidance) | For every component, write when to use it and when not to, with a real example from your product.
+systems-18 | Who Owns the Button | Governance: the contribution model | If your queue is long, let teams contribute changes, and keep review and merge with the system team.
+systems-19 | The Mega Dropdown | Prioritisation: what enters the system | Before adding a component, ask: does more than one team need it, or will it clearly come back?
+systems-20 | Six Requests | Design system roadmap prioritisation | Rank system work by reach and risk: broken shared parts and widely needed components come first.
+systems-21 | Type Versus Variant | Semantic versioning & deprecation | Never break an API in a minor release. Add the new name, warn on the old one, remove it in the next major.
+systems-22 | Eight Months Old | Living documentation | Keep docs where the code changes, and update them in the same pull request.
+systems-23 | Retiring LegacyAlert | Component deprecation | Deprecate with a warning, a date, a guide and help, then remove it on the promised date.
+systems-24 | The Notice | Deprecation communication | In a deprecation notice, give the date, the reason for them, the easiest way to migrate, and a named helper.
+systems-25 | Fourteen Mismatches | Design-code parity | Make 'done' mean done in both design and code, with one named owner per component.
+systems-26 | The Shortcut | Adoption culture | When someone skips the system, ask them why before you add a rule. The reason is usually a gap.
+systems-27 | The Signature Button | Design principles as tie-breakers | Use your written principles to settle trade-offs, and put brand flair where it doesn't cost users their task.
+systems-28 | One Hour | Accessibility as a quality gate | If an accessibility fix takes less time than the argument, hold the release and fix it.
+systems-29 | Going Native | Cross-platform design systems | Across platforms, share the look (tokens), and let behaviour follow each platform's conventions.
+systems-30 | A Second Product | Multi-product systems and theming | Before starting a second design system, check whether a theme over the same components will do.
+systems-31 | Fighting the Defaults | Headless vs styled components | Reuse tested behaviour and accessibility from a headless library; own the visual style yourself.
+systems-32 | Is It Working | Metrics: outcomes over output | Report what the system changes for the product (adoption, build time, bugs), not how many parts it has.
+systems-33 | Going Public | Open-sourcing a design system | Before open-sourcing, count the support cost against the people the system already serves.
+systems-34 | The Split Pane | Design system scope | Let the team that knows a specialised pattern own it; move it into the system when a second team needs it.
+daily-01 | Would You Pay | Say-do gap: ask about past behaviour | Before running a “would you…?” survey, rewrite each question to ask what people already did, used or paid for.
+daily-02 | Which Label Is Mine | Gestalt law of proximity | Check every label: is it clearly closer to its own field than to anything else? If not, change the spacing.
+daily-03 | Who Said That | Make AI output verifiable | When AI output can be wrong, make checking it a one-click job. Link each claim to its source.
+daily-04 | Red Dot, Green Dot | Use of colour (WCAG 1.4.1) | Look at your screen in greyscale. If any meaning disappears, add a text label or icon.
+daily-05 | Day Three Winner | Peeking & stopping rules in A/B tests | Decide the sample size before an A/B test starts, and don't call a winner until you reach it.
+daily-06 | Only Five People | Qualitative testing finds problems, not percentages | If several test users fail the same task and the fix is cheap, fix it now and measure afterwards.
+daily-07 | Invite Everyone | Friend spam & meaningful consent | Never send email in a user's name unless they picked each person who gets it.
+daily-08 | The Nine-Slice Pie | Choose the encoding the eye compares best | With more than three categories to compare, use sorted bars instead of a pie.
+daily-09 | Custom Dropdown | Use native controls where they serve users | Before building a custom control, ask how often people will use it. Rarely used means native.
+daily-10 | Ask Me Anything | Solve the blank-canvas problem with context | Never ship an empty AI prompt box alone. Add two or three suggestions based on what the user is looking at.
+daily-11 | The Card Sort Proof | Card sorting generates; tree testing evaluates | Use card sorts to design a navigation, then tree-test it with real find-it tasks before you build.
+daily-12 | Off-Centre Play | Optical vs. mathematical alignment | If something looks off-centre, trust your eye over the bounding box, and save the offset in the component.
+daily-13 | Alt Text Everything | Decorative images get empty alt (WCAG 1.1.1) | For each image ask: does it add information the text doesn't? If not, give it alt="".
+daily-14 | Moved Your Deadline | Match AI autonomy to the stakes | Let AI act alone only when mistakes are cheap and private. Otherwise suggest, and let a person confirm.
+daily-15 | Ask the Fans | Sampling bias: talk to people who have the problem | Before collecting feedback, ask: are these people the ones who have the problem? Recruit them directly.
+daily-16 | Streaks Up, Work Flat | Goodhart's law & choosing a value metric | For every engagement metric, ask: if this number rises, are customers getting more value? If not, change it.
+daily-17 | Centred Budgets | Align numbers for comparison | In any table, right-align number columns and turn on tabular figures before anything else.
+daily-18 | Minutes Active | Serve the buyer without betraying the user | When a buyer asks for a feature about other people, ask what decision it helps them make, and design for that.
+daily-19 | Just Ask It | Make AI output visible and editable | When AI interprets a request, show its interpretation as normal controls people can see and edit.
+daily-20 | The Ctrl+S Habit | Jakob's law: work with existing habits | When users keep doing something “wrong”, give that habit a helpful response instead of trying to retrain them.
+daily-21 | Tiny Row Icons | Target size (WCAG 2.5.8) & Fitts's law | Check every icon button's clickable area: at least 24×24px. Use padding so the look doesn't change.
+daily-22 | Twelve Problems | Prioritised, teachable design feedback | When reviewing someone's work under time pressure, give the two issues that block the goal and let them fix those.
+daily-23 | Start the Axis at 90 | Bar length must start from zero | Bars always start at zero. If the honest chart looks flat, look for a measure that shows the change truthfully.
+daily-24 | Delete the Toolbar | Recognition rather than recall | Before removing a visible control, check how many people use the shortcut that replaces it.
+daily-25 | Three Days, Exactly | Communicate AI uncertainty honestly | When a model is uncertain, show a range and what it's based on, never a single precise number.
+daily-26 | The Last-Step Fee | Hidden costs (drip pricing) | Show the full price the first time a price appears. If a fee is needed, explain it; don't hide it.
+daily-27 | Final Final v3 | Truncate where meaning survives | When labels in a list differ at the end, such as versions or file types, cut from the middle, not the end.
+daily-28 | Learn More, Learn More | Link purpose (WCAG 2.4.4 & 2.4.9) | Write every link so it makes sense read alone. If it says “Learn more”, rewrite it.
+daily-29 | Clicking the Faces | Signifiers & user expectations | When lots of people click something that isn't clickable, ask what they expected, then consider making it do that.
+daily-30 | The Mobile Mix | Simpson's paradox & mix shift | Before judging a change by an overall rate, split it by device, channel and plan to see if the mix changed.
+daily-31 | Knows Everything | Set expectations for AI capability | Tell users what your AI can and can't see in the interface, at the moment they ask a question.
+daily-32 | Edge to Edge | Line length (measure) | Limit body text to about 50 to 75 characters per line, and give the extra width another job.
+daily-33 | Three Opinions | Decide against the shared goal | When stakeholders disagree, judge every idea against the goal you already agreed, and explain your call.
+daily-34 | Ten Thousand Rows | System status for long tasks | For any task that takes minutes, run it in the background and tell people when it's done and what failed.
+daily-35 | Logged Out Mid-Brief | Timing adjustable (WCAG 2.2.1) | For every time limit, check that people get a warning and a one-click way to extend it before work is lost.
+daily-36 | Slow and Smooth | Motion duration & easing | Keep frequent UI animations short, around 200ms, and use ease-out so they respond right away.
+daily-37 | The Private Project | AI must respect existing permissions | Before an AI feature reads company data, confirm it only shows each person what they can already open.
+daily-38 | Not Now, Again | Nagging & asking in context | Ask for a permission at the moment its benefit is obvious, say why, and treat “Not now” as a real answer.
+daily-39 | Where Do I Click | Moderating without leading | When a test participant asks for help, ask back: “What would you expect to do here?” Set a time limit per task.
+daily-40 | Three Days Late | Raise schedule risk early, with options | The day you know you'll be late, tell the team, and bring a plan for what you can deliver first.
+daily-41 | John Doe Fits | Design with real content | Before handoff, fill every design with real extremes: the longest name, missing photo and empty field.
+daily-42 | Nobody Rates It | Learn from implicit feedback | Before adding a rating button to AI output, check what people already do with it. Edits are feedback.
+daily-43 | Three Percent | Usage frequency ≠ importance | Before cutting a rarely used feature, check who uses it and when. Then move it to where they are.
+daily-44 | No Zoom Allowed | Resize text & reflow (WCAG 1.4.4, 1.4.10) | Never disable zoom. If zooming breaks the layout, fix the layout.
+daily-45 | No Invites, No Entry | Correlation vs. causation in activation | When a behaviour predicts retention, make it easier and test whether it causes the result. Don't force it.
+daily-46 | Text on the Mountain | Text over images: guarantee contrast | Whenever text sits on a photo, add a scrim or gradient so contrast holds on every crop.
+daily-47 | Train on Everything | Meaningful consent for new data uses | When you want to use customer data for something new, ask clearly first. Default to off.
+daily-48 | Pretty Beats Usable | Preference ≠ performance | When users prefer one design but succeed more with another, keep the one they succeed with and borrow the look.
+daily-49 | Promise a Date | Uncover the need instead of promising the feature | When a customer asks for a feature on a sales call, ask what they need it for. Never promise a date.
+daily-50 | Spaces Not Allowed | Be liberal in what you accept | If a computer can clean up an input format, accept every way people naturally type it.

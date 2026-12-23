@@ -9,7 +9,7 @@
   --card-2: #FBF4E8;
   --ink: #1F1A14;
   --ink-2: #5A5146;
-  --ink-3: #8C8172;
+  --ink-3: #6B6153; /* small labels: at least 4.5:1 on every paper colour */
   --line: #E2D6C3;
   --line-2: #D3C4AD;
   --orange: #F25F1C;

@@ -1,0 +1,199 @@
+## daily-71 The Shiny First Week
+Launchly is A/B testing a new “Next up” panel with existing customers. After seven days the test has all the users you planned for, and the panel group finishes 6% more tasks on average, a statistically significant result. Kofi, the head of sales, wants “6% more done” in the sales deck on Monday. The test can stay on as long as you like.
+- Average gain over 7 days: +6%
+- Gain on day 1: +13%
+- Gain on day 7: +2%
+ASK: What do you do with this result?
+P) Report 2%. Day 7 is the most recent reading, so it is the closest to the long-term effect.
+Q) Keep the test running two more weeks and report the level where the daily gain stops falling.
+R) Report 6%. The test reached its planned size and the result is significant, so it is settled.
+
+## daily-72 A Tenth Faster
+You tested moving the “New task” button from the top bar to a floating corner button. With 90,000 people in each group, creating a task takes 14.1 seconds instead of 14.2, and nothing else changed. Marcus, the PM, sees the p-value and wants to ship. The move means new help articles, new training videos and four weeks of work on the mobile apps.
+- Time to create a task: 14.2 s to 14.1 s
+- p-value: 0.0004
+- Cost to ship everywhere: 4 weeks
+ASK: Do you ship the new position?
+P) Ship it. With a p-value that low, we can be confident the corner button really is faster.
+Q) Run the test for another month, so we have even more data before we decide on the position.
+R) Keep the old position. The gain is real, but it is too small to be worth four weeks of work.
+
+## daily-73 Fast on Average
+The speed report says boards open in 1.9 seconds on average, just under your 2-second target. But support keeps hearing that boards are “painfully slow”, and every complaint comes from a real customer account. Jonas, the staff engineer, asks you what the report should show so the team can decide if there is a problem.
+- Average time to open a board: 1.9 s
+- Target: Under 2 s
+- “Too slow” tickets this month: 23
+ASK: What do you ask Jonas to change in the report?
+P) Remove loads over 8 seconds, since a few broken connections can distort the whole average.
+Q) Show the median and the 95th percentile, so we can see the usual wait and the slowest waits.
+R) Split the average by country, so we can see if one region is slower than all of the others.
+
+## daily-74 One Hundred Thousand
+Launchly has just passed 100,000 total signups. Rhea, the CEO, wants one number at the top of the team's weekly report, the one everybody works to improve. She suggests the total, because “it has gone up every single week since we started”. Most people who leave Launchly do so without ever finishing a first project.
+- Total signups: 100,000
+- New signups per month: Flat at 4,000
+- Finish a first project in 14 days: 31% in May, 22% now
+ASK: Which number do you put at the top?
+P) The share of new signups who finish a first project in 14 days, compared month by month.
+Q) Total signups, because it is easy to understand and it shows the team how far we have come.
+R) New signups per month, because unlike the total it can fall when something is going wrong.
+
+## daily-75 Upgrade and Export
+In an A/B test you replaced “Export” with “Upgrade and export” for free users who hit the export limit. The button charges the saved card in one click. Paid upgrades rose from 480 to 564, a significant win on the one metric you agreed to track. Then Priya, the researcher, looks up the refund requests. Marcus, the PM, has the launch booked for tomorrow.
+- Upgrades, 12,000 users per group: 480 vs 564
+- Refund requests within 14 days: 24 vs 113
+- Upgrades kept: 456 vs 451
+ASK: What do you tell Marcus about tomorrow?
+P) Launch it, and send each new payer a receipt by email with an easy link to ask for a refund.
+Q) Hold it. Make the charge clear on the button, then retest with refunds as a number to protect.
+R) Launch it. Upgrades are the metric we agreed on, and we can look into refunds next quarter.
+
+## daily-76 The Overnight Jump
+Signup completion is 38%, up from 24% last month. Rhea, the CEO, wants to announce it at today's all-hands meeting. Your only change was a new headline on the form. You also notice that last month's report came from Priya, the researcher, and this month's came from a new analytics tool. Both reports list their raw counts.
+- Last month: 2,400 of 10,000 page visitors
+- This month: 2,410 of 6,350 who began typing
+- Page visitors this month: 10,200
+ASK: What do you tell Rhea before the meeting?
+P) Announce 38%, with a footnote saying that the number now comes from a different analytics tool.
+Q) Announce nothing yet. Counted from page visitors in both months, completion is flat at 24%.
+R) Announce 38%, credit the new headline, and plan to use the same style on our other forms.
+
+## daily-77 Worst Week Ever
+Last month brought the worst week ever for support tickets. Nothing had broken, and nobody found a cause. The team rushed out a help banner on every screen, and the next week tickets were down 30%. Marcus, the PM, wants to credit the banner and give a designer two months to build banners like it for every feature.
+- Normal week, past year: 240 to 330 tickets
+- Worst week: 412 tickets
+- Week after the banner: 290 tickets
+ASK: How do you respond to Marcus's plan?
+P) Wait for one more week of tickets, then back the plan if the number is still well below 412.
+Q) Hold the plan. 290 is a normal week, so show the banner to half of accounts and compare them.
+R) Back the plan. The number fell 30% in one week, and the banner was the only thing that changed.
+
+## daily-78 One in Twenty
+Your new project page was meant to help more people finish projects on time. The A/B test ran to its planned size, and that number did not move. Marcus, the PM, checks the other 19 metrics in the report and finds one winner: comments per user are up 4%. Nobody predicted that. He suggests launching the page as a “collaboration” update.
+- Projects finished on time: No change
+- Comments per user: +4%, p = 0.04
+- Metrics checked: 20
+ASK: What do you do with the comments result?
+P) Launch it as a collaboration update. The result passed the same 0.05 bar we use in every test.
+Q) Leave this test on for two more weeks, and launch if comments are still significant after that.
+R) Treat it as a new idea, and run a fresh test where comments per user is the one main metric.
+
+## daily-79 Where Did They Go
+Your new onboarding, with a large animated tour, wins its A/B test: 6% of people upgrade, against 5% with the old one. Marcus, the PM, is writing the launch note. You notice the group sizes in the report. The tool sends each new user to one of the two versions at random, half and half, and Jonas, the staff engineer, has checked that this part works.
+- Old onboarding, upgraded: 540 of 10,800 (5%)
+- New onboarding, upgraded: 552 of 9,200 (6%)
+- Planned split: 50 / 50
+ASK: What do you tell Marcus?
+P) Go ahead. We compare percentages and not totals, so uneven group sizes can't change the result.
+Q) Stop the launch note. Find out why the new group is missing people before we trust any result.
+R) Run the same test again with new users, and launch if the new onboarding wins a second time.
+
+## daily-80 Three Hundred Visitors
+Few people who open the “Book a demo” page for large companies fill in the form. Kofi, the head of sales, wants an A/B test of a new button colour, with a decision in two weeks. A sample size calculator says you need about 13,500 visitors to detect a rise from 4% to 5%. Priya, the researcher, can bring in buyers from large companies this week.
+- Visitors to the page: 300 a week
+- Visitors who book: 4%
+- Time to reach 13,500 visitors: 45 weeks
+ASK: How do you improve the page?
+P) Watch five buyers try to book a demo, then fix the things that stop them and publish the page.
+Q) Run the button test for two weeks, then keep whichever colour has the most bookings by then.
+R) Run the button test for a full quarter, so that it has time to collect a lot more visitors.
+
+## daily-81 The Leaky Total
+Monthly active users have grown for six months, while spending on ads has doubled. Rhea, the CEO, asks you a direct question before she raises the ad budget again: “Are the people who join now staying as long as the people who joined in January?” You have one chart to answer her with, and all of the usage data is available.
+- Monthly active users, last month: 20,000
+- Monthly active users, this month: 21,000
+- New users this month: 6,000
+ASK: Which chart do you bring her?
+P) Monthly active users split into new and returning people, so that we can see both groups grow.
+Q) Monthly active users over six months. The total could not keep growing if people were leaving.
+R) One line for each month's new users, showing what share is still active one to five months on.
+
+## daily-82 More Clicks Everywhere
+In an A/B test, people with the new sidebar menu click it almost 50% more than people with the old one. The menu is there to get people to a project quickly. Marcus, the PM, calls it “our best engagement result this year” and wants the menu live for everyone tonight. The number of projects people open has not changed.
+- Menu clicks per visit: 3.1 old, 4.6 new
+- Projects opened per visit: 1.2 old, 1.2 new
+ASK: What do you say to Marcus?
+P) Launch it tonight. People explore far more, and they still open just as many projects as before.
+Q) Hold it, and ask people in a short survey whether they like the new menu more than the old one.
+R) Hold it. It now takes more clicks to open the same project, so find where people go wrong first.
+
+## daily-83 Three Minutes Longer
+Ana, the head of brand, rewrote the help article “Connect your calendar” in a warmer voice. The length is almost the same, but average time on the page has gone from about one minute to almost four. Ana is happy that people are “really reading it now” and offers to rewrite the other 30 help articles in the same way.
+- Average time on page: 1:10 before, 3:50 after
+- Article length: 420 words before, 430 after
+- Readers who then connect a calendar: Not checked
+ASK: What do you do before the next 30 articles?
+P) Check how far down the page people scroll, to be sure they are reading it through to the end.
+Q) Start on the rest. Time on page has tripled, so the new voice clearly holds people's attention.
+R) Check if readers go on to connect a calendar, and watch three people follow the new steps.
+
+## daily-84 Eight Points Down
+This quarter's Net Promoter Score, the “would you recommend us?” survey, fell by 8 points, more than chance alone would explain. Rhea, the CEO, wants to know by Friday what the team will do about it. The survey also has an optional comment box, and nobody has read the answers yet. Reading and sorting them would take you about a day.
+- NPS, last quarter and this quarter: 32, then 24
+- Responses each quarter: 1,500
+- Comments not yet read: 640
+ASK: What do you bring Rhea on Friday?
+P) A plan to wait for the next survey, since a second drop in a row would prove there is a trend.
+Q) The main reasons in the comments, counted by customer type, and the first one to look into.
+R) A target: get back to 32 next quarter, with every team asked to win back two of the points.
+
+## daily-85 The December Drop
+It is early January. The new home screen went live for everyone on December 1, and in December people created 28% fewer projects than in November. Marcus, the PM, wants to bring back the old home screen today. Launchly's customers are mostly office teams, and there have been no complaints. Jonas, the staff engineer, says going back would take a week of work.
+- Projects created in November: 14,000
+- Projects created in December: 10,080
+- The year before's numbers: In the database
+ASK: What do you suggest first?
+P) Look up how much projects fell from November to December last year, and compare the two drops.
+Q) Wait until January ends, and go back only if projects are still below the level of November.
+R) Start going back today, then study what went wrong with the new screen in safer conditions.
+
+## daily-86 Rated 4.6 Stars
+The last screen of Launchly's workspace setup asks people to rate it. The average is 4.6 out of 5, and the average time to finish is four minutes. Marcus, the PM, wants to call setup “done” and move the team to email reminders for people who sign up and never come back. You have one week left on this project.
+- Average rating: 4.6 of 5
+- Started setup last month: 1,000
+- Reached the last screen: 380
+ASK: How do you use the week?
+P) Show the rating question on the second screen as well, so that more people can give a score.
+Q) Find the step where most of the 620 people left, and talk to some of them about what happened.
+R) Move to the reminders. Setup is quick and rated well, so the problem must be what comes after.
+
+## daily-87 Fourteen Button Tests
+For six months the team has tested buttons, headlines and colours on the plan page. The first six tests brought gains and the last eight brought none, though each had enough visitors to find a useful difference. In interviews, Priya, the researcher, hears the same thing from most buyers: they can't tell which plan fits their team. You have one month to improve sales from the page.
+- Tests 1 to 6: 4 wins
+- Tests 7 to 14: 0 wins
+- Buyers who can't tell which plan fits: 7 of 10
+ASK: What do you do with the month?
+P) Put the best ideas from all 14 tests together on one page, and test that against today's page.
+Q) Sketch two or three new ways to choose a plan, try them with buyers, then A/B test the best.
+R) Keep testing. Each test is cheap, four have already won, and one more win would pay for them all.
+
+## daily-88 Launch It Thursday
+Shared calendars are ready to launch on Thursday. No customer has been promised the date. In a month, Rhea, the CEO, will decide whether to keep paying for the feature, based on “whether it works”. You find out that nothing in it is tracked. Jonas, the staff engineer, says tracking the two most important actions would take one day.
+- Events tracked in shared calendars: 0
+- Time to add tracking: 1 day
+- What “it works” means: Not written down
+ASK: What do you suggest to the team?
+P) Launch on Thursday, then ask customers and the sales team in a month how it is going for them.
+Q) Launch on Thursday, and add the tracking in the next two-week sprint once things calm down.
+R) Launch on Friday, after agreeing with Rhea what success means and adding the tracking for it.
+
+## daily-89 The Big Red Spot
+Sam, the junior designer, shows you a click heatmap of the pricing page from its first day, with phones and laptops mixed together. There is a bright red spot on the question “Can I get a refund?” and nothing at all on the plan comparison table, which is plain text. Sam wants to delete the table and move the questions to the top of the page.
+- Sessions in the heatmap: 40
+- Sessions with a click on “refund”: 6
+- Clicks on the comparison table: 0
+ASK: What do you tell Sam?
+P) Move the questions to the top but keep the table, as the map only gives us proof about clicks.
+Q) Go ahead with both. The map shows real behaviour: people ignore the table and want the answers.
+R) Change nothing yet. Collect far more sessions, split by device, and ask people about the table.
+
+## daily-90 Thirty Charts Later
+Every Monday the customer team decides which ten accounts to call, because they may be about to leave. They have a dashboard with 30 charts for this. In practice they open it, scroll for a few minutes, then pick accounts from memory. Their manager asks you to redesign it. All of the data is reliable, and they need nothing else from this dashboard.
+- Charts on the dashboard: 30
+- Accounts to choose each Monday: 10
+- Weeks the charts shaped the choice: 1 of the last 8
+ASK: Where do you start?
+P) Add a red or green arrow to every chart, so that big changes stand out as soon as they open it.
+Q) Group the 30 charts under five clear tabs with filters, so they can quickly find what they need.
+R) Learn how they choose the ten accounts, and show only the numbers that would change the list.
+

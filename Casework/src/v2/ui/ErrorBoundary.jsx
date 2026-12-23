@@ -1,6 +1,6 @@
 import { Component } from 'react';
 
-// Progress lives in localStorage, so recovering is just a reload — nothing is lost.
+// Progress lives in localStorage, so recovering is just a reload, nothing is lost.
 export default class ErrorBoundary extends Component {
   state = { failed: false };
 
